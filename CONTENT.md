@@ -32,6 +32,8 @@ SOURCES = ["https://...", ...]
 
 Optional `META["music"]`: every video gets a generated backing track ducked under the voice. Leave it out (or `True`) and the engine picks a style, key and chord loop from the slug, so videos vary but a rebuild sounds the same. Set `"lofi"` (laid-back beat, electric piano), `"pulse"` (steady four-on-the-floor, arpeggio) or `"ambient"` (pad, plucks, slow heartbeat kick) to choose one, or `False` for voice only.
 
+Optional `META["sfx"]`: sound design on the reveals is automatic (a soft tick as each card, bar, list item or catalyst appears, a hit as the hook `stat` or a `big` number lands, as the highlighted bar finishes growing and as a `stack` margin appears, a soft drop as the project pin lands on a map, and a riser into the `catalysts` scene). Nothing to add to the spec; set `False` to turn the cue sounds off (whooshes stay unless `music` is `False`).
+
 **Layout check.** `--sheet` builds end with `layout: clean` or LAYOUT lines, and `tools/check.py --layout` fails on the same problems: cards or labels overlapping (e.g. two drill-hole callouts at similar depths, a map label on the locator inset), text off screen, content in the subtitle zone, or the last scene running under the disclaimer card. Fix them in the spec (fewer holes or items, a tighter map region, `side`/`dy` on pins, shorter text). The `versus` scene tightens its own spacing to clear the disclaimer card.
 
 `*word*` in any title turns that word into red italic. Every scene has `say` (narration); most have `label` (small section label) and `title`.

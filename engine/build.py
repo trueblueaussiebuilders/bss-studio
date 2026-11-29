@@ -50,6 +50,19 @@ def _guess_timeline(spec):
     return render.Timeline(durs, subs)
 
 
+def sound_cues(spec, tl):
+    """Real-time sound-design cues for the whole video: each scene's reveal cues (scenes.cues, in animation
+    time, so divided by SLOW) plus a riser into the catalysts scene. META["sfx"] = False turns them off."""
+    if spec.META.get("sfx", True) is False: return []
+    from engine.style import SLOW
+    from engine import scenes
+    out = []
+    for i, (sc, (s, e)) in enumerate(zip(spec.SCENES, tl.scenes)):
+        out += [(s + t_ / SLOW, k) for t_, k in scenes.cues(sc, (e - s) * SLOW)]
+        if sc.get("type") == "catalysts" and i > 0: out.append((s, "rise"))
+    return sorted(out)
+
+
 def main():
     global SPEC, TL
     ap = argparse.ArgumentParser()
@@ -101,7 +114,8 @@ def main():
     music = SPEC.META.get("music", True)
     choice = audio.pick(slug, music)
     if choice: print(f"[{slug}] music: {choice[0]} (loop {choice[1]}, transpose {choice[2]:+d})")
-    mixed = audio.mix(track, TL.starts, mood=SPEC.META.get("mood", "calm"), music=music, sfx=music is not False, slug=slug)
+    mixed = audio.mix(track, TL.starts, mood=SPEC.META.get("mood", "calm"), music=music, sfx=music is not False, slug=slug,
+                      cues=sound_cues(SPEC, TL))
 
     with tempfile.TemporaryDirectory() as tmp:
         sf.write(f"{tmp}/audio.wav", mixed, voice.SR)

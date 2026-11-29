@@ -739,5 +739,59 @@ def outro(ctx, sc, t, D, env):
     text(ctx, sc.get("cta", "Follow for the next one"), W / 2, by + bh + 130, SERIF_IT, 76, INK, f, align="center")
 
 
+# ---------------------------------------------------------------- sound cues
+def settles(item, start, dur):
+    """Animation time at which an ease-out count-up first shows its final value (what the eye reads as the
+    number landing), never earlier than 60% of the way through the count."""
+    final = value_of(item)
+    for k in range(int(dur / 0.01) + 1):
+        t = start + k * 0.01
+        if k * 0.01 >= dur * 0.6 and value_of(item, ease_out(prog(t, start, dur))) == final: return t
+    return start + dur
+
+
+def cues(sc, D):
+    """Sound-design cues for one scene, in scene animation time (the same clock as the draw functions above,
+    i.e. real seconds x SLOW): [(t, kind), ...] with kind "tick" (a card, bar, item or date appears), "hit"
+    (a headline number lands) or "drop" (the project pin lands). engine/audio.py turns them into sound; every
+    time here mirrors the reveal timing in the scene's draw function, so keep the two in step."""
+    ty, out = sc.get("type"), []
+    if ty == "hook":
+        st = sc.get("stat")
+        if st: out.append((settles(st, 0.2, 0.9) if "value" in st else 0.95, "hit"))   # number lands / underline
+        c0 = 0.6 if st else 0.8
+        out += [(c0 + i * 0.15, "tick") for i in range(len(sc.get("chips", [])[:3]))]
+    elif ty == "map":
+        off = MAP_ZOOM - 0.6 if sc.get("zoom", True) is not False else 0.0
+        if sc.get("pins"): out.append((off + 0.9, "drop"))
+    elif ty == "stats":
+        out += [(0.45 + i * 0.16, "tick") for i in range(len(sc["items"][:6]))]
+    elif ty == "bars":
+        items = sc["bars"][:6]
+        out += [(0.6 + i * 0.18, "tick") for i in range(len(items))]
+        hl = [i for i, b in enumerate(items) if b.get("highlight")]
+        if hl: out.append((0.6 + hl[0] * 0.18 + 1.0, "hit"))           # highlighted bar finishes growing
+        if sc.get("callout"): out.append((0.6 + len(items) * 0.18 + 0.8, "tick"))
+    elif ty == "big":
+        out.append((settles(sc, 0.35, 1.4) if "value" in sc else 0.35, "hit"))   # number lands / text arrives
+    elif ty == "catalysts":
+        n = len(sc["items"][:4]); spread = max(0.6, D * 0.62 / n)
+        out += [(0.45 + i * spread, "tick") for i in range(n)]
+    elif ty == "timeline":
+        n = len(sc["events"][:5]); spread = max(0.5, min(0.55 * D, 4.0)) / n
+        out += [(0.45 + i * spread, "tick") for i in range(n)]
+    elif ty == "list":
+        n = len(sc["items"][:5]); spread = max(0.35, (D * 0.5) / n)
+        out += [(0.45 + i * spread, "tick") for i in range(n)]
+    elif ty == "stack":
+        n = len(sc["items"]); out += [(0.45 + i * 0.3, "tick") for i in range(n)]
+        if sc.get("price"): out.append((0.75 + n * 0.3, "hit"))
+    elif ty == "versus":
+        a, b = sc["for"], sc["against"]
+        spread = max(0.35, (D * 0.42) / max(1, len(a["points"]) + len(b["points"])))
+        out += [(0.4, "tick"), (0.4 + 0.3 + spread * len(a["points"]), "tick")]
+    return [(t_, k) for t_, k in out if 0 <= t_ < D - 0.3]
+
+
 RENDER = {"hook": hook, "map": map_scene, "stats": stats, "bars": bars, "timeline": timeline, "versus": versus,
           "list": listing, "line": line, "catalysts": catalysts, "intercept": intercept, "stack": stack, "big": big, "outro": outro}

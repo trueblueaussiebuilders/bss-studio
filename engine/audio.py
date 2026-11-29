@@ -1,4 +1,4 @@
-"""Procedural backing track and transition whooshes, ducked under the voice.
+"""Procedural backing track, transition whooshes and cue sounds (ticks, hits, a riser), ducked under the voice.
 Everything is generated here, so there are no music licensing issues.
 
 Styles (META["music"] in a spec): "lofi" (laid-back beat, electric piano, bass), "pulse" (steady
@@ -226,6 +226,77 @@ def whoosh(length=0.45, seed=0):
     return (y / (np.max(np.abs(y)) + 1e-9)).astype(np.float32)
 
 
+# ------------------------------------------------------------------ sound design (cue sounds)
+# Short sounds on the on-screen reveals (see scenes.cues): a soft "tick" as each card, bar, item or date
+# appears (stepping up an A-minor pentatonic within a scene, so a run of cards rises), a "hit" (low thump plus
+# a mallet note) when a headline number lands, a "drop" as the project pin lands on a map, and a "rise" (a
+# filtered-noise swell) leading into the catalysts scene. Notes are in the backing track's key (A minor,
+# transposed with it), and every level is set relative to the voice so they sit under it.
+PENTA = [69, 72, 76, 81, 84, 88]                 # A5 C6 E6 A6 C7 E7
+CUE_LEVEL = {"tick": 0.24, "hit": 0.5, "drop": 0.34, "rise": 0.26}    # peak, relative to the voice RMS
+
+
+def _tick(f):
+    n = int(0.09 * SR); t = np.arange(n) / SR
+    tone = (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2.01 * f * t)) * np.exp(-t * 55)
+    click = np.random.default_rng(int(f)).standard_normal(n) * np.exp(-t * 900) * 0.5
+    x = (tone + np.diff(click, prepend=0)) * np.minimum(1, t / 0.0015)
+    return x / (np.max(np.abs(x)) + 1e-9)
+
+
+def _hit(f):
+    n = int(0.9 * SR); t = np.arange(n) / SR
+    fr = 70 + 80 * np.exp(-t * 30)                                      # thump stays above the 60 Hz high-pass
+    thump = np.sin(2 * np.pi * np.cumsum(fr) / SR) * np.exp(-t * 9)
+    mallet = (np.sin(2 * np.pi * f * t) + 0.4 * np.sin(2 * np.pi * 2 * f * t) * np.exp(-t * 6)
+              + 0.12 * np.sin(2 * np.pi * 3.98 * f * t) * np.exp(-t * 14)) * np.exp(-t * 3.2)
+    x = (0.8 * thump + 0.55 * mallet) * np.minimum(1, t / 0.002)
+    return x / (np.max(np.abs(x)) + 1e-9)
+
+
+def _drop(f):
+    n = int(0.6 * SR); t = np.arange(n) / SR
+    fr = f * (1 + 0.25 * np.exp(-t * 40))                               # tiny downward bend, like a pin landing
+    x = (np.sin(2 * np.pi * np.cumsum(fr) / SR) + 0.25 * np.sin(4 * np.pi * np.cumsum(fr) / SR) * np.exp(-t * 8))
+    x = x * np.exp(-t * 6) * np.minimum(1, t / 0.003)
+    return x / (np.max(np.abs(x)) + 1e-9)
+
+
+def _rise(length=0.9, seed=7):
+    n = int(length * SR); t = np.arange(n) / SR
+    x = np.random.default_rng(seed).standard_normal(n)
+    cut = 300 + 5200 * (t / length) ** 2                                # one-pole low-pass sweeping open
+    a = 1 - np.exp(-2 * np.pi * cut / SR); y = np.empty(n); acc = 0.0
+    for i in range(n):
+        acc += a[i] * (x[i] - acc); y[i] = acc
+    y = y * (t / length) ** 2.2
+    y[-int(0.03 * SR):] *= np.linspace(1, 0, int(0.03 * SR))
+    return y / (np.max(np.abs(y)) + 1e-9)
+
+
+def cue_track(n, cues, vrms, transpose=0):
+    """cues: [(time_s, kind)] -> mono float64 track of n samples. Ticks closer than 0.1s to the previous cue
+    are dropped so fast reveals never machine-gun."""
+    out = np.zeros(n); last = -1.0; step = 0; prev_scene_t = None
+    for t_, kind in sorted(cues):
+        if kind == "tick":
+            if t_ - last < 0.1: continue
+            step = step + 1 if prev_scene_t is not None and t_ - prev_scene_t < 2.5 else 0
+            prev_scene_t = t_
+            x = _tick(NOTE(PENTA[min(step, len(PENTA) - 1)] + transpose))
+        elif kind == "hit":
+            x = _hit(NOTE(69 + transpose))                              # A4 mallet over the thump
+        elif kind == "drop":
+            x = _drop(NOTE(64 + transpose))                             # E4
+        elif kind == "rise":
+            x = _rise(); t_ = t_ - len(x) / SR                          # ends on the cue
+        else:
+            continue
+        _put(out, x * CUE_LEVEL[kind] * vrms, t_)
+        last = max(last, t_)
+    return out
+
+
 def _envelope(x, win=0.05, attack=0.03, release=0.35):
     w = max(1, int(win * SR))
     rms = np.sqrt(np.convolve(x ** 2, np.ones(w) / w, mode="same"))
@@ -240,8 +311,9 @@ MUSIC_LEVEL = 0.30     # backing track RMS relative to the voice RMS, before duc
 DUCK = 0.5             # how far the track dips while the voice is speaking (to ~-16 dB under the voice)
 
 
-def mix(voice, scene_starts, mood="calm", music=True, sfx=True, slug=""):
-    """voice: float32 mono at SR. music: True/False or a style name (see STYLES).
+def mix(voice, scene_starts, mood="calm", music=True, sfx=True, slug="", cues=None):
+    """voice: float32 mono at SR. music: True/False or a style name (see STYLES). cues: optional
+    [(time_s, kind)] sound-design cues (see cue_track); a "rise" replaces the whoosh at the scene it leads into.
     Returns the final mono mix (pre-loudnorm)."""
     n = len(voice)
     out = voice.astype(np.float64).copy()
@@ -259,8 +331,12 @@ def mix(voice, scene_starts, mood="calm", music=True, sfx=True, slug=""):
         brms = np.sqrt(np.mean(bed ** 2)) + 1e-9
         out += bed / brms * vrms * MUSIC_LEVEL * (1 - DUCK * duck)
     if sfx:
+        rises = [t_ for t_, kind in (cues or []) if kind == "rise"]
         for k, s in enumerate(scene_starts[1:], 1):
+            if any(abs(s - r) < 0.15 for r in rises): continue
             w = whoosh(seed=k) * vrms * 0.35
             i = max(0, int((s - 0.22) * SR))
             out[i:i + len(w)] += w[:max(0, min(len(w), n - i))]
+        if cues:
+            out += cue_track(n, cues, vrms, choice[2] if choice else 0)
     return out.astype(np.float32)
