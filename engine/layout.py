@@ -81,9 +81,39 @@ def problems(boxes, bottom, where=""):
     return uniq
 
 
+GRID_TOP, GRID_BOTTOM = 240, 1680   # the profile grid shows the middle 3:4 of the cover (1080x1440)
+
+
+def _record_static(draw):
+    style.LAYOUT = []
+    try:
+        draw()
+        return list(style.LAYOUT)
+    finally:
+        style.LAYOUT = None
+
+
+def header_problems(spec, tl):
+    """The header band (logo, ticker chip, disclaimer strap, date line) must not collide with itself."""
+    ctx = cairo.Context(cairo.ImageSurface(cairo.FORMAT_RGB24, W, H))
+    return [f"header: {p}" for p in problems(_record_static(lambda: render.header(ctx, spec, tl, 0.0, 0)), 300, "scene area")]
+
+
+def cover_problems(spec, tl=None):
+    """The cover must lay out cleanly and keep everything inside the grid's 3:4 crop."""
+    out = []
+    boxes = _record_static(lambda: render.draw_cover(spec, tl))
+    for p in problems(boxes, GRID_BOTTOM - 20, "area the profile grid crops off"):
+        out.append(f"cover: {p}")
+    for b in boxes:
+        if b[2] < GRID_TOP + 20:
+            out.append(f"cover: {_name(b)} starts at y={b[2]:.0f}, above the grid crop (limit {GRID_TOP + 20})")
+    return out
+
+
 def check(spec, tl):
     """List of 'scene N (type): problem' strings; empty when the layout is clean."""
-    issues = []
+    issues = header_problems(spec, tl) + cover_problems(spec, tl)
     last = len(spec.SCENES) - 1
     for i, (s, e) in enumerate(tl.scenes):
         D = e - s

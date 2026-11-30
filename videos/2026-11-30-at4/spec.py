@@ -7,7 +7,7 @@ META = {
     "company": "American Tungsten & Antimony",
     "commodity": "antimony",
     "asof": "Data to 9 Nov 2026",
-    "cover": ["One sample came back", "*68%* antimony"],
+    "cover": ["One Utah drill sample", "came back *this* rich"],
 }
 
 SCENES = [

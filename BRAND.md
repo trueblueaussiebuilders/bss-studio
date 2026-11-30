@@ -36,6 +36,10 @@ Maps show lakes for context (from 27 Nov 2026), so inland close-ups aren't an em
 
 The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s.
 
+## Cover
+
+Ticker (or the Sunday cover word) big in serif, the cover line under it with one red italic word, then the headline number in the accent red with a red underline and its caption in small mono caps (from 30 Nov 2026), then the element tile, company name and the red "THE BREAKDOWN" / "SUNDAY BRIEF" pill. The number is the hook's `stat`, so the grid shows the same figure the video opens on. Everything sits inside the middle 3:4 (y 240 to 1680), which is what the profile grid shows.
+
 ## Sound
 
 Voice first. Under it, a generated backing track (no licensing): one of three styles, lofi (84 bpm), pulse (104 bpm) or ambient (76 bpm), in a minor-leaning four-chord loop. It sits about 16 dB under the voice while it's speaking and rises a little in the pauses. Keys and bass open the first bar and the beat drops in on bar 2. Soft whooshes on scene changes. Sound design on the reveals, all in the track's key and well under the voice: a soft tick as each card, bar, item or date appears (stepping up an A-minor pentatonic within a scene, so a run of cards rises), a low thump with a mallet note as a headline number lands, a gentle drop as the project pin lands, and a filtered-noise riser into the catalysts scene in place of its whoosh. They follow the on-screen timing exactly (`scenes.cues`). The final mix is loudness-normalised to -14 LUFS, true peak -1.5 dBFS.

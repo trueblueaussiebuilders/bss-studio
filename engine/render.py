@@ -47,9 +47,13 @@ def header(ctx, spec, tl, t, idx):
         f = clamp((t - s) / (e - s))
         if f > 0:
             rrect(ctx, x, 196, seg * f, 4, 2); rgba(ctx, INK, 0.85); ctx.fill()
-    text(ctx, m.get("strap", "General information only · Not financial advice"), X0, 244, MONO, 20, MUTED, 1)
+    strap = m.get("strap", "General information only · Not financial advice")
+    text(ctx, strap, X0, 244, MONO, 20, MUTED, 1)
     asof = m.get("asof")
-    if asof: text(ctx, asof, X1, 244, MONO, 20, MUTED, 1, align="right")
+    if asof:   # shrink a long date line so it never runs into the disclaimer strap (min 15px, then the guard flags it)
+        room, size = X1 - X0 - width(ctx, strap, MONO, 20) - 24, 20
+        while width(ctx, asof, MONO, size) > room and size > 15: size -= 1
+        text(ctx, asof, X1, 244, MONO, size, MUTED, 1, align="right")
 
 
 def subtitles(ctx, tl, idx, lt):
@@ -114,6 +118,35 @@ def end_card(ctx, env, p):
         text(ctx, ln, X0 + 90, y + 88 + k * 36, SANS, 27, INK, q * 0.85)
 
 
+COVER_STAT_MAX, COVER_STAT_MIN = 170, 110   # serif size of the cover's headline number
+COVER_CAP_GAP, COVER_TILE_GAP = 58, 62       # number baseline -> caption baseline -> element tile top
+COVER_TILE_LIMIT = 1360                      # tile top; its 300px bottom must stay inside the grid crop (y <= 1660)
+
+
+def cover_stat(spec):
+    """The number for the cover: META["cover_stat"] (a hook-style stat dict, or False for none), else the hook's stat."""
+    m = spec.META
+    if "cover_stat" in m: return m["cover_stat"] or None
+    hook_ = next((sc for sc in spec.SCENES if sc.get("type") == "hook"), None)
+    return (hook_ or {}).get("stat")
+
+
+def cover_stat_place(ctx, spec, top):
+    """(stat, size, baseline) for the cover number below the cover lines (which end at y=top), or None when there
+    is no stat or it can't fit at COVER_STAT_MIN without pushing the element tile out of the grid crop."""
+    st = cover_stat(spec)
+    if not st: return None
+    val = fmt(st["value"], st) if "value" in st else st.get("text", "")
+    if not val: return None
+    size = COVER_STAT_MAX
+    while size >= COVER_STAT_MIN:
+        base = top + 34 + size * 0.72
+        if width(ctx, val, SERIF, size) <= X1 - X0 and base + COVER_CAP_GAP + COVER_TILE_GAP <= COVER_TILE_LIMIT:
+            return st, size, base
+        size -= 10
+    return None
+
+
 def draw_cover(spec, tl=None):
     """Static Reel cover. The profile grid crops to the middle 3:4, so everything sits in y 260-1660."""
     m = spec.META
@@ -136,6 +169,18 @@ def draw_cover(spec, tl=None):
         rich_draw_line(ctx, ln, X0, y, 96, INK, ACCENT)
         y += 104
     ty = max(y + 20, 1290)
+    place = cover_stat_place(ctx, spec, y - 104 + 34)
+    if place:   # the headline number, so the cover reads at grid size (falls back to no number if it can't fit)
+        st, size, base = place
+        val = fmt(st["value"], st) if "value" in st else st.get("text", "")
+        text(ctx, val, X0 - 4, base, SERIF, size, ACCENT, 1)
+        rrect(ctx, X0, base + 18, width(ctx, val, SERIF, size), 5, 2.5); rgba(ctx, ACCENT, 0.85); ctx.fill()
+        cap = (st.get("caption") or "").upper()
+        if cap:
+            cs = 26
+            while width(ctx, cap, MONO, cs, 0.06) > X1 - X0 and cs > 18: cs -= 1
+            text(ctx, cap, X0, base + COVER_CAP_GAP, MONO, cs, MUTED, 1, tracking=0.06)
+        ty = max(ty, base + COVER_CAP_GAP + COVER_TILE_GAP)
     scenes.element_tile(ctx, X0, ty, 300, 99, env, start=0)
     if m.get("company"):
         text(ctx, m["company"], X0 + 340, ty + 70, SANS_SEMI, 44, INK, 1)
