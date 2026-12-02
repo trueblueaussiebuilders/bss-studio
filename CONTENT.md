@@ -30,6 +30,8 @@ CAPTION = """..."""
 SOURCES = ["https://...", ...]
 ```
 
+**Prices.** The sandbox can't reach quote sites, so `quote.yml` (GitHub Actions) fetches them: `gh workflow run quote.yml -f tickers=LPM`, then `git pull` and `python3 publish/quotes.py --show LPM` prints the last ASX close with its date, shares on issue, market cap (shares x that close, not the ASX header's figure, which uses the previous close) and the 52-week range, from `data/quotes/LPM.json`. Use that close in `META["asof"]` ("Price: close 2 Dec 2026") and cite the run in `SOURCES`. A weekday daily run keeps recently featured tickers current and grows each file's `history` of daily closes for later follow-ups and price charts.
+
 Optional `META["music"]`: every video gets a generated backing track ducked under the voice. Leave it out (or `True`) and the engine picks a style, key and chord loop from the slug, so videos vary but a rebuild sounds the same. Set `"lofi"` (laid-back beat, electric piano), `"pulse"` (steady four-on-the-floor, arpeggio) or `"ambient"` (pad, plucks, slow heartbeat kick) to choose one, or `False` for voice only.
 
 Optional `META["cover_stat"]`: the cover shows the hook's `stat` (the headline number, in red serif with its caption) under the cover lines, so the cover reads at grid size. Nothing to add when the hook has a `stat`; set a stat dict (`{value, prefix, suffix, dp, caption}` or `{text, caption}`) to show a different number, or `False` for none. Sunday briefs can use it too. If a 3-line cover leaves no room, the number is left off automatically. Keep `META["asof"]` short (about 24 characters, e.g. "Price: close 25 Nov 2026"): a longer one shrinks to clear the disclaimer strap and the layout check flags it if it still can't fit.

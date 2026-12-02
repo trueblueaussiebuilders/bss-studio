@@ -6,18 +6,18 @@ META = {
     "ticker": "LPM",
     "company": "Lithium Plus Minerals",
     "commodity": "lithium",
-    "asof": "Data to 2 Dec 2026",
-    "cover": ["Its mine plan", "costs *~5x* the", "company"],
+    "asof": "Price: close 2 Dec 2026",
+    "cover": ["Its mine plan", "costs *~6x* the", "company"],
 }
 
 SCENES = [
     {"type": "hook", "kicker": "ASX:LPM  ·  Lithium  ·  Northern Territory",
-     "title": "Its mine plan costs *~5x* the company",
+     "title": "Its mine plan costs *~6x* the company",
      "stat": {"value": 87.7, "prefix": "A$", "suffix": "m", "dp": 1, "caption": "upfront capex, Oct 2026 scoping study"},
      "chips": [{"label": "Resource", "text": "5.22Mt @ 1.50%"},
                {"label": "Mining lease", "text": "Granted"},
                {"label": "Next", "text": "PFS, Mar qtr"}],
-     "say": "This mine plan costs about five times the company's market value."},
+     "say": "This mine plan costs about six times the company's market value."},
 
     {"type": "map", "label": "The project", "title": "Lithium on Darwin's *doorstep*",
      "region": [129.95, -13.35, 131.55, -12.05], "inset": True,
@@ -41,12 +41,12 @@ SCENES = [
 
     {"type": "bars", "label": "The money", "title": "The gap to *close*",
      "bars": [{"label": "Upfront capex (scoping study)", "value": 87.7, "highlight": True},
-              {"label": "Market value (~2 Dec 2026)", "value": 17.0},
+              {"label": "Market value (close 2 Dec 2026)", "value": 14.3},
               {"label": "Placement, Nov 2026", "value": 1.66}],
      "fmt": {"prefix": "A$", "suffix": "m", "dp": 1},
-     "callout": {"text": "10c", "caption": "placement price per share, Nov 2026"},
-     "note": "Market value approximate. Cash was A$2.4m at 30 Jun 2026. ASX, Oct and Nov 2026.",
-     "say": "The company is valued near seventeen million. In November it raised one point seven million at ten cents."},
+     "callout": {"text": "8.5c", "caption": "close, 2 Dec 2026 (Nov placement: 10c)"},
+     "note": "168.3m shares at 8.5c. Cash was A$2.4m at 30 Jun 2026. ASX, Oct to Dec 2026.",
+     "say": "The company is valued near fourteen million. In November it raised one point seven million at ten cents."},
 
     {"type": "catalysts", "label": "What's next", "title": "What could *move* it",
      "items": [{"when": "4 Dec 2026", "status": "Next up", "title": "Share purchase plan result (up to A$1m)",
@@ -62,32 +62,32 @@ SCENES = [
     {"type": "versus", "label": "Both sides", "title": "The *honest* scorecard",
      "for": {"title": "Going for it", "points": ["Granted 20-year mining lease", "Contained lithium up 34%",
                                                  "Simple plan, ~80 km to port"]},
-     "against": {"title": "Working against it", "points": ["A$87.7m to fund, ~A$17m value",
+     "against": {"title": "Working against it", "points": ["A$87.7m to fund, A$14.3m value",
                                                           "Offtake and port deals non-binding",
                                                           "NT environmental approval pending"]},
      "say": "The catch: the offtake and port deals aren't binding, environmental approval is pending, and the money isn't there yet."},
 ]
 
-CAPTION = """Lithium Plus Minerals (ASX:LPM) owns the Lei lithium deposit within its Bynoe project on the Cox Peninsula, south-west of Darwin in the Northern Territory, about 80 km by road from Darwin Port. It plans a small underground mine shipping crushed "direct shipping ore" (DSO) to China.
+CAPTION = """Lithium Plus Minerals (ASX:LPM) owns the Lei lithium deposit within its Bynoe project on the Cox Peninsula, south-west of Darwin in the Northern Territory, about 80 km by road from Darwin Port. It plans a small underground mine shipping crushed ore (DSO) to China.
 
 What's interesting
 • Resource (Jul 2026): 5.22Mt at 1.50% Li2O for 78.4kt contained Li2O, up 34% on the 2023 estimate; 55% Indicated
-• Scoping study (20 Oct 2026): A$87.7m upfront capex, 750ktpa underground mining, six-year life, a production target of 3.52Mt at 1.37% Li2O, assuming US$350/t for DSO delivered to China. A scoping study is preliminary and doesn't establish ore reserves
+• Scoping study (20 Oct 2026): A$87.7m upfront capex, 750ktpa underground, six-year life, US$350/t DSO price assumed. Scoping level: no ore reserves
 • A 20-year mining lease (ML33874) was granted in Oct 2025
 
 What's coming
 • Share purchase plan (up to A$1.0m) results by 4 Dec 2026
-• Assays from 10 holes (8 RC at the Lei secondary pegmatite, 2 diamond holes at depth in the primary); timing not given
-• Pre-feasibility study by the end of the Mar qtr 2027; the company targets a final investment decision in the Jun qtr 2027
-• NT EPA assessment of the supplementary environmental report (lodged Sep 2026); no decision date given
+• Assays from 10 holes at Lei; timing not given
+• Pre-feasibility study by the end of the Mar qtr 2027; decision to build targeted for the Jun qtr 2027
+• NT EPA assessment (report lodged Sep 2026); no decision date given
 
 What could go wrong
-• Funding: A$87.7m of capex against a market value near A$17m and A$2.4m cash at 30 Jun 2026 (topped up by a A$1.66m placement at 10c in Nov), so more capital is needed and dilution is likely
+• Funding: A$87.7m of capex against a market value of about A$14.3m (168.3m shares at the 8.5c close on 2 Dec 2026) and A$2.4m cash at 30 Jun 2026 (plus a A$1.66m placement at 10c in Nov): more capital is needed, so dilution is likely
 • The Canmax offtake MOU (50% of production) and the Darwin Port heads of agreement are non-binding
 • Environmental approval is still pending
-• The plan depends on DSO prices; lithium prices have been volatile
+• Depends on volatile lithium prices
 
-Figures from ASX announcements to 9 Nov 2026. Market value is approximate (InvestSMART, 2 Dec 2026); we couldn't verify a dated closing price. Map location is approximate.
+Figures from ASX announcements to 9 Nov 2026. Price: ASX close, 2 Dec 2026. Cash is at 30 Jun 2026 (we couldn't verify the Sep quarter figure). Map location is approximate.
 
 General information only, not financial advice. It doesn't consider your objectives, finances or needs. Speculative stocks can lose most or all of their value. We hold no position in LPM. Do your own research.
 
@@ -103,6 +103,7 @@ SOURCES = [
     "https://discoveryalert.com/lpm-lithium-plus-minerals-lei-drilling-october-2026/",  # 12 Oct 2026: 10 holes (8 RC secondary, 2 diamond primary)
     "https://discoveryalert.com/asx-stock-news/mining/lpm-lithium-plus-minerals-lei-project-ser-submission-september-2026/",  # SER lodged Sep 2026; ML33874 granted 20 Oct 2025; ~80 km by road to Darwin Port
     "https://ntepa.nt.gov.au/your-business/public-registers/environmental-impact-assessments-register/assessments-in-progress-register/lei-lithium-project",  # NT EPA: in assessment, Cox Peninsula ~30 km south of Darwin
-    "https://www.investsmart.com.au/security/asx/lpm/lithium-plus-minerals-ltd/announcements",  # market cap ~A$17m, price A$0.099 (viewed 2 Dec 2026); price at release 9 Nov A$0.095
+    "https://asx.api.markitdigital.com/asx-research/1.0/companies/lpm/header",  # via quote.yml run 46820908619 -> data/quotes/LPM.json: last 0.085 at 4:57pm AEDT 2 Dec 2026 (close), 168,345,000 shares (key-statistics), mkt cap A$14.3m
+    "https://www.investsmart.com.au/security/asx/lpm/lithium-plus-minerals-ltd/announcements",  # announcement list, price at release 9 Nov A$0.095
     "https://rareearthexchanges.com/?p=189572",  # Aug 2026: Canmax and port arrangements non-binding; approvals in process
 ]

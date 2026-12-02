@@ -9,6 +9,7 @@ Automated motion-graphics Reels for [@blackswanstocks](https://instagram.com/bla
 | Claude (scheduled task) | Mon, Wed, Fri, Sun ~4:45pm Melbourne | Researches the day's topic, writes `videos/<date>-<slug>/spec.py`, runs `tools/check.py`, renders test stills, adds the slug to `queue.txt` and `featured.txt`, pushes to `main` |
 | GitHub (preview.yml) | On every push that changes `videos/` | Renders the new video and attaches it to the run (Actions → Render preview → previews.zip) |
 | GitHub (post.yml) | Mon, Wed, Fri, Sun 7:30pm Melbourne | Posts **today's** video only (stale videos never post), after the compliance check passes |
+| GitHub (quote.yml) | Weekdays ~6:41pm Melbourne, and on demand | `publish/quotes.py`: last ASX close (dated), shares on issue, market cap and 52-week range for recently featured tickers (or `-f tickers=LPM`) into `data/quotes/<TICKER>.json`, growing a daily `history`. The research run triggers it for the day's ticker because the sandbox can't reach quote sites. `tools/test_quotes.py` tests it offline |
 | GitHub (maintenance.yml) | Weekly | Checks the Instagram connection and refreshes the 60-day token |
 | GitHub (insights.yml) | Daily ~7:17am Melbourne | Pulls each post's metrics (views, reach, likes, comments, shares, saves, follows, watch time) for every media ID in `posted.txt` into `insights.csv`. Needs the insights permission on the token (see below) |
 
@@ -51,4 +52,5 @@ See `CONTENT.md` for the spec format and editorial rules, and `BRAND.md` for the
 - `engine/scenes.py` hook: optional `stat` count-up and the quicker first cut (`voice.HOOK_GAP`); `tools/test_hook.py` tests it, plus the overseas locator inset (`geo.inset_region`)
 - `assets/fonts` Inter Tight, Instrument Serif, JetBrains Mono (all SIL OFL). `assets/geo` Natural Earth outlines via world-atlas
 - `publish/insights.py` writes `insights.csv` (one row per post, latest numbers; `tools/test_insights.py` tests it offline)
+- `data/quotes/` dated ASX closes, market cap, shares and daily close history per ticker (written by quote.yml)
 - `exclusions.txt` tickers never to feature (holdings and conflicts). `featured.txt` everything already featured (no repeats within 180 days)
