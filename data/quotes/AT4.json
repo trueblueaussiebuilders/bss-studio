@@ -1,0 +1,34 @@
+{
+ "ticker": "AT4",
+ "fetched_utc": "2026-12-02 05:52",
+ "asx_raw": {
+  "dateListed": "2019-10-03",
+  "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
+  "priceAsk": 0.033,
+  "priceBid": 0.031,
+  "priceChange": 0.0010000000000000009,
+  "priceChangePercent": 3.225806451612906,
+  "priceLast": 0.032,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "AT4",
+  "volume": 1479767,
+  "xid": "473101127",
+  "marketCap": 89194044,
+  "statusCode": ""
+ },
+ "asx_price": {
+  "value": 0.032,
+  "date": null,
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 89194044.0,
+  "date": null,
+  "source": "ASX"
+ },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests"
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "ticker": "AAR",
+ "fetched_utc": "2026-12-02 05:52",
+ "asx_raw": {
+  "dateListed": "1986-11-13",
+  "displayName": "ASTRAL RESOURCES NL",
+  "priceAsk": 0.15,
+  "priceBid": 0.145,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.145,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "AAR",
+  "volume": 2097837,
+  "xid": "36295",
+  "marketCap": 265246608,
+  "statusCode": ""
+ },
+ "asx_price": {
+  "value": 0.145,
+  "date": null,
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 265246608.0,
+  "date": null,
+  "source": "ASX"
+ },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AAR.AX: HTTP Error 429: Too Many Requests"
+ ]
+}

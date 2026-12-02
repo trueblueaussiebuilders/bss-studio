@@ -1,0 +1,34 @@
+{
+ "ticker": "LPM",
+ "fetched_utc": "2026-12-02 05:52",
+ "asx_raw": {
+  "dateListed": "2022-04-26",
+  "displayName": "LITHIUM PLUS MINERALS LTD.",
+  "priceAsk": 0.089,
+  "priceBid": 0.085,
+  "priceChange": -0.0049999999999999906,
+  "priceChangePercent": -5.555555555555546,
+  "priceLast": 0.085,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "LPM",
+  "volume": 218331,
+  "xid": "715254613",
+  "marketCap": 15151050,
+  "statusCode": ""
+ },
+ "asx_price": {
+  "value": 0.085,
+  "date": null,
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 15151050.0,
+  "date": null,
+  "source": "ASX"
+ },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests"
+ ]
+}
