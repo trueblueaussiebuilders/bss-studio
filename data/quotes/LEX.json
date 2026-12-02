@@ -1,0 +1,83 @@
+{
+ "ticker": "LEX",
+ "fetched_utc": "2026-12-02 10:08",
+ "asx_raw": {
+  "dateListed": "1991-09-05",
+  "displayName": "LEFROY EXPLORATION LIMITED",
+  "priceAsk": 0.073,
+  "priceBid": 0.068,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.067,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "LEX",
+  "volume": 10600,
+  "xid": "278016",
+  "marketCap": 18573749,
+  "statusCode": "",
+  "isin": "VGG5520W1023",
+  "priceClose": 0.067,
+  "priceDayHigh": 0.067,
+  "priceDayLow": 0.067,
+  "priceFiftyTwoWeekHigh": 0.36,
+  "priceFiftyTwoWeekLow": 0.066,
+  "volumeAverage": 141930.367089,
+  "cashFlow": -4.146,
+  "earningsPerShare": -0.00883,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 18.20275,
+  "totalAssets": 30.889,
+  "totalLiabilities": 4.892,
+  "opCashFlowRevTTM": -3235.849,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 277220138,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.067,
+  "date": "2026-12-02",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 277220138.0,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 18573749,
+  "date": "2026-12-02",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.066,
+  "high": 0.36,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.067,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-01",
+   0.067
+  ],
+  [
+   "2026-12-02",
+   0.067
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LEX.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LEX ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}

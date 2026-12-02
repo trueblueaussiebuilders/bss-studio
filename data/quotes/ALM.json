@@ -1,0 +1,83 @@
+{
+ "ticker": "ALM",
+ "fetched_utc": "2026-12-02 10:07",
+ "asx_raw": {
+  "dateListed": "2007-04-18",
+  "displayName": "ALMA METALS LIMITED",
+  "priceAsk": 0.007,
+  "priceBid": 0.006,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.006,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "ALM",
+  "volume": 81060,
+  "xid": "6932183",
+  "marketCap": 15808988,
+  "statusCode": "",
+  "isin": "AU0000195380",
+  "priceClose": 0.006,
+  "priceDayHigh": 0.006,
+  "priceDayLow": 0.006,
+  "priceFiftyTwoWeekHigh": 0.024,
+  "priceFiftyTwoWeekLow": 0.005,
+  "volumeAverage": 2018007.705882,
+  "cashFlow": -4.08816,
+  "earningsPerShare": -0.00146,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 12.24468,
+  "totalAssets": 8.05755,
+  "totalLiabilities": 0.60679,
+  "opCashFlowRevTTM": -277.5296,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Chess Depositary Interests 1:1",
+  "numOfShares": 2634831389,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.006,
+  "date": "2026-12-02",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 2634831389.0,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 15808988,
+  "date": "2026-12-02",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.005,
+  "high": 0.024,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.006,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-01",
+   0.006
+  ],
+  [
+   "2026-12-02",
+   0.006
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ALM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for ALM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}

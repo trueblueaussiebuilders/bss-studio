@@ -1,0 +1,83 @@
+{
+ "ticker": "AGE",
+ "fetched_utc": "2026-12-02 10:07",
+ "asx_raw": {
+  "dateListed": "2011-02-03",
+  "displayName": "ALLIGATOR ENERGY LIMITED",
+  "priceAsk": 0.031,
+  "priceBid": 0.03,
+  "priceChange": 0.0019999999999999983,
+  "priceChangePercent": 6.896551724137925,
+  "priceLast": 0.031,
+  "sector": "Energy",
+  "industryGroup": "Energy",
+  "securityType": 1,
+  "symbol": "AGE",
+  "volume": 15683450,
+  "xid": "29717099",
+  "marketCap": 140177245,
+  "statusCode": "",
+  "isin": "AU000000AGE2",
+  "priceClose": 0.029,
+  "priceDayHigh": 0.032,
+  "priceDayLow": 0.028,
+  "priceFiftyTwoWeekHigh": 0.06,
+  "priceFiftyTwoWeekLow": 0.022,
+  "volumeAverage": 11311699,
+  "cashFlow": -20.681,
+  "earningsPerShare": -0.00102,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 128.7072,
+  "totalAssets": 75.862,
+  "totalLiabilities": 6.573,
+  "opCashFlowRevTTM": -361.782,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 4833698116,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.031,
+  "date": "2026-12-02",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 4833698116.0,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 149844642,
+  "date": "2026-12-02",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.022,
+  "high": 0.06,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.031,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-01",
+   0.029
+  ],
+  [
+   "2026-12-02",
+   0.031
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AGE.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for AGE ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}

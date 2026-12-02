@@ -1,6 +1,6 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-02 05:55",
+ "fetched_utc": "2026-12-02 10:08",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
@@ -23,7 +23,7 @@
   "priceDayLow": 0.031,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.028,
-  "volumeAverage": 14152906.352941,
+  "volumeAverage": 13314643.435294,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -45,8 +45,19 @@
   "kind": "close",
   "source": "ASX"
  },
+ "shares": {
+  "value": 2877227221.0,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
  "market_cap": {
-  "value": 89194044.0,
+  "value": 92071271,
+  "date": "2026-12-02",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.028,
+  "high": 0.21,
   "date": "2026-12-02",
   "source": "ASX"
  },
@@ -55,6 +66,16 @@
   "date": "2026-12-02",
   "source": "ASX"
  },
+ "history": [
+  [
+   "2026-12-01",
+   0.031
+  ],
+  [
+   "2026-12-02",
+   0.032
+  ]
+ ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests",
   "stooq: stooq: unexpected reply for AT4 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"

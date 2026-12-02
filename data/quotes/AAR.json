@@ -1,6 +1,6 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-02 05:55",
+ "fetched_utc": "2026-12-02 10:08",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
@@ -23,13 +23,13 @@
   "priceDayLow": 0.14,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 3596705.022222,
+  "volumeAverage": 3588045.433333,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 191.5504,
+  "enterprisevalue": 200.6969,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,
@@ -45,8 +45,19 @@
   "kind": "close",
   "source": "ASX"
  },
+ "shares": {
+  "value": 1829286953.0,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
  "market_cap": {
-  "value": 265246608.0,
+  "value": 265246608,
+  "date": "2026-12-02",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.105,
+  "high": 0.295,
   "date": "2026-12-02",
   "source": "ASX"
  },
@@ -55,6 +66,16 @@
   "date": "2026-12-02",
   "source": "ASX"
  },
+ "history": [
+  [
+   "2026-12-01",
+   0.145
+  ],
+  [
+   "2026-12-02",
+   0.145
+  ]
+ ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AAR.AX: HTTP Error 429: Too Many Requests",
   "stooq: stooq: unexpected reply for AAR ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"

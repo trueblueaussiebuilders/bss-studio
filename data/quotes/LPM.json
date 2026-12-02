@@ -1,6 +1,6 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-02 05:57",
+ "fetched_utc": "2026-12-02 10:08",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
@@ -23,13 +23,13 @@
   "priceDayLow": 0.085,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 139207.825,
+  "volumeAverage": 139979.975,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 13.53107,
+  "enterprisevalue": 12.85769,
   "totalAssets": 22.41166,
   "totalLiabilities": 0.59134,
   "currency": "AUD",
