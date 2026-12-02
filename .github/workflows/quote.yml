@@ -1,0 +1,64 @@
+name: Fetch ASX quotes
+
+# Last close (dated), market cap, shares on issue and a year of daily closes -> data/quotes/<TICKER>.json.
+# The research run triggers it for the day's ticker (gh workflow run quote.yml -f tickers=LPM) because the
+# Claude sandbox can't reach quote sites; the daily run keeps recently featured tickers current for follow-ups.
+
+on:
+  schedule:
+    - cron: "41 7 * * 1-5"   # weekdays ~6:41pm Melbourne (daylight saving), after the ASX close, clear of the post run
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Tickers, comma or space separated (e.g. LPM,AAR). Empty = featured in the last 60 days"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: quotes
+  cancel-in-progress: false
+
+jobs:
+  quotes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Fetch
+        id: fetch
+        env:
+          TICKERS: ${{ github.event.inputs.tickers }}
+        run: |
+          set +e
+          if [ -n "$TICKERS" ]; then python3 publish/quotes.py "$TICKERS" | tee quotes.log
+          else python3 publish/quotes.py --featured 60 | tee quotes.log; fi
+          echo "rc=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Summary
+        run: |
+          { echo "### ASX quotes"; echo '```'; cat quotes.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit data/quotes
+        run: |
+          git config user.name "bss-bot"
+          git config user.email "bss-bot@users.noreply.github.com"
+          git add data/quotes
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "Quotes $(date -u +%F)"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
+
+      - name: Fail if a ticker got no quote
+        if: steps.fetch.outputs.rc != '0'
+        run: |
+          echo "::error::At least one ticker got no quote from either source (see the log above)."
+          exit 1
