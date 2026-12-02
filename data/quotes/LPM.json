@@ -1,6 +1,6 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-02 05:52",
+ "fetched_utc": "2026-12-02 05:55",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
@@ -16,19 +16,46 @@
   "volume": 218331,
   "xid": "715254613",
   "marketCap": 15151050,
-  "statusCode": ""
+  "statusCode": "",
+  "isin": "AU0000214082",
+  "priceClose": 0.09,
+  "priceDayHigh": 0.091,
+  "priceDayLow": 0.085,
+  "priceFiftyTwoWeekHigh": 0.2,
+  "priceFiftyTwoWeekLow": 0.085,
+  "volumeAverage": 139207.825,
+  "cashFlow": -2.55013,
+  "earningsPerShare": -0.00269,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 13.53107,
+  "totalAssets": 22.41166,
+  "totalLiabilities": 0.59134,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 168345000,
+  "yieldAnnual": 0
  },
  "asx_price": {
   "value": 0.085,
-  "date": null,
+  "date": "2026-12-02",
+  "kind": "close",
   "source": "ASX"
  },
  "market_cap": {
   "value": 15151050.0,
-  "date": null,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.085,
+  "date": "2026-12-02",
   "source": "ASX"
  },
  "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests"
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LPM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

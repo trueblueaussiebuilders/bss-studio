@@ -1,6 +1,6 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-02 05:52",
+ "fetched_utc": "2026-12-02 05:55",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
@@ -16,19 +16,47 @@
   "volume": 1479767,
   "xid": "473101127",
   "marketCap": 89194044,
-  "statusCode": ""
+  "statusCode": "",
+  "isin": "AU0000445603",
+  "priceClose": 0.031,
+  "priceDayHigh": 0.033,
+  "priceDayLow": 0.031,
+  "priceFiftyTwoWeekHigh": 0.21,
+  "priceFiftyTwoWeekLow": 0.028,
+  "volumeAverage": 14152906.352941,
+  "cashFlow": -21.25931,
+  "earningsPerShare": -0.0275,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 69.68,
+  "totalAssets": 27.3207,
+  "totalLiabilities": 3.32486,
+  "opCashFlowRevTTM": -5176.092,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 2877227221,
+  "yieldAnnual": 0
  },
  "asx_price": {
   "value": 0.032,
-  "date": null,
+  "date": "2026-12-02",
+  "kind": "close",
   "source": "ASX"
  },
  "market_cap": {
   "value": 89194044.0,
-  "date": null,
+  "date": "2026-12-02",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.032,
+  "date": "2026-12-02",
   "source": "ASX"
  },
  "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests"
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for AT4 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }
