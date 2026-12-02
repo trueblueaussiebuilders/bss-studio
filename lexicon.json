@@ -27,7 +27,8 @@
     "(\\d)\\s?%": "\\1 percent",
     "\\bA\\$": "",
     "\\bEPBC\\b": "E-P-B-C",
-    "\\bQMines\\b": "Q Mines"
+    "\\bQMines\\b": "Q Mines",
+    "\\bLei\\b": "Lay"
   },
   "ipa": {
     "Leeuwin": "lˈuːɪn",
@@ -71,6 +72,7 @@
     "Cerro": "sˈɛɹəʊ",
     "Bayo": "bˈaɪəʊ",
     "Coeur": "kˈɜː",
-    "Mandilla": "mandˈɪlə"
+    "Mandilla": "mandˈɪlə",
+    "Bynoe": "bˈaɪnəʊ"
   }
 }
