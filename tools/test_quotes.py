@@ -41,6 +41,11 @@ class H(http.server.BaseHTTPRequestHandler):
                 body = {"chart": {"result": None, "error": {"code": "Not Found"}}}
         elif "/asx-research/" in self.path:
             mode, body = STATE["asx"], ASX_BODY
+            if STATE["asx"] == "ks":     # the real ASX shape: header undated, shares in key-statistics
+                mode = "ok"
+                body = ({"data": {"numOfShares": 168345000, "priceClose": 0.09, "priceFiftyTwoWeekHigh": 0.2,
+                                  "priceFiftyTwoWeekLow": 0.085}} if "key-statistics" in self.path else
+                        {"data": {"priceLast": 0.099, "marketCap": 15151050, "symbol": "LPM"}})
             if STATE["asx"] == "undated":
                 mode, body = "ok", {"data": {k: v for k, v in ASX_BODY["data"].items() if k != "priceLastDate"}}
         elif self.path.startswith("/q/d/l/"):
@@ -133,6 +138,22 @@ def main():
           and q["asx_price"]["kind"] == "intraday")
     STATE["stooq"] = "nodata"
     check("stooq 'No data' is an error, not a crash", any(e.startswith("stooq") for e in Q.fetch("LPM")["errors"]))
+    STATE["yahoo"], STATE["stooq"], STATE["asx"] = "ok", "down", "ok"
+
+    # 6b. history grows run by run when no history source works (ASX-only, as on GitHub today)
+    STATE["yahoo"], STATE["stooq"], STATE["asx"] = "down", "down", "ks"
+    out2 = tempfile.mkdtemp()
+    for day, prev in (("2026-12-01", 0.1), ("2026-12-02", 0.09)):
+        Q.asx_day = lambda now=None, d=day: (d, "close")
+        q = Q.fetch("LPM")
+        Q.save(q, out2)
+    Q.asx_day = real
+    h = Q.load("LPM", out2)["history"]
+    check("ASX-only: previous close + close, merged across runs (official previous close wins)", h == [["2026-11-30", 0.09], ["2026-12-01", 0.09], ["2026-12-02", 0.099]])
+    q = Q.load("LPM", out2)
+    check("numOfShares read; market cap = shares x last price, not the header's",
+          q["shares"]["value"] == 168345000 and q["market_cap"]["value"] == round(168345000 * 0.099)
+          and q["range_52w"] == {"low": 0.085, "high": 0.2, "date": "2026-12-02", "source": "ASX"})
     STATE["yahoo"], STATE["stooq"], STATE["asx"] = "ok", "down", "ok"
 
     # 7. which day an undated ASX price belongs to (Sydney time)

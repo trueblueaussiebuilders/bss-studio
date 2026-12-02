@@ -138,7 +138,7 @@ def asx(ticker):
     out = {"asx_raw": flat}
     price = next((_num(data[k]) for k in ("priceLast", "lastPrice", "price") if _num(data.get(k)) is not None), None)
     mcap = next((_num(data[k]) for k in ("marketCap", "marketCapitalisation") if _num(data.get(k)) is not None), None)
-    shares = next((_num(data[k]) for k in ("numberOfShares", "sharesOnIssue", "sharesIssued")
+    shares = next((_num(data[k]) for k in ("numOfShares", "numberOfShares", "sharesOnIssue", "sharesIssued")
                    if _num(data.get(k)) is not None), None)
     when = next((str(data[k])[:10] for k in ("priceLastDate", "dateLast", "lastTradeDate", "priceDate")
                  if data.get(k)), None)
@@ -147,10 +147,22 @@ def asx(ticker):
         when, kind = asx_day()
     if price is not None:
         out["asx_price"] = {"value": price, "date": when, "kind": kind, "source": "ASX"}
-    if mcap is not None:
-        out["market_cap"] = {"value": mcap, "date": when, "source": "ASX"}
     if shares is not None:
         out["shares"] = {"value": shares, "date": when, "source": "ASX"}
+    if shares is not None and price is not None:
+        # the header's marketCap is priced at the PREVIOUS close (priceClose), so price it at the last price
+        out["market_cap"] = {"value": round(shares * price), "date": when, "source": "ASX shares x last price"}
+    elif mcap is not None:
+        out["market_cap"] = {"value": mcap, "date": None, "source": "ASX (previous close)"}
+    prev = _num(data.get("priceClose"))
+    if prev is not None and kind == "close":
+        d = datetime.date.fromisoformat(when) - datetime.timedelta(days=1)
+        while d.weekday() >= 5:
+            d -= datetime.timedelta(days=1)
+        out["asx_prev_close"] = [d.isoformat(), prev]
+    hi, lo = _num(data.get("priceFiftyTwoWeekHigh")), _num(data.get("priceFiftyTwoWeekLow"))
+    if hi is not None and lo is not None:
+        out["range_52w"] = {"low": lo, "high": hi, "date": when, "source": "ASX"}
     return out
 
 
@@ -171,6 +183,9 @@ def fetch(ticker):
         q["close"] = {k: ap[k] for k in ("value", "date", "source")}   # newer than the history's last day
         if q.get("history") and q["history"][-1][0] < ap["date"]:
             q["history"].append([ap["date"], ap["value"]])
+    pc = q.pop("asx_prev_close", None)
+    if pc and "history" not in q:
+        q["history"] = [pc] + ([[ap["date"], ap["value"]]] if ap and ap.get("kind") == "close" else [])
     if "market_cap" not in q and "shares" in q and "close" in q:
         q["market_cap"] = {"value": q["shares"]["value"] * q["close"]["value"], "date": q["close"]["date"],
                            "source": "shares x close"}
@@ -184,6 +199,13 @@ def save(q, out_dir=OUT_DIR):
     if not any(k in q for k in ("close", "asx_price", "market_cap")):
         return False
     os.makedirs(out_dir, exist_ok=True)
+    old = load(q["ticker"], out_dir) or {}
+    if old.get("history") or q.get("history"):
+        # grow our own history run by run (sources come and go): new rows win, keep ~13 months
+        rows = dict(map(tuple, old.get("history") or []))
+        rows.update(dict(map(tuple, q.get("history") or [])))
+        cutoff = (datetime.date.today() - datetime.timedelta(days=400)).isoformat()
+        q["history"] = [[d, rows[d]] for d in sorted(rows) if d >= cutoff]
     with open(os.path.join(out_dir, f"{q['ticker']}.json"), "w") as f:
         json.dump(q, f, indent=1)
         f.write("\n")
@@ -220,6 +242,8 @@ def summary(q):
         s.append(f"  mkt cap   {money(c['value'])}  {c.get('date') or ''}  ({c['source']})")
     if "shares" in q:
         s.append(f"  shares    {q['shares']['value']/1e6:,.1f}m")
+    if "range_52w" in q:
+        s.append(f"  52 weeks  A${q['range_52w']['low']:.4g} to A${q['range_52w']['high']:.4g}")
     h = q.get("history") or []
     if h:
         lo, hi = min(h, key=lambda r: r[1]), max(h, key=lambda r: r[1])
