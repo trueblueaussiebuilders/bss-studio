@@ -7,7 +7,8 @@ import datetime, http.server, json, os, sys, tempfile, threading
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, "publish"))
 
-STATE = {"yahoo": "ok", "asx": "ok", "hits": []}
+STATE = {"yahoo": "ok", "asx": "ok", "stooq": "down", "hits": []}
+STOOQ_CSV = "Date,Open,High,Low,Close,Volume\n2025-01-02,1,1,1,0.5,10\n2026-11-30,0.1,0.1,0.09,0.097,5000\n2026-12-01,0.1,0.1,0.09,0.096,5000\n"
 AEDT = 11 * 3600
 
 
@@ -40,6 +41,14 @@ class H(http.server.BaseHTTPRequestHandler):
                 body = {"chart": {"result": None, "error": {"code": "Not Found"}}}
         elif "/asx-research/" in self.path:
             mode, body = STATE["asx"], ASX_BODY
+            if STATE["asx"] == "undated":
+                mode, body = "ok", {"data": {k: v for k, v in ASX_BODY["data"].items() if k != "priceLastDate"}}
+        elif self.path.startswith("/q/d/l/"):
+            if STATE["stooq"] == "down":
+                self.send_response(503); self.end_headers(); return
+            b = STOOQ_CSV.encode() if STATE["stooq"] == "ok" else b"No data"
+            self.send_response(200); self.send_header("Content-Length", str(len(b))); self.end_headers()
+            self.wfile.write(b); return
         else:
             mode, body = "down", None
         if mode == "down":
@@ -56,10 +65,10 @@ def main():
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), H)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
-    os.environ.update(QUOTE_YAHOO_BASE=base, QUOTE_YAHOO_BASE2=base, QUOTE_ASX_BASE=base, QUOTE_TIMEOUT="3",
+    os.environ.update(QUOTE_YAHOO_BASE=base, QUOTE_YAHOO_BASE2=base, QUOTE_ASX_BASE=base, QUOTE_STOOQ_BASE=base, QUOTE_TIMEOUT="3",
                       NO_PROXY="127.0.0.1,localhost", no_proxy="127.0.0.1,localhost")
     import quotes as Q
-    Q.YAHOO = Q.YAHOO2 = Q.ASX = base
+    Q.YAHOO = Q.YAHOO2 = Q.ASX = Q.STOOQ = base
     out = tempfile.mkdtemp()
     fails = []
 
@@ -107,7 +116,33 @@ def main():
     rc = Q.main(["LPM", "XYZ", "--show", "--out", out])
     check("--show uses no network", rc == 0 and not STATE["hits"])
 
-    # 6. featured window
+    # 6. Yahoo rate-limited (what GitHub's runners get): Stooq gives history; an undated ASX price is dated by
+    #    the fetch time and, after the close, becomes the close and the history's last row
+    STATE["yahoo"], STATE["stooq"], STATE["asx"] = "down", "ok", "undated"
+    real = Q.asx_day
+    Q.asx_day = lambda now=None: ("2026-12-02", "close")
+    q = Q.fetch("LPM")
+    Q.asx_day = real
+    check("stooq history used, old rows trimmed", q["history"][0] == ["2026-11-30", 0.097])
+    check("dated ASX close is newer, so it's the close and joins the history",
+          q["close"] == {"value": 0.099, "date": "2026-12-02", "source": "ASX"} and q["history"][-1] == ["2026-12-02", 0.099])
+    Q.asx_day = lambda now=None: ("2026-12-02", "intraday")
+    q = Q.fetch("LPM")
+    Q.asx_day = real
+    check("intraday ASX price never becomes the close", q["close"]["source"] == "Stooq" and q["close"]["date"] == "2026-12-01"
+          and q["asx_price"]["kind"] == "intraday")
+    STATE["stooq"] = "nodata"
+    check("stooq 'No data' is an error, not a crash", any(e.startswith("stooq") for e in Q.fetch("LPM")["errors"]))
+    STATE["yahoo"], STATE["stooq"], STATE["asx"] = "ok", "down", "ok"
+
+    # 7. which day an undated ASX price belongs to (Sydney time)
+    U = lambda s: datetime.datetime.fromisoformat(s).replace(tzinfo=datetime.timezone.utc)
+    check("Wed 4:52pm AEDT = that day's close", real(U("2026-12-02 05:52")) == ("2026-12-02", "close"))
+    check("Wed 1pm AEDT = intraday", real(U("2026-12-02 02:00")) == ("2026-12-02", "intraday"))
+    check("Mon 9am AEDT = Friday's close", real(U("2026-11-29 22:00")) == ("2026-11-27", "close"))
+    check("Sunday = Friday's close", real(U("2026-11-29 03:00")) == ("2026-11-27", "close"))
+
+    # 8. featured window
     fp = os.path.join(out, "featured.txt")
     open(fp, "w").write("# date ticker\n2026-11-30 AT4\n2026-10-01 OLD\n2026-12-02 LPM\n2026-11-30 AT4\n")
     check("featured(): last N days, no repeats", Q.featured(30, fp, datetime.date(2026, 12, 2)) == ["AT4", "LPM"])
