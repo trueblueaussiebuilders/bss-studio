@@ -1,29 +1,29 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-02 10:08",
+ "fetched_utc": "2026-12-03 10:28",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
   "priceAsk": 0.15,
   "priceBid": 0.145,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.145,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 3.448275862068969,
+  "priceLast": 0.15,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AAR",
-  "volume": 2097837,
+  "volume": 2643812,
   "xid": "36295",
   "marketCap": 265246608,
   "statusCode": "",
   "isin": "AU000000AAR7",
   "priceClose": 0.145,
-  "priceDayHigh": 0.15,
-  "priceDayLow": 0.14,
+  "priceDayHigh": 0.155,
+  "priceDayLow": 0.145,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 3588045.433333,
+  "volumeAverage": 3586353.444444,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.145,
-  "date": "2026-12-02",
+  "value": 0.15,
+  "date": "2026-12-03",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1829286953.0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 265246608,
-  "date": "2026-12-02",
+  "value": 274393043,
+  "date": "2026-12-03",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.105,
   "high": 0.295,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "close": {
-  "value": 0.145,
-  "date": "2026-12-02",
+  "value": 0.15,
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "history": [
@@ -74,10 +74,14 @@
   [
    "2026-12-02",
    0.145
+  ],
+  [
+   "2026-12-03",
+   0.15
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AAR.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for AAR ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

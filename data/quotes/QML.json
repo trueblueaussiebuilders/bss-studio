@@ -1,35 +1,35 @@
 {
  "ticker": "QML",
- "fetched_utc": "2026-12-02 10:08",
+ "fetched_utc": "2026-12-03 10:26",
  "asx_raw": {
   "dateListed": "2021-05-06",
   "displayName": "QMINES LIMITED",
-  "priceAsk": 0.051000000000000004,
-  "priceBid": 0.05,
-  "priceChange": -0.001999999999999995,
-  "priceChangePercent": -3.8461538461538365,
-  "priceLast": 0.05,
+  "priceAsk": 0.052000000000000005,
+  "priceBid": 0.049,
+  "priceChange": -0.0010000000000000009,
+  "priceChangePercent": -2.0000000000000018,
+  "priceLast": 0.049,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "QML",
-  "volume": 701313,
+  "volume": 3788885,
   "xid": "650670801",
-  "marketCap": 45597737,
+  "marketCap": 43843978,
   "statusCode": "",
   "isin": "AU0000141533",
-  "priceClose": 0.052,
-  "priceDayHigh": 0.051500000000000004,
-  "priceDayLow": 0.05,
+  "priceClose": 0.05,
+  "priceDayHigh": 0.05,
+  "priceDayLow": 0.048,
   "priceFiftyTwoWeekHigh": 0.084,
   "priceFiftyTwoWeekLow": 0.043,
-  "volumeAverage": 1831193.295455,
+  "volumeAverage": 1868431.375,
   "cashFlow": -10.79015,
   "earningsPerShare": -0.00758,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 41.34745,
+  "enterprisevalue": 39.59369,
   "totalAssets": 48.54943,
   "totalLiabilities": 11.10439,
   "opCashFlowRevTTM": -4165.746,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.05,
-  "date": "2026-12-02",
+  "value": 0.049,
+  "date": "2026-12-03",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 876879555.0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 43843978,
-  "date": "2026-12-02",
+  "value": 42967098,
+  "date": "2026-12-03",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.043,
   "high": 0.084,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "close": {
-  "value": 0.05,
-  "date": "2026-12-02",
+  "value": 0.049,
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "history": [
@@ -74,10 +74,14 @@
   [
    "2026-12-02",
    0.05
+  ],
+  [
+   "2026-12-03",
+   0.049
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/QML.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for QML ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

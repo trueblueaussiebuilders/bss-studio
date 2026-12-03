@@ -1,35 +1,35 @@
 {
  "ticker": "LM1",
- "fetched_utc": "2026-12-02 10:07",
+ "fetched_utc": "2026-12-03 10:23",
  "asx_raw": {
   "dateListed": "2023-03-29",
   "displayName": "LEEUWIN METALS LTD",
-  "priceAsk": 0.19,
-  "priceBid": 0.18,
-  "priceChange": -0.010000000000000009,
-  "priceChangePercent": -5.000000000000004,
-  "priceLast": 0.19,
+  "priceAsk": 0.18,
+  "priceBid": 0.17,
+  "priceChange": -0.01999999999999999,
+  "priceChangePercent": -10.52631578947368,
+  "priceLast": 0.17,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LM1",
-  "volume": 7987,
+  "volume": 91407,
   "xid": "786879102",
-  "marketCap": 26289712,
+  "marketCap": 24975226,
   "statusCode": "",
   "isin": "AU0000268286",
-  "priceClose": 0.2,
-  "priceDayHigh": 0.19,
-  "priceDayLow": 0.18,
+  "priceClose": 0.19,
+  "priceDayHigh": 0.18,
+  "priceDayLow": 0.17,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.135,
-  "volumeAverage": 197220.670455,
+  "volumeAverage": 196031.752809,
   "cashFlow": -4.67032,
   "earningsPerShare": -0.01397,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 22.60084,
+  "enterprisevalue": 21.28636,
   "totalAssets": 12.96907,
   "totalLiabilities": 2.5016,
   "opCashFlowRevTTM": -707.2846,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.19,
-  "date": "2026-12-02",
+  "value": 0.17,
+  "date": "2026-12-03",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 131448558.0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 24975226,
-  "date": "2026-12-02",
+  "value": 22346255,
+  "date": "2026-12-03",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.135,
   "high": 0.295,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "close": {
-  "value": 0.19,
-  "date": "2026-12-02",
+  "value": 0.17,
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "history": [
@@ -74,10 +74,14 @@
   [
    "2026-12-02",
    0.19
+  ],
+  [
+   "2026-12-03",
+   0.17
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LM1.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for LM1 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

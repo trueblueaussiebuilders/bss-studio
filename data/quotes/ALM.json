@@ -1,6 +1,6 @@
 {
  "ticker": "ALM",
- "fetched_utc": "2026-12-02 10:07",
+ "fetched_utc": "2026-12-03 10:23",
  "asx_raw": {
   "dateListed": "2007-04-18",
   "displayName": "ALMA METALS LIMITED",
@@ -13,7 +13,7 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ALM",
-  "volume": 81060,
+  "volume": 183,
   "xid": "6932183",
   "marketCap": 15808988,
   "statusCode": "",
@@ -23,7 +23,7 @@
   "priceDayLow": 0.006,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.005,
-  "volumeAverage": 2018007.705882,
+  "volumeAverage": 2017307.682353,
   "cashFlow": -4.08816,
   "earningsPerShare": -0.00146,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.006,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2634831389.0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "market_cap": {
   "value": 15808988,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.005,
   "high": 0.024,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "close": {
   "value": 0.006,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "history": [
@@ -74,10 +74,14 @@
   [
    "2026-12-02",
    0.006
+  ],
+  [
+   "2026-12-03",
+   0.006
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ALM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for ALM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

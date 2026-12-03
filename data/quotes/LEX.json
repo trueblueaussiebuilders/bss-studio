@@ -1,29 +1,29 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-02 10:08",
+ "fetched_utc": "2026-12-03 10:26",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
   "priceAsk": 0.073,
-  "priceBid": 0.068,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.067,
+  "priceBid": 0.069,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 7.4626865671641855,
+  "priceLast": 0.07200000000000001,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 10600,
+  "volume": 371,
   "xid": "278016",
   "marketCap": 18573749,
   "statusCode": "",
   "isin": "VGG5520W1023",
   "priceClose": 0.067,
-  "priceDayHigh": 0.067,
-  "priceDayLow": 0.067,
+  "priceDayHigh": 0.07200000000000001,
+  "priceDayLow": 0.069,
   "priceFiftyTwoWeekHigh": 0.36,
   "priceFiftyTwoWeekLow": 0.066,
-  "volumeAverage": 141930.367089,
+  "volumeAverage": 141787.607595,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.067,
-  "date": "2026-12-02",
+  "value": 0.07200000000000001,
+  "date": "2026-12-03",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 18573749,
-  "date": "2026-12-02",
+  "value": 19959850,
+  "date": "2026-12-03",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.066,
   "high": 0.36,
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "close": {
-  "value": 0.067,
-  "date": "2026-12-02",
+  "value": 0.07200000000000001,
+  "date": "2026-12-03",
   "source": "ASX"
  },
  "history": [
@@ -74,10 +74,14 @@
   [
    "2026-12-02",
    0.067
+  ],
+  [
+   "2026-12-03",
+   0.07200000000000001
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LEX.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for LEX ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }
