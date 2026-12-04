@@ -50,6 +50,7 @@ See `CONTENT.md` for the spec format and editorial rules, and `BRAND.md` for the
 - `engine/render.py` header, subtitles and the cover (the hook `stat` appears on the cover; `tools/test_cover.py` tests it and the header/cover checks)
 - `engine/layout.py` layout guard (also checks the header and the cover's grid crop): renders each scene's rest frame with a recorder on and flags overlapping cards or labels, text crossing a card edge or other text, anything off screen, in the subtitle zone or under the closing disclaimer card (`tools/test_layout.py` tests it)
 - `engine/scenes.py` hook: optional `stat` count-up and the quicker first cut (`voice.HOOK_GAP`); `tools/test_hook.py` tests it, plus the overseas locator inset (`geo.inset_region`)
+- `engine/scenes.py` big: text figures count up (`count_text`) and optional `parts` breakdown cards; `tools/test_big.py` tests both
 - `assets/fonts` Inter Tight, Instrument Serif, JetBrains Mono (all SIL OFL). `assets/geo` Natural Earth outlines via world-atlas
 - `publish/insights.py` writes `insights.csv` (one row per post, latest numbers; `tools/test_insights.py` tests it offline)
 - `data/quotes/` dated ASX closes, market cap, shares and daily close history per ticker (written by quote.yml)

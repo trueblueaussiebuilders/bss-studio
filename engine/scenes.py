@@ -3,6 +3,7 @@
 Scene types: hook, map, stats, bars, timeline, versus, list, line, intercept, stack, big, outro.
 """
 import math
+import re
 import cairo
 from engine.style import *          # noqa: F401,F403
 from engine import geo, swan
@@ -699,22 +700,76 @@ def stack(ctx, sc, t, D, env):
 
 
 # ---------------------------------------------------------------- one big number
+_LEAD_NUM = re.compile(r"^((?:~|≈|<|>|\+|-|−)?(?:A\$|US\$|C\$|\$|£|€)?)(\d[\d,]*(?:\.\d+)?)(.*)$", re.S)
+
+
+def count_text(txt, p=1.0):
+    """A text figure with a leading number ("16x", "89%", "2.0Mt", "~A$23m", "1,269 g/t") shown p of the way
+    through its count-up, keeping its decimals and thousands commas. Anything else ("Granted", "Q2 2027",
+    "5-10%", "1:4") is returned unchanged, and p >= 1 always returns the exact original text."""
+    m = _LEAD_NUM.match(txt or "")
+    if p >= 1 or not m: return txt
+    pre, num, post = m.groups()
+    if post[:1] in tuple("0123456789:.,-–") or post.lstrip()[:2].lower() == "to": return txt
+    if post[:1] == "/" and post[1:2].isdigit(): return txt
+    dp = len(num.split(".")[1]) if "." in num else 0
+    v = float(num.replace(",", "")) * max(0.0, p)
+    return pre + (f"{v:,.{dp}f}" if "," in num else f"{v:.{dp}f}") + post
+
+
+def big_value(item, p=1.0):
+    """value_of for the big scene and its parts: numbers count up, and text figures with a leading number
+    count up too unless the item sets count: False."""
+    if "text" in item: return item["text"] if item.get("count", True) is False else count_text(item["text"], p)
+    return fmt(item["value"] * p, item)
+
+
+BIG_NUM = (0.35, 1.4)           # the big number's count-up (start, length), scene time
+BIG_PARTS = (0.95, 0.22, 1.0)   # parts: first card appears, gap between cards, each card's count-up length
+BIG_PART_H = 170
+
+
 def big(ctx, sc, t, D, env):
     top = heading(ctx, sc, t, env)
     zx, zy, zw, zh = zone(top)
-    p = ease_out(prog(t, 0.35, 0.6))
-    cp = ease_out(prog(t, 0.35, 1.4))
-    v = value_of(sc, cp)
+    parts = sc.get("parts", [])[:3]
+    p = ease_out(prog(t, BIG_NUM[0], 0.6))
+    cp = ease_out(prog(t, *BIG_NUM))
+    v = big_value(sc, cp)
     size = sc.get("size", 210)
-    while width(ctx, v, SERIF, size) > zw and size > 80: size -= 6
-    cy = zy + zh * 0.45
+    full = big_value(sc)
+    while width(ctx, full, SERIF, size) > zw and size > 80: size -= 6
+    cy = zy + zh * (0.30 if parts else 0.45)
     text(ctx, v, W / 2, cy + (1 - p) * 40, SERIF, size, env["accent"] if sc.get("accent", True) else INK, p, align="center")
     q = ease_out(prog(t, 0.7, 0.6))
-    for k, ln in enumerate(wrap(ctx, sc.get("caption", ""), SANS_MED, 38, zw - 60)[:3]):
+    cap = wrap(ctx, sc.get("caption", ""), SANS_MED, 38, zw - 60)[:3]
+    for k, ln in enumerate(cap):
         text(ctx, ln, W / 2, cy + 90 + k * 50, SANS_MED, 38, INK, q, align="center")
+    y = cy + 90 + 3 * 50 + 10
+    if parts:   # a row of 2-3 breakdown cards that tick in and count up under the caption
+        gap = 22; cw = (zw - gap * (len(parts) - 1)) / len(parts)
+        py = cy + 90 + max(1, len(cap)) * 50 + 22
+        for i, it in enumerate(parts):
+            t0 = BIG_PARTS[0] + i * BIG_PARTS[1]
+            a = ease_out(prog(t, t0, 0.5))
+            if a <= 0: continue
+            x = zx + i * (cw + gap); yy = py + (1 - a) * 30
+            card(ctx, x, yy, cw, BIG_PART_H, a)
+            lab = it.get("label", "").upper(); ls = 22
+            while width(ctx, lab, MONO, ls, 0.06) > cw - 48 and ls > 15: ls -= 1
+            text(ctx, lab, x + 24, yy + 46, MONO, ls, MUTED, a, tracking=0.06)
+            val = big_value(it, ease_out(prog(t, t0 + 0.1, BIG_PARTS[2])))
+            vs = 56
+            while width(ctx, big_value(it), MONO_BOLD, vs) > cw - 48 and vs > 28: vs -= 2
+            text(ctx, val, x + 24, yy + 118, MONO_BOLD, vs, env["accent"] if it.get("highlight") else INK, a)
+            if it.get("note"):
+                ns = 22
+                while width(ctx, it["note"], SANS, ns) > cw - 48 and ns > 16: ns -= 1
+                text(ctx, it["note"], x + 24, yy + BIG_PART_H - 22, SANS, ns, MUTED, a)
+        y = py + BIG_PART_H + 46
     if sc.get("sub"):   # wraps to two lines rather than running off the screen
         for k, ln in enumerate(wrap(ctx, sc["sub"], MONO, 22, zw - 40)[:2]):
-            text(ctx, ln, W / 2, cy + 90 + 3 * 50 + 10 + k * 32, MONO, 22, MUTED, q, align="center")
+            text(ctx, ln, W / 2, y + k * 32, MONO, 22, MUTED, q, align="center")
 
 
 # ---------------------------------------------------------------- outro
@@ -740,13 +795,14 @@ def outro(ctx, sc, t, D, env):
 
 
 # ---------------------------------------------------------------- sound cues
-def settles(item, start, dur):
+def settles(item, start, dur, value=None):
     """Animation time at which an ease-out count-up first shows its final value (what the eye reads as the
     number landing), never earlier than 60% of the way through the count."""
-    final = value_of(item)
+    value = value or value_of
+    final = value(item)
     for k in range(int(dur / 0.01) + 1):
         t = start + k * 0.01
-        if k * 0.01 >= dur * 0.6 and value_of(item, ease_out(prog(t, start, dur))) == final: return t
+        if k * 0.01 >= dur * 0.6 and value(item, ease_out(prog(t, start, dur))) == final: return t
     return start + dur
 
 
@@ -773,7 +829,9 @@ def cues(sc, D):
         if hl: out.append((0.6 + hl[0] * 0.18 + 1.0, "hit"))           # highlighted bar finishes growing
         if sc.get("callout"): out.append((0.6 + len(items) * 0.18 + 0.8, "tick"))
     elif ty == "big":
-        out.append((settles(sc, 0.35, 1.4) if "value" in sc else 0.35, "hit"))   # number lands / text arrives
+        counts = "value" in sc or big_value(sc, 0.5) != big_value(sc)
+        out.append((settles(sc, *BIG_NUM, value=big_value) if counts else BIG_NUM[0], "hit"))   # number lands
+        out += [(BIG_PARTS[0] + i * BIG_PARTS[1], "tick") for i in range(len(sc.get("parts", [])[:3]))]
     elif ty == "catalysts":
         n = len(sc["items"][:4]); spread = max(0.6, D * 0.62 / n)
         out += [(0.45 + i * spread, "tick") for i in range(n)]

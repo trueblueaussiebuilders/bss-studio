@@ -29,7 +29,10 @@ SCENES = [
 
     {"type": "big", "label": "The resource", "title": "Three metals, *one deposit*",
      "value": 32.7, "suffix": "Mt", "dp": 1, "caption": "at 0.16% tin equivalent, July 2026",
-     "sub": "36.8kt tin, 1.14m mtu tungsten oxide, 9.9Moz silver. 61% Inferred.",
+     "parts": [{"label": "Tin", "value": 36.8, "suffix": "kt", "dp": 1},
+               {"label": "Tungsten (WO3)", "value": 1.14, "suffix": "m mtu", "dp": 2},
+               {"label": "Silver", "value": 9.9, "suffix": "Moz", "dp": 1}],
+     "sub": "Contained metal. 19.9Mt (61%) is Inferred.",
      "say": "The July resource: thirty-three million tonnes, holding tin, tungsten and silver."},
 
     {"type": "intercept", "label": "The drilling", "title": "Shallow tin, *new* tungsten",

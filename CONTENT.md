@@ -55,5 +55,5 @@ Optional `META["sfx"]`: sound design on the reveals is automatic (a soft tick as
 | `timeline` | `events: [{when, text, done}]` (max 5) | history or a longer calendar |
 | `versus` | `for: {title, points}`, `against: {title, points}` | both sides (always include) |
 | `list` | `items: [str]` (max 5) | risks, steps, explainers |
-| `big` | `value`+`prefix`/`suffix` or `text`, `caption`, `sub` (wraps to two lines) | one number that matters |
+| `big` | `value`+`prefix`/`suffix` or `text`, `caption`, optional `parts: [{label, value, prefix, suffix, dp, note, highlight} or {label, text}]` (2 to 3), `sub` (wraps to two lines), `count: false` | one number that matters. A `text` figure with a leading number ("16x", "89%", "~A$23m") counts up like a `value` (`count: false` keeps it static; ranges and dates never count). `parts` adds a row of breakdown cards under the caption that tick in and count up (e.g. the contained tin, tungsten and silver behind a resource): use it instead of cramming figures into `sub`, which is small print |
 | `outro` | optional `cta`, `disclaimer` | not used any more (kept for old videos) |

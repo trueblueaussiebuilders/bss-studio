@@ -36,6 +36,8 @@ Maps show lakes for context (from 27 Nov 2026), so inland close-ups aren't an em
 
 The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s.
 
+The `big` scene's number always counts up, including text figures like "16x" (from 4 Dec 2026), and its optional breakdown cards (`parts`) tick in one by one under the caption: dark cards like the stats cards, label in small mono caps, value in mono bold (56px, shrinking to fit), the highlighted one in the accent red. The number sits higher when there are parts, so the scene fills the zone instead of leaving a gap above the subtitles.
+
 ## Cover
 
 Ticker (or the Sunday cover word) big in serif, the cover line under it with one red italic word, then the headline number in the accent red with a red underline and its caption in small mono caps (from 30 Nov 2026), then the element tile, company name and the red "THE BREAKDOWN" / "SUNDAY BRIEF" pill. The number is the hook's `stat`, so the grid shows the same figure the video opens on. Everything sits inside the middle 3:4 (y 240 to 1680), which is what the profile grid shows.

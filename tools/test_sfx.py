@@ -39,7 +39,9 @@ check("hook: one hit (stat) and chip ticks", [k for _, k in c].count("hit") == 1
 check("hook hit lands by ~1.5s real time", 0.8 < [t for t, k in c if k == "hit"][0] / SLOW < 1.5)
 check("hook without a stat: no hit", "hit" not in [k for _, k in scenes.cues({"type": "hook", "title": "x"}, 4.0)])
 check("map with pins: one drop", [k for _, k in scenes.cues({"type": "map", "pins": [{"lat": 0, "lon": 0}]}, 6.0)] == ["drop"])
-check("big text value: hit as it arrives", scenes.cues({"type": "big", "text": "16x"}, 5.0) == [(0.35, "hit")])
+check("big text figure (16x) counts up: hit as it lands", scenes.cues({"type": "big", "text": "16x"}, 5.0)
+      == [(scenes.settles({"text": "16x"}, 0.35, 1.4, value=scenes.big_value), "hit")])
+check("big non-numeric text: hit as it arrives", scenes.cues({"type": "big", "text": "Granted"}, 5.0) == [(0.35, "hit")])
 check("cues never fall in the scene's last 0.3s", all(t < 1.2 - 0.3 for t, _ in scenes.cues(
     {"type": "list", "items": ["a", "b", "c", "d", "e"]}, 1.2)))
 
