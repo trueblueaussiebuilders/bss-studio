@@ -1,35 +1,35 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-03 10:28",
+ "fetched_utc": "2026-12-04 08:59",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
-  "priceAsk": 0.15,
-  "priceBid": 0.145,
-  "priceChange": 0.0050000000000000044,
-  "priceChangePercent": 3.448275862068969,
-  "priceLast": 0.15,
+  "priceAsk": 0.155,
+  "priceBid": 0.14,
+  "priceChange": -0.0050000000000000044,
+  "priceChangePercent": -3.3333333333333366,
+  "priceLast": 0.145,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AAR",
-  "volume": 2643812,
+  "volume": 2649732,
   "xid": "36295",
-  "marketCap": 265246608,
+  "marketCap": 274393043,
   "statusCode": "",
   "isin": "AU000000AAR7",
-  "priceClose": 0.145,
-  "priceDayHigh": 0.155,
+  "priceClose": 0.15,
+  "priceDayHigh": 0.16,
   "priceDayLow": 0.145,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 3586353.444444,
+  "volumeAverage": 3598708.677778,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 200.6969,
+  "enterprisevalue": 209.8433,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.15,
-  "date": "2026-12-03",
+  "value": 0.145,
+  "date": "2026-12-04",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1829286953.0,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 274393043,
-  "date": "2026-12-03",
+  "value": 265246608,
+  "date": "2026-12-04",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.105,
   "high": 0.295,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "close": {
-  "value": 0.15,
-  "date": "2026-12-03",
+  "value": 0.145,
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "history": [
@@ -78,6 +78,10 @@
   [
    "2026-12-03",
    0.15
+  ],
+  [
+   "2026-12-04",
+   0.145
   ]
  ],
  "errors": [

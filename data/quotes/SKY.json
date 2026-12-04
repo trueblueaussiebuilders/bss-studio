@@ -1,6 +1,6 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-04 05:45",
+ "fetched_utc": "2026-12-04 09:01",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
@@ -23,7 +23,7 @@
   "priceDayLow": 0.1325,
   "priceFiftyTwoWeekHigh": 0.28,
   "priceFiftyTwoWeekLow": 0.071,
-  "volumeAverage": 1824733,
+  "volumeAverage": 1798100.267442,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,

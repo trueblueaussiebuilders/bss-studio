@@ -1,35 +1,35 @@
 {
  "ticker": "QML",
- "fetched_utc": "2026-12-03 10:26",
+ "fetched_utc": "2026-12-04 08:57",
  "asx_raw": {
   "dateListed": "2021-05-06",
   "displayName": "QMINES LIMITED",
-  "priceAsk": 0.052000000000000005,
+  "priceAsk": 0.051000000000000004,
   "priceBid": 0.049,
-  "priceChange": -0.0010000000000000009,
-  "priceChangePercent": -2.0000000000000018,
-  "priceLast": 0.049,
+  "priceChange": 0.0010000000000000009,
+  "priceChangePercent": 2.040816326530614,
+  "priceLast": 0.05,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "QML",
-  "volume": 3788885,
+  "volume": 19999,
   "xid": "650670801",
-  "marketCap": 43843978,
+  "marketCap": 42967098,
   "statusCode": "",
   "isin": "AU0000141533",
-  "priceClose": 0.05,
+  "priceClose": 0.049,
   "priceDayHigh": 0.05,
-  "priceDayLow": 0.048,
+  "priceDayLow": 0.05,
   "priceFiftyTwoWeekHigh": 0.084,
   "priceFiftyTwoWeekLow": 0.043,
-  "volumeAverage": 1868431.375,
+  "volumeAverage": 1853764.329545,
   "cashFlow": -10.79015,
   "earningsPerShare": -0.00758,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 39.59369,
+  "enterprisevalue": 38.71681,
   "totalAssets": 48.54943,
   "totalLiabilities": 11.10439,
   "opCashFlowRevTTM": -4165.746,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.049,
-  "date": "2026-12-03",
+  "value": 0.05,
+  "date": "2026-12-04",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 876879555.0,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 42967098,
-  "date": "2026-12-03",
+  "value": 43843978,
+  "date": "2026-12-04",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.043,
   "high": 0.084,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "close": {
-  "value": 0.049,
-  "date": "2026-12-03",
+  "value": 0.05,
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "history": [
@@ -78,6 +78,10 @@
   [
    "2026-12-03",
    0.049
+  ],
+  [
+   "2026-12-04",
+   0.05
   ]
  ],
  "errors": [

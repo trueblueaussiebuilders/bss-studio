@@ -1,35 +1,35 @@
 {
  "ticker": "VKA",
- "fetched_utc": "2026-12-03 10:22",
+ "fetched_utc": "2026-12-04 08:53",
  "asx_raw": {
   "dateListed": "2010-05-12",
   "displayName": "VIKING MINES LIMITED",
   "priceAsk": 0.009000000000000001,
   "priceBid": 0.008,
-  "priceChange": 0.0010000000000000009,
-  "priceChangePercent": 12.50000000000001,
+  "priceChange": 1.734723475976807e-18,
+  "priceChangePercent": 1.927470528863119e-14,
   "priceLast": 0.009000000000000001,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VKA",
-  "volume": 477757,
+  "volume": 789852,
   "xid": "23718456",
-  "marketCap": 20609145,
+  "marketCap": 23185289,
   "statusCode": "",
   "isin": "AU000000VKA8",
-  "priceClose": 0.008,
+  "priceClose": 0.009,
   "priceDayHigh": 0.009000000000000001,
-  "priceDayLow": 0.0085,
+  "priceDayLow": 0.008,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.006,
-  "volumeAverage": 8298779.522222,
+  "volumeAverage": 8112752.2,
   "cashFlow": -3.49039,
   "earningsPerShare": -0.00254,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 17.39124,
+  "enterprisevalue": 19.96738,
   "totalAssets": 7.76704,
   "totalLiabilities": 0.73351,
   "opCashFlowRevTTM": -899.3069,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.009000000000000001,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2576143185.0,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "market_cap": {
   "value": 23185289,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.006,
   "high": 0.024,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "close": {
   "value": 0.009000000000000001,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "source": "ASX"
  },
  "history": [
@@ -77,6 +77,10 @@
   ],
   [
    "2026-12-03",
+   0.009
+  ],
+  [
+   "2026-12-04",
    0.009000000000000001
   ]
  ],
