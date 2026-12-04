@@ -1,0 +1,82 @@
+{
+ "ticker": "SKY",
+ "fetched_utc": "2026-12-04 05:45",
+ "asx_raw": {
+  "dateListed": "2004-03-11",
+  "displayName": "SKY METALS LIMITED",
+  "priceAsk": 0.14,
+  "priceBid": 0.13,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.14,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "SKY",
+  "volume": 274385,
+  "xid": "228662",
+  "marketCap": 140010174,
+  "statusCode": "",
+  "isin": "AU0000049637",
+  "priceClose": 0.14,
+  "priceDayHigh": 0.14,
+  "priceDayLow": 0.1325,
+  "priceFiftyTwoWeekHigh": 0.28,
+  "priceFiftyTwoWeekLow": 0.071,
+  "volumeAverage": 1824733,
+  "cashFlow": -10.80072,
+  "earningsPerShare": -0.00599,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 122.609,
+  "totalAssets": 43.61435,
+  "totalLiabilities": 1.53258,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 1000072674,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.14,
+  "date": "2026-12-04",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 1000072674.0,
+  "date": "2026-12-04",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 140010174,
+  "date": "2026-12-04",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.071,
+  "high": 0.28,
+  "date": "2026-12-04",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.14,
+  "date": "2026-12-04",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-03",
+   0.14
+  ],
+  [
+   "2026-12-04",
+   0.14
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SKY.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: <urlopen error timed out>"
+ ]
+}
