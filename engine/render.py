@@ -2,7 +2,7 @@
 import math
 import cairo
 from engine.style import *          # noqa: F401,F403
-from engine import scenes, swan
+from engine import scenes, series, swan
 
 DEFAULT_DISCLAIMER = ("General information only, not financial advice. It doesn't consider your objectives or "
                       "situation. Speculative stocks are high risk and can lose most or all of their value. "
@@ -36,6 +36,8 @@ def header(ctx, spec, tl, t, idx):
     swan.draw(ctx, X0 - 4, 112, 58, body=INK, beak=ACCENT, eye=BG)
     text(ctx, "BLACK SWAN STOCKS", X0 + 66, 154, SANS_SEMI, 25, INK, 1, tracking=0.16)
     chip = f"ASX:{m['ticker']}" if m.get("ticker") else m.get("chip", "SUNDAY BRIEF")
+    no = series.number(spec)
+    if no: chip = f"{chip}  {series.label(no)}"   # the Sunday brief's issue number, on every scene
     w_ = width(ctx, chip, MONO_BOLD, 24) + 36
     rrect(ctx, X1 - w_, 120, w_, 48, 24); rgba(ctx, INK, 0.9); ctx.set_line_width(2); ctx.stroke()
     text(ctx, chip, X1 - w_ / 2, 152, MONO_BOLD, 24, INK, 1, align="center")
@@ -147,6 +149,17 @@ def cover_stat_place(ctx, spec, top):
     return None
 
 
+def cover_series_mark(ctx, no):
+    """Issue number in the cover's top-right corner, level with the wordmark, so the Sunday series reads on the grid:
+    a red italic 'Nº' and a big serif number, with 'SUNDAY BRIEF' in small mono caps above."""
+    num, size = f"{no:02d}", 150
+    right, base = X1, 410
+    nw = width(ctx, num, SERIF, size)
+    text(ctx, num, right - nw, base, SERIF, size, INK, 1)
+    text(ctx, "N\u00ba", right - nw - 12, base, SERIF_IT, 64, ACCENT, 1, align="right")
+    text(ctx, "SUNDAY BRIEF", right, base - 118, MONO, 20, MUTED, 1, align="right", tracking=0.1)
+
+
 def draw_cover(spec, tl=None):
     """Static Reel cover. The profile grid crops to the middle 3:4, so everything sits in y 260-1660."""
     m = spec.META
@@ -157,6 +170,8 @@ def draw_cover(spec, tl=None):
     sym, num, name, col = env["commodity"]
     swan.draw(ctx, X0 - 4, 300, 64, body=INK, beak=ACCENT, eye=BG)
     text(ctx, "BLACK SWAN STOCKS", X0 + 72, 346, SANS_SEMI, 27, INK, 1, tracking=0.16)
+    no = series.number(spec)
+    if no: cover_series_mark(ctx, no)
     big_txt = m.get("ticker") or m.get("cover_word", "SUNDAY")
     size = 330 if len(big_txt) <= 3 else 250
     while width(ctx, big_txt, SERIF, size) > X1 - X0 and size > 120: size -= 10
