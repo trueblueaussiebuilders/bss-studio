@@ -34,6 +34,8 @@ Maps open wide and zoom in: every map scene starts on the whole of Australia (or
 
 Maps show lakes for context (from 27 Nov 2026), so inland close-ups aren't an empty field: salt lakes are pale pans (ink at 10% with a fine 30% edge), fresh lakes are filled with the background colour like the sea. Up to three of the biggest named lakes in view get a quiet label in serif italic, muted grey, 26px, placed on the lake or just beside it and never over a pin, a card or the inset.
 
+Close-up maps carry a scale bar (from 7 Dec 2026): a round distance ("25 KM", "100 KM") in small muted mono caps over a thin bar of four alternating ink segments (85% and 22%), like a survey plan. It sits in the first clear corner of the map (bottom-left, then top-left, top-right, bottom-right when there is no inset), grows in as the pins land, is sized to about a quarter of the map width, and is left off continent-wide views, where the projection's scale drifts too much to be honest.
+
 The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s.
 
 The `big` scene's number always counts up, including text figures like "16x" (from 4 Dec 2026), and its optional breakdown cards (`parts`) tick in one by one under the caption: dark cards like the stats cards, label in small mono caps, value in mono bold (56px, shrinking to fit), the highlighted one in the accent red. The number sits higher when there are parts, so the scene fills the zone instead of leaving a gap above the subtitles.

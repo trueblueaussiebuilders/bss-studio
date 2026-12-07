@@ -181,6 +181,49 @@ def _inset_box(sc, zy, zh):
     return None
 
 
+SCALE_STEPS = (1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500, 1000)
+
+
+def scale_km(px_per_km, max_px, min_px=70):
+    """The biggest round distance whose bar fits in max_px (None if even the smallest is under min_px)."""
+    fit = [k for k in SCALE_STEPS if min_px <= k * px_per_km <= max_px]
+    return fit[-1] if fit else None
+
+
+def scale_spot(rect, L, avoid, inset, pad=14):
+    """Top-left (x, y) of a clear spot for a scale bar of length L (box L x 52), or None.
+    Tries bottom-left, top-left, top-right, then bottom-right (when there's no locator inset)."""
+    zx, zy, zw, zh = rect
+    bh = 52
+    lo, hi = zy + zh - 96 - bh, zy + 74          # clear of the map's top and bottom fades
+    cands = [(zx + 16, lo), (zx + 16, hi), (zx + zw - 16 - L, hi)]
+    if not inset: cands.append((zx + zw - 16 - L, lo))
+    blocks = list(avoid) + ([(inset[0], inset[1], inset[0] + inset[2], inset[1] + inset[3])] if inset else [])
+    for x, y in cands:
+        if not any(x - pad < b[2] and b[0] < x + L + pad and y - pad < b[3] and b[1] < y + bh + pad for b in blocks):
+            return x, y
+    return None
+
+
+def _scale_bar(ctx, px_per_km, rect, avoid, inset, q):
+    if q <= 0: return
+    km = scale_km(px_per_km, rect[2] * 0.26)
+    if not km: return
+    L = km * px_per_km
+    spot = scale_spot(rect, L, avoid, inset)
+    if not spot: return
+    x, y = spot
+    text(ctx, f"{km:,} KM", x, y + 20, MONO, 20, MUTED, q, tracking=0.08)
+    by = y + 34
+    grow = L * q
+    for k in range(4):                                  # four alternating segments, like a survey plan
+        s0, s1 = L * k / 4, min(L * (k + 1) / 4, grow)
+        if s1 <= s0: break
+        ctx.rectangle(x + s0, by, s1 - s0, 8); rgba(ctx, INK, (0.85 if k % 2 == 0 else 0.22) * q); ctx.fill()
+    ctx.rectangle(x, by, grow, 8); rgba(ctx, INK, 0.6 * q); ctx.set_line_width(1.5); ctx.stroke()
+    if q > 0.5: layout_box(ctx, "card", x, y, L, 52, f"scale {km} km")
+
+
 def map_scene(ctx, sc, t, D, env):
     top = heading(ctx, sc, t, env)
     zx, zy, zw, zh = zone(top)
@@ -254,11 +297,13 @@ def map_scene(ctx, sc, t, D, env):
         cx_ = sum(proj(*pt)[0] for pt in poly) / len(poly); cy_ = sum(proj(*pt)[1] for pt in poly) / len(poly)
         text(ctx, an.upper(), cx_, cy_ + 70, MONO, 24, env["accent"], q, align="center", tracking=0.2)
     ctx.restore()
+    avoid = []      # (x0, y0, x1, y1) of labels in map space, so the scale bar can find a clear corner
     if sc.get("context", True):
         q = ease_out(prog(tt, 0.8, 0.8))
         taken = [proj(p_["lon"], p_["lat"]) for p_ in pins]
         inset_box = _inset_box(sc, zy, zh)
         lake_boxes = _lake_labels(ctx, lakes, final, bbox, (zx, zy, zw, zh), pins, inset_box, q)
+        avoid += [(b[0], b[1], b[0] + b[2], b[1] + b[3]) for b in lake_boxes]
         for nm, lo, la in geo.TOWNS:
             if not (bbox[0] < lo < bbox[2] and bbox[1] < la < bbox[3]): continue
             x, y = proj(lo, la)
@@ -268,7 +313,7 @@ def map_scene(ctx, sc, t, D, env):
             tw = width(ctx, nm.upper(), MONO, 19) * 1.1
             if any(x - 6 < b[0] + b[2] and b[0] < x + 16 + tw and y - 14 < b[1] + b[3] and b[1] < y + 14 for b in lake_boxes):
                 continue   # would sit on a lake name
-            taken.append((x, y))
+            taken.append((x, y)); avoid.append((x - 6, y - 14, x + 16 + tw, y + 14))
             ctx.new_path(); ctx.arc(x, y, 4, 0, 2 * math.pi); rgba(ctx, INK, 0.5 * q); ctx.fill()
             text(ctx, nm.upper(), x + 10, y + 7, MONO, 19, MUTED, q * 0.9, tracking=0.04)
     # links (distance lines)
@@ -304,6 +349,7 @@ def map_scene(ctx, sc, t, D, env):
         lh = 78 if pn.get("sub") else 54
         lx = x + 26 if side == "right" else x - 26 - lw
         ly = y - lh / 2 + pn.get("dy", 0)
+        avoid += [(lx, ly, lx + lw, ly + lh), (x - 20, y - 20, x + 20, y + 20)]
         card(ctx, lx + (1 - q) * (-14 if side == "right" else 14), ly, lw, lh, q, r=14,
              fill=CARD if kind != "project" else (0.17, 0.08, 0.09))
         text(ctx, pn["name"], lx + 18, ly + (36 if pn.get("sub") else 37), SANS_SEMI, size, INK, q)
@@ -315,6 +361,12 @@ def map_scene(ctx, sc, t, D, env):
     fade.add_color_stop_rgba(0, 0, 0, 0, 0); fade.add_color_stop_rgba(f0, 0, 0, 0, 1)
     fade.add_color_stop_rgba(1 - f0, 0, 0, 0, 1); fade.add_color_stop_rgba(1, 0, 0, 0, 0)
     ctx.set_source(pat); ctx.mask(fade)
+    # scale bar: a round distance in a clear corner, once the zoom has landed (close-ups only; the
+    # equirectangular scale drifts too much across a continent-sized view to be honest)
+    if sc.get("scale", True) and (bbox[3] - bbox[1]) <= 12 and e >= 1:
+        zoomed = [(fx + (b[0] - fx) * z, fy + (b[1] - fy) * z, fx + (b[2] - fx) * z, fy + (b[3] - fy) * z) for b in avoid]
+        _scale_bar(ctx, final.km() * z, (zx, zy, zw, zh), zoomed, _inset_box(sc, zy, zh),
+                   ease_out(prog(tt, 1.0, 0.6)))
     # locator inset
     if _inset_box(sc, zy, zh):
         q = ease_out(prog(tt, 0.6, 0.6))
