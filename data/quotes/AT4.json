@@ -1,35 +1,35 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-04 08:59",
+ "fetched_utc": "2026-12-07 09:10",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
-  "priceAsk": 0.036000000000000004,
-  "priceBid": 0.032,
-  "priceChange": -0.0029999999999999957,
-  "priceChangePercent": -8.333333333333323,
-  "priceLast": 0.033,
+  "priceAsk": 0.033,
+  "priceBid": 0.03,
+  "priceChange": -0.0020000000000000018,
+  "priceChangePercent": -6.060606060606066,
+  "priceLast": 0.031,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 3672203,
+  "volume": 3421770,
   "xid": "473101127",
-  "marketCap": 103580180,
+  "marketCap": 94948498,
   "statusCode": "",
   "isin": "AU0000445603",
-  "priceClose": 0.036,
-  "priceDayHigh": 0.037,
-  "priceDayLow": 0.033,
+  "priceClose": 0.033,
+  "priceDayHigh": 0.033,
+  "priceDayLow": 0.03,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.028,
-  "volumeAverage": 12755106.305882,
+  "volumeAverage": 12588815.694118,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 84.06614,
+  "enterprisevalue": 75.43446,
   "totalAssets": 27.3207,
   "totalLiabilities": 3.32486,
   "opCashFlowRevTTM": -5176.092,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.033,
-  "date": "2026-12-04",
+  "value": 0.031,
+  "date": "2026-12-07",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 94948498,
-  "date": "2026-12-04",
+  "value": 89194044,
+  "date": "2026-12-07",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.028,
   "high": 0.21,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "close": {
-  "value": 0.033,
-  "date": "2026-12-04",
+  "value": 0.031,
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "history": [
@@ -82,10 +82,14 @@
   [
    "2026-12-04",
    0.033
+  ],
+  [
+   "2026-12-07",
+   0.031
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for AT4 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

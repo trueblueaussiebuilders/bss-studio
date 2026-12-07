@@ -1,10 +1,10 @@
 {
  "ticker": "HCH",
- "fetched_utc": "2026-12-07 05:46",
+ "fetched_utc": "2026-12-07 09:11",
  "asx_raw": {
   "dateListed": "2010-05-03",
   "displayName": "HOT CHILI LIMITED",
-  "priceAsk": 1.175,
+  "priceAsk": 1.19,
   "priceBid": 1.16,
   "priceChange": -0.040000000000000036,
   "priceChangePercent": -3.3195020746887995,
@@ -23,7 +23,7 @@
   "priceDayLow": 1.16,
   "priceFiftyTwoWeekHigh": 2.19,
   "priceFiftyTwoWeekLow": 1.065,
-  "volumeAverage": 313474.122222,
+  "volumeAverage": 301729.655556,
   "cashFlow": -31.62377,
   "earningsPerShare": -0.05531,
   "freeCashFlowYield": -1.00000010000001e-05,

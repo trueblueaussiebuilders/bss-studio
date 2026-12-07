@@ -1,35 +1,35 @@
 {
  "ticker": "SRZ",
- "fetched_utc": "2026-12-04 08:55",
+ "fetched_utc": "2026-12-07 09:10",
  "asx_raw": {
   "dateListed": "2005-04-28",
   "displayName": "STELLAR RESOURCES LIMITED",
-  "priceAsk": 0.28500000000000003,
-  "priceBid": 0.27,
-  "priceChange": 0.020000000000000018,
-  "priceChangePercent": 7.547169811320761,
-  "priceLast": 0.28500000000000003,
+  "priceAsk": 0.27,
+  "priceBid": 0.265,
+  "priceChange": -0.014999999999999958,
+  "priceChangePercent": -5.263157894736827,
+  "priceLast": 0.27,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SRZ",
-  "volume": 119040,
+  "volume": 269978,
   "xid": "1692864",
-  "marketCap": 90106252,
+  "marketCap": 96906723,
   "statusCode": "RE",
   "isin": "AU000000SRZ6",
-  "priceClose": 0.265,
+  "priceClose": 0.285,
   "priceDayHigh": 0.28500000000000003,
-  "priceDayLow": 0.27,
+  "priceDayLow": 0.2675,
   "priceFiftyTwoWeekHigh": 0.46,
   "priceFiftyTwoWeekLow": 0.24,
-  "volumeAverage": 282635.166667,
+  "volumeAverage": 280643.111111,
   "cashFlow": -8.66861,
   "earningsPerShare": -0.03571,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 60.00819,
+  "enterprisevalue": 66.80866,
   "totalAssets": 31.02875,
   "totalLiabilities": 1.0566,
   "opCashFlowRevTTM": -3090.432,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.28500000000000003,
-  "date": "2026-12-04",
+  "value": 0.27,
+  "date": "2026-12-07",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 340023591.0,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 96906723,
-  "date": "2026-12-04",
+  "value": 91806370,
+  "date": "2026-12-07",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.24,
   "high": 0.46,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "close": {
-  "value": 0.28500000000000003,
-  "date": "2026-12-04",
+  "value": 0.27,
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "history": [
@@ -81,11 +81,15 @@
   ],
   [
    "2026-12-04",
-   0.28500000000000003
+   0.285
+  ],
+  [
+   "2026-12-07",
+   0.27
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SRZ.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for SRZ ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

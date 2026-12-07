@@ -1,35 +1,35 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-04 08:56",
+ "fetched_utc": "2026-12-07 09:10",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
   "priceAsk": 0.07200000000000001,
   "priceBid": 0.069,
-  "priceChange": -0.000999999999999987,
-  "priceChangePercent": -1.3888888888888709,
-  "priceLast": 0.07100000000000001,
+  "priceChange": 0.0010000000000000148,
+  "priceChangePercent": 1.408450704225373,
+  "priceLast": 0.07200000000000001,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 110560,
+  "volume": 87440,
   "xid": "278016",
-  "marketCap": 19959850,
+  "marketCap": 19682630,
   "statusCode": "",
   "isin": "VGG5520W1023",
-  "priceClose": 0.072,
+  "priceClose": 0.071,
   "priceDayHigh": 0.07200000000000001,
-  "priceDayLow": 0.07100000000000001,
+  "priceDayLow": 0.065,
   "priceFiftyTwoWeekHigh": 0.36,
-  "priceFiftyTwoWeekLow": 0.066,
-  "volumeAverage": 142806.898734,
+  "priceFiftyTwoWeekLow": 0.065,
+  "volumeAverage": 141567.481013,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.58885,
+  "enterprisevalue": 19.31163,
   "totalAssets": 30.889,
   "totalLiabilities": 4.892,
   "opCashFlowRevTTM": -3235.849,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.07100000000000001,
-  "date": "2026-12-04",
+  "value": 0.07200000000000001,
+  "date": "2026-12-07",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 19682630,
-  "date": "2026-12-04",
+  "value": 19959850,
+  "date": "2026-12-07",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.066,
+  "low": 0.065,
   "high": 0.36,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "close": {
-  "value": 0.07100000000000001,
-  "date": "2026-12-04",
+  "value": 0.07200000000000001,
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "history": [
@@ -81,11 +81,15 @@
   ],
   [
    "2026-12-04",
-   0.07100000000000001
+   0.071
+  ],
+  [
+   "2026-12-07",
+   0.07200000000000001
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LEX.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for LEX ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

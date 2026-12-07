@@ -1,27 +1,29 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-04 09:00",
+ "fetched_utc": "2026-12-07 09:10",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
-  "priceAsk": 0.096,
-  "priceBid": 0.091,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.089,
+  "priceAsk": 0.1,
+  "priceBid": 0.096,
+  "priceChange": 0.007000000000000006,
+  "priceChangePercent": 7.86516853932585,
+  "priceLast": 0.096,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LPM",
-  "volume": 0,
+  "volume": 21743,
   "xid": "715254613",
   "marketCap": 14982705,
   "statusCode": "",
   "isin": "AU0000214082",
   "priceClose": 0.089,
+  "priceDayHigh": 0.096,
+  "priceDayLow": 0.09,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 139558.7,
+  "volumeAverage": 139659.7625,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.089,
-  "date": "2026-12-04",
+  "value": 0.096,
+  "date": "2026-12-07",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 168345000.0,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 14982705,
-  "date": "2026-12-04",
+  "value": 16161120,
+  "date": "2026-12-07",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.085,
   "high": 0.2,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "close": {
-  "value": 0.089,
-  "date": "2026-12-04",
+  "value": 0.096,
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "history": [
@@ -79,10 +81,14 @@
   [
    "2026-12-04",
    0.089
+  ],
+  [
+   "2026-12-07",
+   0.096
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for LPM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

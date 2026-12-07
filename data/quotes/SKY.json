@@ -1,6 +1,6 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-04 09:01",
+ "fetched_utc": "2026-12-07 09:11",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
@@ -13,17 +13,17 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SKY",
-  "volume": 274385,
+  "volume": 256648,
   "xid": "228662",
   "marketCap": 140010174,
   "statusCode": "",
   "isin": "AU0000049637",
   "priceClose": 0.14,
   "priceDayHigh": 0.14,
-  "priceDayLow": 0.1325,
+  "priceDayLow": 0.13,
   "priceFiftyTwoWeekHigh": 0.28,
   "priceFiftyTwoWeekLow": 0.071,
-  "volumeAverage": 1798100.267442,
+  "volumeAverage": 1799552.5,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,29 +40,29 @@
  },
  "asx_price": {
   "value": 0.14,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1000072674.0,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "market_cap": {
   "value": 140010174,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.071,
   "high": 0.28,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "close": {
   "value": 0.14,
-  "date": "2026-12-04",
+  "date": "2026-12-07",
   "source": "ASX"
  },
  "history": [
@@ -73,10 +73,14 @@
   [
    "2026-12-04",
    0.14
+  ],
+  [
+   "2026-12-07",
+   0.14
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SKY.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for SKY ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }
