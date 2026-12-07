@@ -1,0 +1,83 @@
+{
+ "ticker": "HCH",
+ "fetched_utc": "2026-12-07 05:46",
+ "asx_raw": {
+  "dateListed": "2010-05-03",
+  "displayName": "HOT CHILI LIMITED",
+  "priceAsk": 1.175,
+  "priceBid": 1.16,
+  "priceChange": -0.040000000000000036,
+  "priceChangePercent": -3.3195020746887995,
+  "priceLast": 1.165,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "HCH",
+  "volume": 386864,
+  "xid": "23349945",
+  "marketCap": 244496495,
+  "statusCode": "",
+  "isin": "AU0000HCHAX9",
+  "priceClose": 1.205,
+  "priceDayHigh": 1.195,
+  "priceDayLow": 1.16,
+  "priceFiftyTwoWeekHigh": 2.19,
+  "priceFiftyTwoWeekLow": 1.065,
+  "volumeAverage": 313474.122222,
+  "cashFlow": -31.62377,
+  "earningsPerShare": -0.05531,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 242.6314,
+  "totalAssets": 290.335,
+  "totalLiabilities": 30.4212,
+  "opCashFlowRevTTM": -1888.359,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 202901656,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 1.165,
+  "date": "2026-12-07",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 202901656.0,
+  "date": "2026-12-07",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 236380429,
+  "date": "2026-12-07",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 1.065,
+  "high": 2.19,
+  "date": "2026-12-07",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 1.165,
+  "date": "2026-12-07",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-04",
+   1.205
+  ],
+  [
+   "2026-12-07",
+   1.165
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/HCH.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for HCH ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
