@@ -1,35 +1,35 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-07 09:10",
+ "fetched_utc": "2026-12-08 08:50",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
-  "priceAsk": 0.034,
+  "priceAsk": 0.033,
   "priceBid": 0.032,
-  "priceChange": 0.0030000000000000027,
-  "priceChangePercent": 9.677419354838719,
-  "priceLast": 0.034,
+  "priceChange": -0.0020000000000000018,
+  "priceChangePercent": -5.8823529411764754,
+  "priceLast": 0.032,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 8035191,
+  "volume": 1055828,
   "xid": "29717099",
-  "marketCap": 149844642,
+  "marketCap": 164345736,
   "statusCode": "",
   "isin": "AU000000AGE2",
-  "priceClose": 0.031,
+  "priceClose": 0.034,
   "priceDayHigh": 0.034,
-  "priceDayLow": 0.03,
+  "priceDayLow": 0.032,
   "priceFiftyTwoWeekHigh": 0.06,
   "priceFiftyTwoWeekLow": 0.022,
-  "volumeAverage": 10766501.965909,
+  "volumeAverage": 10657393.269663,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 138.3746,
+  "enterprisevalue": 152.8757,
   "totalAssets": 75.862,
   "totalLiabilities": 6.573,
   "opCashFlowRevTTM": -361.782,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.034,
-  "date": "2026-12-07",
+  "value": 0.032,
+  "date": "2026-12-08",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 164345736,
-  "date": "2026-12-07",
+  "value": 154678340,
+  "date": "2026-12-08",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.022,
   "high": 0.06,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "close": {
-  "value": 0.034,
-  "date": "2026-12-07",
+  "value": 0.032,
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "history": [
@@ -86,6 +86,10 @@
   [
    "2026-12-07",
    0.034
+  ],
+  [
+   "2026-12-08",
+   0.032
   ]
  ],
  "errors": [

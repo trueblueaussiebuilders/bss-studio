@@ -1,29 +1,29 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-07 09:10",
+ "fetched_utc": "2026-12-08 08:50",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.45,
+  "priceAsk": 1.485,
   "priceBid": 1.43,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 1.43,
+  "priceChange": 0.020000000000000018,
+  "priceChangePercent": 1.3986013986013999,
+  "priceLast": 1.45,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 842922,
+  "volume": 637399,
   "xid": "676610171",
   "marketCap": 329174457,
   "statusCode": "",
   "isin": "AU0000343253",
   "priceClose": 1.43,
-  "priceDayHigh": 1.52,
-  "priceDayLow": 1.43,
+  "priceDayHigh": 1.46,
+  "priceDayLow": 1.405,
   "priceFiftyTwoWeekHigh": 2.94,
   "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1269237.056818,
+  "volumeAverage": 1268626.079545,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.43,
-  "date": "2026-12-07",
+  "value": 1.45,
+  "date": "2026-12-08",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 329174457,
-  "date": "2026-12-07",
+  "value": 333778296,
+  "date": "2026-12-08",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.155,
   "high": 2.94,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "close": {
-  "value": 1.43,
-  "date": "2026-12-07",
+  "value": 1.45,
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "history": [
@@ -85,6 +85,10 @@
   [
    "2026-12-07",
    1.43
+  ],
+  [
+   "2026-12-08",
+   1.45
   ]
  ],
  "errors": [

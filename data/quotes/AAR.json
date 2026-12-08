@@ -1,35 +1,35 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-07 09:10",
+ "fetched_utc": "2026-12-08 08:50",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
   "priceAsk": 0.16,
   "priceBid": 0.15,
-  "priceChange": 0.010000000000000009,
-  "priceChangePercent": 6.896551724137938,
-  "priceLast": 0.155,
+  "priceChange": -0.0050000000000000044,
+  "priceChangePercent": -3.225806451612906,
+  "priceLast": 0.15,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AAR",
-  "volume": 1255897,
+  "volume": 1974150,
   "xid": "36295",
-  "marketCap": 265246608,
+  "marketCap": 283539478,
   "statusCode": "",
   "isin": "AU000000AAR7",
-  "priceClose": 0.145,
+  "priceClose": 0.155,
   "priceDayHigh": 0.1575,
   "priceDayLow": 0.15,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 3583382.566667,
+  "volumeAverage": 3572032.377778,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 200.6969,
+  "enterprisevalue": 218.9898,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.155,
-  "date": "2026-12-07",
+  "value": 0.15,
+  "date": "2026-12-08",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1829286953.0,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 283539478,
-  "date": "2026-12-07",
+  "value": 274393043,
+  "date": "2026-12-08",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.105,
   "high": 0.295,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "close": {
-  "value": 0.155,
-  "date": "2026-12-07",
+  "value": 0.15,
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "history": [
@@ -86,6 +86,10 @@
   [
    "2026-12-07",
    0.155
+  ],
+  [
+   "2026-12-08",
+   0.15
   ]
  ],
  "errors": [

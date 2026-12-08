@@ -1,35 +1,35 @@
 {
  "ticker": "ALM",
- "fetched_utc": "2026-12-07 09:10",
+ "fetched_utc": "2026-12-08 08:49",
  "asx_raw": {
   "dateListed": "2007-04-18",
   "displayName": "ALMA METALS LIMITED",
-  "priceAsk": 0.006,
-  "priceBid": 0.005,
-  "priceChange": -0.001,
-  "priceChangePercent": -16.666666666666668,
-  "priceLast": 0.005,
+  "priceAsk": 0.007,
+  "priceBid": 0.006,
+  "priceChange": 0.001,
+  "priceChangePercent": 20,
+  "priceLast": 0.006,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ALM",
-  "volume": 1500167,
+  "volume": 617885,
   "xid": "6932183",
-  "marketCap": 15808988,
+  "marketCap": 13174157,
   "statusCode": "",
   "isin": "AU0000195380",
-  "priceClose": 0.006,
+  "priceClose": 0.005,
   "priceDayHigh": 0.006,
   "priceDayLow": 0.005,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.005,
-  "volumeAverage": 2155196.988235,
+  "volumeAverage": 2149067.023529,
   "cashFlow": -4.08816,
   "earningsPerShare": -0.00146,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 12.24468,
+  "enterprisevalue": 9.60985,
   "totalAssets": 8.05755,
   "totalLiabilities": 0.60679,
   "opCashFlowRevTTM": -277.5296,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.005,
-  "date": "2026-12-07",
+  "value": 0.006,
+  "date": "2026-12-08",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2634831389.0,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 13174157,
-  "date": "2026-12-07",
+  "value": 15808988,
+  "date": "2026-12-08",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.005,
   "high": 0.024,
-  "date": "2026-12-07",
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "close": {
-  "value": 0.005,
-  "date": "2026-12-07",
+  "value": 0.006,
+  "date": "2026-12-08",
   "source": "ASX"
  },
  "history": [
@@ -86,6 +86,10 @@
   [
    "2026-12-07",
    0.005
+  ],
+  [
+   "2026-12-08",
+   0.006
   ]
  ],
  "errors": [
