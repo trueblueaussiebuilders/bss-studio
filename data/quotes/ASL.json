@@ -1,35 +1,35 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-08 08:50",
+ "fetched_utc": "2026-12-09 09:39",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.485,
-  "priceBid": 1.43,
-  "priceChange": 0.020000000000000018,
-  "priceChangePercent": 1.3986013986013999,
-  "priceLast": 1.45,
+  "priceAsk": 1.45,
+  "priceBid": 1.405,
+  "priceChange": -0.03499999999999992,
+  "priceChangePercent": -2.4137931034482705,
+  "priceLast": 1.415,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 637399,
+  "volume": 441821,
   "xid": "676610171",
-  "marketCap": 329174457,
+  "marketCap": 333778296,
   "statusCode": "",
   "isin": "AU0000343253",
-  "priceClose": 1.43,
-  "priceDayHigh": 1.46,
-  "priceDayLow": 1.405,
+  "priceClose": 1.45,
+  "priceDayHigh": 1.455,
+  "priceDayLow": 1.415,
   "priceFiftyTwoWeekHigh": 2.94,
   "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1268626.079545,
+  "volumeAverage": 1255786.068182,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 286.6106,
+  "enterprisevalue": 291.2145,
   "totalAssets": 103.752,
   "totalLiabilities": 26.25896,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.45,
-  "date": "2026-12-08",
+  "value": 1.415,
+  "date": "2026-12-09",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 333778296,
-  "date": "2026-12-08",
+  "value": 325721578,
+  "date": "2026-12-09",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.155,
   "high": 2.94,
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "source": "ASX"
  },
  "close": {
-  "value": 1.45,
-  "date": "2026-12-08",
+  "value": 1.415,
+  "date": "2026-12-09",
   "source": "ASX"
  },
  "history": [
@@ -89,6 +89,10 @@
   [
    "2026-12-08",
    1.45
+  ],
+  [
+   "2026-12-09",
+   1.415
   ]
  ],
  "errors": [
