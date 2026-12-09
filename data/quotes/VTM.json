@@ -1,0 +1,82 @@
+{
+ "ticker": "VTM",
+ "fetched_utc": "2026-12-09 05:45",
+ "asx_raw": {
+  "dateListed": "2021-07-22",
+  "displayName": "VICTORY METALS LIMITED",
+  "priceAsk": 1.06,
+  "priceBid": 1.05,
+  "priceChange": -0.10499999999999998,
+  "priceChangePercent": -9.012875536480685,
+  "priceLast": 1.06,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "VTM",
+  "volume": 192788,
+  "xid": "662408690",
+  "marketCap": 154002932,
+  "statusCode": "",
+  "isin": "AU0000252645",
+  "priceClose": 1.165,
+  "priceDayHigh": 1.1400000000000001,
+  "priceDayLow": 1.02,
+  "priceFiftyTwoWeekHigh": 1.925,
+  "priceFiftyTwoWeekLow": 1,
+  "volumeAverage": 119009.288889,
+  "cashFlow": -6.39491,
+  "earningsPerShare": -0.03956,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 140.9605,
+  "totalAssets": 26.20835,
+  "totalLiabilities": 1.37784,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 132191358,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 1.06,
+  "date": "2026-12-09",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 132191358.0,
+  "date": "2026-12-09",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 140122839,
+  "date": "2026-12-09",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 1.0,
+  "high": 1.925,
+  "date": "2026-12-09",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 1.06,
+  "date": "2026-12-09",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-08",
+   1.165
+  ],
+  [
+   "2026-12-09",
+   1.06
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/VTM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for VTM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
