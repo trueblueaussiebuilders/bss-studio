@@ -401,9 +401,9 @@ def stats(ctx, sc, t, D, env):
         card(ctx, x, y, cw, ch, p)
         text(ctx, it["label"].upper(), x + 32, y + 60, MONO, 24, MUTED, p, tracking=0.06)
         cp = ease_out(prog(t, 0.6 + i * 0.16, 1.1))
-        v = value_of(it, cp)
-        size = 84
-        while width(ctx, v, MONO_BOLD, size) > cw - 64 and size > 34: size -= 2
+        v = big_value(it, cp)          # values and text figures ("US$190m", "1.85bn") count up; count: False keeps text static
+        size = 84                      # sized from the final figure, so the font doesn't change mid-count
+        while width(ctx, big_value(it), MONO_BOLD, size) > cw - 64 and size > 34: size -= 2
         text(ctx, v, x + 32, y + ch * 0.62, MONO_BOLD, size, env["accent"] if it.get("highlight") else INK, p)
         if it.get("note"):
             text(ctx, it["note"], x + 32, y + ch - 32, SANS, 26, MUTED, p)
@@ -764,6 +764,7 @@ def count_text(txt, p=1.0):
     pre, num, post = m.groups()
     if post[:1] in tuple("0123456789:.,-–") or post.lstrip()[:2].lower() == "to": return txt
     if post[:1] == "/" and post[1:2].isdigit(): return txt
+    if not pre.strip("~ ") and re.fullmatch(r"(19|20)\d\d", num): return txt    # a year ("2027", "2027 start")
     dp = len(num.split(".")[1]) if "." in num else 0
     v = float(num.replace(",", "")) * max(0.0, p)
     return pre + (f"{v:,.{dp}f}" if "," in num else f"{v:.{dp}f}") + post

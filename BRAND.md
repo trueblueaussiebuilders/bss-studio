@@ -38,6 +38,8 @@ Close-up maps carry a scale bar (from 7 Dec 2026): a round distance ("25 KM", "1
 
 The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s.
 
+Stats cards count up every figure as they tick in, text figures included ("US$190m" counts with the A$ values beside it, from 9 Dec 2026), and each card's font size is set from its final figure so it never changes mid-count.
+
 The `big` scene's number always counts up, including text figures like "16x" (from 4 Dec 2026), and its optional breakdown cards (`parts`) tick in one by one under the caption: dark cards like the stats cards, label in small mono caps, value in mono bold (56px, shrinking to fit), the highlighted one in the accent red. The number sits higher when there are parts, so the scene fills the zone instead of leaving a gap above the subtitles.
 
 ## Cover
