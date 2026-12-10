@@ -1,35 +1,35 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:45",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
   "priceAsk": 0.033,
-  "priceBid": 0.031,
-  "priceChange": -0.0010000000000000009,
-  "priceChangePercent": -3.1250000000000027,
-  "priceLast": 0.031,
+  "priceBid": 0.032,
+  "priceChange": 0.0020000000000000018,
+  "priceChangePercent": 6.451612903225812,
+  "priceLast": 0.033,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 4307389,
+  "volume": 4046017,
   "xid": "29717099",
-  "marketCap": 154678340,
+  "marketCap": 149844642,
   "statusCode": "",
   "isin": "AU000000AGE2",
-  "priceClose": 0.032,
+  "priceClose": 0.031,
   "priceDayHigh": 0.033,
   "priceDayLow": 0.031,
   "priceFiftyTwoWeekHigh": 0.06,
   "priceFiftyTwoWeekLow": 0.022,
-  "volumeAverage": 10586837.666667,
+  "volumeAverage": 9719382.588889,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 143.2083,
+  "enterprisevalue": 138.3746,
   "totalAssets": 75.862,
   "totalLiabilities": 6.573,
   "opCashFlowRevTTM": -361.782,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.031,
-  "date": "2026-12-09",
+  "value": 0.033,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 149844642,
-  "date": "2026-12-09",
+  "value": 159512038,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.022,
   "high": 0.06,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 0.031,
-  "date": "2026-12-09",
+  "value": 0.033,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -94,6 +94,10 @@
   [
    "2026-12-09",
    0.031
+  ],
+  [
+   "2026-12-10",
+   0.033
   ]
  ],
  "errors": [

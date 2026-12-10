@@ -1,29 +1,29 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:45",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
   "priceAsk": 0.031,
-  "priceBid": 0.029,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.029,
+  "priceBid": 0.03,
+  "priceChange": 0.0009999999999999974,
+  "priceChangePercent": 3.4482758620689564,
+  "priceLast": 0.03,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 2923224,
+  "volume": 380419,
   "xid": "473101127",
   "marketCap": 83439589,
   "statusCode": "",
   "isin": "AU0000445603",
   "priceClose": 0.029,
-  "priceDayHigh": 0.030500000000000003,
-  "priceDayLow": 0.029,
+  "priceDayHigh": 0.031,
+  "priceDayLow": 0.03,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.028,
-  "volumeAverage": 12338288.011765,
+  "volumeAverage": 12269918.411765,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.029,
-  "date": "2026-12-09",
+  "value": 0.03,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 83439589,
-  "date": "2026-12-09",
+  "value": 86316817,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.028,
   "high": 0.21,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 0.029,
-  "date": "2026-12-09",
+  "value": 0.03,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -94,6 +94,10 @@
   [
    "2026-12-09",
    0.029
+  ],
+  [
+   "2026-12-10",
+   0.03
   ]
  ],
  "errors": [

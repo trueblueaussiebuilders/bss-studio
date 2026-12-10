@@ -1,35 +1,35 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:46",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
   "priceAsk": 0.1,
-  "priceBid": 0.09,
-  "priceChange": -0.0050000000000000044,
-  "priceChangePercent": -5.263157894736847,
-  "priceLast": 0.09,
+  "priceBid": 0.088,
+  "priceChange": -0.002999999999999989,
+  "priceChangePercent": -3.333333333333321,
+  "priceLast": 0.08700000000000001,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LPM",
-  "volume": 21387,
+  "volume": 96944,
   "xid": "715254613",
-  "marketCap": 15992775,
+  "marketCap": 15151050,
   "statusCode": "",
   "isin": "AU0000214082",
-  "priceClose": 0.095,
+  "priceClose": 0.09,
   "priceDayHigh": 0.09,
-  "priceDayLow": 0.09,
+  "priceDayLow": 0.08700000000000001,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 138047.3125,
+  "volumeAverage": 134325.225,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 13.69942,
+  "enterprisevalue": 12.85769,
   "totalAssets": 22.41166,
   "totalLiabilities": 0.59134,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.09,
-  "date": "2026-12-09",
+  "value": 0.08700000000000001,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 168345000.0,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 15151050,
-  "date": "2026-12-09",
+  "value": 14646015,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.085,
   "high": 0.2,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 0.09,
-  "date": "2026-12-09",
+  "value": 0.08700000000000001,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -93,6 +93,10 @@
   [
    "2026-12-09",
    0.09
+  ],
+  [
+   "2026-12-10",
+   0.08700000000000001
   ]
  ],
  "errors": [

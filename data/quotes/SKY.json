@@ -1,29 +1,29 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:46",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
-  "priceAsk": 0.135,
+  "priceAsk": 0.14,
   "priceBid": 0.125,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.13,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 3.8461538461538494,
+  "priceLast": 0.135,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SKY",
-  "volume": 224866,
+  "volume": 523473,
   "xid": "228662",
   "marketCap": 130009448,
   "statusCode": "",
   "isin": "AU0000049637",
   "priceClose": 0.13,
-  "priceDayHigh": 0.1325,
+  "priceDayHigh": 0.135,
   "priceDayLow": 0.125,
   "priceFiftyTwoWeekHigh": 0.28,
   "priceFiftyTwoWeekLow": 0.071,
-  "volumeAverage": 1774915.318182,
+  "volumeAverage": 1760854.168539,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.13,
-  "date": "2026-12-09",
+  "value": 0.135,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1000072674.0,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 130009448,
-  "date": "2026-12-09",
+  "value": 135009811,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.071,
   "high": 0.28,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 0.13,
-  "date": "2026-12-09",
+  "value": 0.135,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -85,6 +85,10 @@
   [
    "2026-12-09",
    0.13
+  ],
+  [
+   "2026-12-10",
+   0.135
   ]
  ],
  "errors": [

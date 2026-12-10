@@ -1,35 +1,35 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:46",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
   "priceAsk": 1.06,
   "priceBid": 1.02,
-  "priceChange": -0.10499999999999998,
-  "priceChangePercent": -9.012875536480685,
-  "priceLast": 1.06,
+  "priceChange": -0.03500000000000014,
+  "priceChangePercent": -3.3018867924528434,
+  "priceLast": 1.025,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 192788,
+  "volume": 25193,
   "xid": "662408690",
-  "marketCap": 154002932,
+  "marketCap": 140122839,
   "statusCode": "",
   "isin": "AU0000252645",
-  "priceClose": 1.165,
-  "priceDayHigh": 1.1400000000000001,
-  "priceDayLow": 1.02,
+  "priceClose": 1.06,
+  "priceDayHigh": 1.06,
+  "priceDayLow": 1.025,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 1,
-  "volumeAverage": 120046.833333,
+  "volumeAverage": 117093.288889,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 142.9434,
+  "enterprisevalue": 129.0633,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.06,
-  "date": "2026-12-09",
+  "value": 1.025,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132191358.0,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 140122839,
-  "date": "2026-12-09",
+  "value": 135496142,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.0,
   "high": 1.925,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 1.06,
-  "date": "2026-12-09",
+  "value": 1.025,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -73,6 +73,10 @@
   [
    "2026-12-09",
    1.06
+  ],
+  [
+   "2026-12-10",
+   1.025
   ]
  ],
  "errors": [

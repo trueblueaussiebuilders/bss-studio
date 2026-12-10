@@ -1,29 +1,29 @@
 {
  "ticker": "QML",
- "fetched_utc": "2026-12-09 09:39",
+ "fetched_utc": "2026-12-10 09:45",
  "asx_raw": {
   "dateListed": "2021-05-06",
   "displayName": "QMINES LIMITED",
-  "priceAsk": 0.051000000000000004,
-  "priceBid": 0.048,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.048,
+  "priceAsk": 0.052000000000000005,
+  "priceBid": 0.05,
+  "priceChange": 0.0020000000000000018,
+  "priceChangePercent": 4.1666666666666705,
+  "priceLast": 0.05,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "QML",
-  "volume": 968362,
+  "volume": 287523,
   "xid": "650670801",
-  "marketCap": 42582215,
+  "marketCap": 42992679,
   "statusCode": "",
   "isin": "AU0000141533",
   "priceClose": 0.048,
-  "priceDayHigh": 0.049,
-  "priceDayLow": 0.048,
+  "priceDayHigh": 0.051000000000000004,
+  "priceDayLow": 0.049,
   "priceFiftyTwoWeekHigh": 0.084,
   "priceFiftyTwoWeekLow": 0.043,
-  "volumeAverage": 1859449.477273,
+  "volumeAverage": 1850214.454545,
   "cashFlow": -10.79015,
   "earningsPerShare": -0.00758,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -36,34 +36,34 @@
   "currency": "AUD",
   "foreignExempt": false,
   "shareDescription": "Ordinary Fully Paid",
-  "numOfShares": 887129470,
+  "numOfShares": 895680812,
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.048,
-  "date": "2026-12-09",
+  "value": 0.05,
+  "date": "2026-12-10",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
-  "value": 887129470.0,
-  "date": "2026-12-09",
+  "value": 895680812.0,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 42582215,
-  "date": "2026-12-09",
+  "value": 44784041,
+  "date": "2026-12-10",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.043,
   "high": 0.084,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "close": {
-  "value": 0.048,
-  "date": "2026-12-09",
+  "value": 0.05,
+  "date": "2026-12-10",
   "source": "ASX"
  },
  "history": [
@@ -94,6 +94,10 @@
   [
    "2026-12-09",
    0.048
+  ],
+  [
+   "2026-12-10",
+   0.05
   ]
  ],
  "errors": [
