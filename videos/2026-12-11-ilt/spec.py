@@ -41,7 +41,8 @@ SCENES = [
      "value": 62.5, "suffix": "Mt", "dp": 1, "caption": "Orient resource, Indicated + Inferred",
      "parts": [{"label": "Silver", "value": 45.9, "suffix": " Moz", "dp": 1, "note": "@ 23 g/t"},
                {"label": "Indium", "value": 725, "suffix": " t", "dp": 0, "note": "@ 12 g/t", "highlight": True},
-               {"label": "Indicated", "value": 38.8, "suffix": "Mt", "dp": 1, "note": "the rest Inferred"}],
+               {"label": "Grade", "value": 81.5, "suffix": " g/t", "dp": 1, "note": "silver equivalent"}],
+     "split": [{"label": "Indicated", "value": 38.8}, {"label": "Inferred", "value": 23.7}],
      "sub": "Contained metal in the ground, before mining and recovery.",
      "say": "Its resource holds almost forty-six million ounces of silver, and about seven hundred tonnes of indium."},
 

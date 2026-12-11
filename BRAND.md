@@ -42,6 +42,8 @@ Stats cards count up every figure as they tick in, text figures included ("US$19
 
 The `big` scene's number always counts up, including text figures like "16x" (from 4 Dec 2026), and its optional breakdown cards (`parts`) tick in one by one under the caption: dark cards like the stats cards, label in small mono caps, value in mono bold (56px, shrinking to fit), the highlighted one in the accent red. The number sits higher when there are parts, so the scene fills the zone instead of leaving a gap above the subtitles.
 
+A resource number can carry a confidence bar (`split`, from 11 Dec 2026): a thin 18px rounded bar under the caption, split into Measured / Indicated / Inferred in proportion to their tonnes, with 6px gaps. Every segment is the accent red, strongest for the most confident category and fading for each step down (100%, 62%, 34%), so the eye reads "how much of this is solid" without a legend. The segments grow left to right one after another, each with a soft tick, and a small mono caps label sits above ("BY JORC CATEGORY"); under each segment, its name and tonnes in mono caps and its share as a percentage (the first in red).
+
 ## Cover
 
 Ticker (or the Sunday cover word) big in serif, the cover line under it with one red italic word, then the headline number in the accent red with a red underline and its caption in small mono caps (from 30 Nov 2026), then the element tile, company name and the red "THE BREAKDOWN" / "SUNDAY BRIEF" pill. The number is the hook's `stat`, so the grid shows the same figure the video opens on. Everything sits inside the middle 3:4 (y 240 to 1680), which is what the profile grid shows.

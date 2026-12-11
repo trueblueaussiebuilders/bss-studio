@@ -780,6 +780,70 @@ def big_value(item, p=1.0):
 BIG_NUM = (0.35, 1.4)           # the big number's count-up (start, length), scene time
 BIG_PARTS = (0.95, 0.22, 1.0)   # parts: first card appears, gap between cards, each card's count-up length
 BIG_PART_H = 170
+BIG_SPLIT = (0.75, 0.3, 0.45)    # split bar: first segment starts growing, gap between segments, each segment's grow
+BIG_SPLIT_H = 118                # the split block: small label, the bar, a label/value row under each segment
+SPLIT_ALPHA = (1.0, 0.62, 0.34)  # accent strength by position: most confident category first (Measured/Indicated/Inferred)
+
+
+def split_items(sc):
+    """The `big` scene's optional confidence bar: [{label, value}] (2 to 3, positive values), most confident first."""
+    items = [it for it in (sc.get("split") or [])[:3] if isinstance(it, dict) and it.get("value", 0) > 0]
+    return items if len(items) >= 2 else []
+
+
+def split_bar(ctx, sc, items, x, y, w, t, env):
+    """A thin bar split into segments in proportion to their values (e.g. Indicated vs Inferred tonnes), each
+    segment growing in turn, with its label and figure underneath. Shows how much of a resource sits in each
+    JORC confidence category at a glance."""
+    a0 = ease_out(prog(t, BIG_SPLIT[0] - 0.2, 0.4))
+    if a0 <= 0: return
+    lab = sc.get("split_label", "By JORC category").upper()
+    text(ctx, lab, x, y + 20, MONO, 20, MUTED, a0, tracking=0.08)
+    by, bh, gap = y + 38, 18, 6
+    total = sum(it["value"] for it in items)
+    avail = w - gap * (len(items) - 1)
+    rrect(ctx, x, by, w, bh, bh / 2); rgba(ctx, LINE, a0); ctx.fill()     # the empty track
+    layout_box(ctx, "card", x, by, w, bh, "split")
+    # segment geometry, then label positions: each label starts under its segment but never runs into the
+    # previous label or leaves too little room for the ones after it (a tiny Measured slice beside Indicated)
+    segs, sx = [], x
+    for it in items:
+        sw = avail * it["value"] / total; segs.append((sx, sw)); sx += sw + gap
+    room = w / len(items) - 28
+    labels = []
+    for it in items:
+        f = {k: it.get(k, sc.get(k, "")) for k in ("prefix", "suffix")}
+        f["dp"] = it.get("dp", sc.get("dp", 0))
+        line1 = f"{it.get('label', '').upper()}  {fmt(it['value'], f)}"
+        size = 22
+        while width(ctx, line1, MONO, size, 0.04) > room and size > 15: size -= 1
+        labels.append((line1, size, width(ctx, line1, MONO, size, 0.04)))
+    xs, prev_end = [], x - 28
+    for i, (line1, size, lw) in enumerate(labels):
+        after = sum(l[2] + 28 for l in labels[i + 1:])
+        lx = segs[i][0] if i < len(labels) - 1 or i == 0 else x + w - lw
+        lx = max(lx, prev_end + 28)
+        lx = min(lx, x + w - after - lw)
+        xs.append(lx); prev_end = lx + lw
+    ly = by + bh + 40
+    for i, it in enumerate(items):
+        sx, sw = segs[i]
+        g = ease_out(prog(t, BIG_SPLIT[0] + i * BIG_SPLIT[1], BIG_SPLIT[2]))
+        if g <= 0: continue
+        rrect(ctx, sx, by, max(bh, sw * g), bh, bh / 2)
+        rgba(ctx, env["accent"], SPLIT_ALPHA[min(i, 2)] * a0); ctx.fill()
+        line1, size, lw = labels[i]
+        text(ctx, line1, xs[i], ly, MONO, size, INK, g, tracking=0.04)
+        pct = f"{round(100 * it['value'] / total)}%" if it["value"] / total >= 0.005 else "<1%"
+        last = i == len(items) - 1 and i > 0
+        text(ctx, pct, xs[i] + lw if last else xs[i], ly + 30, MONO, 20, env["accent"] if i == 0 else MUTED, g,
+             align="right" if last else "left")
+
+
+def big_part_t0(sc, i):
+    """When parts card i ticks in: after the split bar's segments when there is one, so the ticks don't bunch."""
+    lag = BIG_SPLIT[1] * len(split_items(sc)) + 0.15 if split_items(sc) else 0.0
+    return BIG_PARTS[0] + lag + i * BIG_PARTS[1]
 
 
 def big(ctx, sc, t, D, env):
@@ -792,18 +856,23 @@ def big(ctx, sc, t, D, env):
     size = sc.get("size", 210)
     full = big_value(sc)
     while width(ctx, full, SERIF, size) > zw and size > 80: size -= 6
-    cy = zy + zh * (0.30 if parts else 0.45)
+    cy = zy + zh * ((0.25 if split_items(sc) else 0.30) if parts else (0.36 if split_items(sc) else 0.45))
     text(ctx, v, W / 2, cy + (1 - p) * 40, SERIF, size, env["accent"] if sc.get("accent", True) else INK, p, align="center")
     q = ease_out(prog(t, 0.7, 0.6))
     cap = wrap(ctx, sc.get("caption", ""), SANS_MED, 38, zw - 60)[:3]
     for k, ln in enumerate(cap):
         text(ctx, ln, W / 2, cy + 90 + k * 50, SANS_MED, 38, INK, q, align="center")
     y = cy + 90 + 3 * 50 + 10
+    split = split_items(sc)
+    if split:   # the confidence bar sits between the caption and the parts
+        sy = cy + 90 + max(1, len(cap)) * 50 + 4
+        split_bar(ctx, sc, split, zx + 10, sy, zw - 20, t, env)
+        y = sy + BIG_SPLIT_H + 44
     if parts:   # a row of 2-3 breakdown cards that tick in and count up under the caption
         gap = 22; cw = (zw - gap * (len(parts) - 1)) / len(parts)
-        py = cy + 90 + max(1, len(cap)) * 50 + 22
+        py = cy + 90 + max(1, len(cap)) * 50 + 22 + (BIG_SPLIT_H + 22 if split else 0)
         for i, it in enumerate(parts):
-            t0 = BIG_PARTS[0] + i * BIG_PARTS[1]
+            t0 = big_part_t0(sc, i)
             a = ease_out(prog(t, t0, 0.5))
             if a <= 0: continue
             x = zx + i * (cw + gap); yy = py + (1 - a) * 30
@@ -884,7 +953,8 @@ def cues(sc, D):
     elif ty == "big":
         counts = "value" in sc or big_value(sc, 0.5) != big_value(sc)
         out.append((settles(sc, *BIG_NUM, value=big_value) if counts else BIG_NUM[0], "hit"))   # number lands
-        out += [(BIG_PARTS[0] + i * BIG_PARTS[1], "tick") for i in range(len(sc.get("parts", [])[:3]))]
+        out += [(BIG_SPLIT[0] + i * BIG_SPLIT[1], "tick") for i in range(len(split_items(sc)))]   # split segments
+        out += [(big_part_t0(sc, i), "tick") for i in range(len(sc.get("parts", [])[:3]))]
     elif ty == "catalysts":
         n = len(sc["items"][:4]); spread = max(0.6, D * 0.62 / n)
         out += [(0.45 + i * spread, "tick") for i in range(n)]
