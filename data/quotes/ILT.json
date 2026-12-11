@@ -1,0 +1,83 @@
+{
+ "ticker": "ILT",
+ "fetched_utc": "2026-12-11 05:44",
+ "asx_raw": {
+  "dateListed": "2023-06-30",
+  "displayName": "ILTANI RESOURCES LIMITED.",
+  "priceAsk": 0.355,
+  "priceBid": 0.335,
+  "priceChange": -0.014999999999999958,
+  "priceChangePercent": -4.285714285714274,
+  "priceLast": 0.335,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "ILT",
+  "volume": 68913,
+  "xid": "799803007",
+  "marketCap": 31859445,
+  "statusCode": "",
+  "isin": "AU0000278095",
+  "priceClose": 0.35,
+  "priceDayHigh": 0.355,
+  "priceDayLow": 0.335,
+  "priceFiftyTwoWeekHigh": 0.73,
+  "priceFiftyTwoWeekLow": 0.29,
+  "volumeAverage": 75838.576471,
+  "cashFlow": -4.69375,
+  "earningsPerShare": -0.0173,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 27.07449,
+  "totalAssets": 16.22909,
+  "totalLiabilities": 5.78672,
+  "opCashFlowRevTTM": -86.04722,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 91026985,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.335,
+  "date": "2026-12-11",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 91026985.0,
+  "date": "2026-12-11",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 30494040,
+  "date": "2026-12-11",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.29,
+  "high": 0.73,
+  "date": "2026-12-11",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.335,
+  "date": "2026-12-11",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-10",
+   0.35
+  ],
+  [
+   "2026-12-11",
+   0.335
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ILT.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for ILT ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
