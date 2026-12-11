@@ -1,35 +1,35 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-10 09:45",
+ "fetched_utc": "2026-12-11 09:34",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.445,
-  "priceBid": 1.43,
-  "priceChange": 0.020000000000000018,
-  "priceChangePercent": 1.413427561837457,
-  "priceLast": 1.435,
+  "priceAsk": 1.34,
+  "priceBid": 1.325,
+  "priceChange": -0.1100000000000001,
+  "priceChangePercent": -7.665505226480843,
+  "priceLast": 1.325,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 835548,
+  "volume": 1137818,
   "xid": "676610171",
-  "marketCap": 325721578,
+  "marketCap": 330325417,
   "statusCode": "",
   "isin": "AU0000343253",
-  "priceClose": 1.415,
-  "priceDayHigh": 1.48,
-  "priceDayLow": 1.405,
+  "priceClose": 1.435,
+  "priceDayHigh": 1.365,
+  "priceDayLow": 1.315,
   "priceFiftyTwoWeekHigh": 2.94,
   "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1253630.079545,
+  "volumeAverage": 1259799.102273,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 283.1577,
+  "enterprisevalue": 287.7616,
   "totalAssets": 103.752,
   "totalLiabilities": 26.25896,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.435,
-  "date": "2026-12-10",
+  "value": 1.325,
+  "date": "2026-12-11",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 330325417,
-  "date": "2026-12-10",
+  "value": 305004305,
+  "date": "2026-12-11",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.155,
   "high": 2.94,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "close": {
-  "value": 1.435,
-  "date": "2026-12-10",
+  "value": 1.325,
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "history": [
@@ -97,10 +97,14 @@
   [
    "2026-12-10",
    1.435
+  ],
+  [
+   "2026-12-11",
+   1.325
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ASL.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for ASL ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

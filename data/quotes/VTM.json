@@ -1,35 +1,35 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-10 09:46",
+ "fetched_utc": "2026-12-11 09:39",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
-  "priceAsk": 1.06,
-  "priceBid": 1.02,
-  "priceChange": -0.03500000000000014,
-  "priceChangePercent": -3.3018867924528434,
-  "priceLast": 1.025,
+  "priceAsk": 1.07,
+  "priceBid": 1.03,
+  "priceChange": 0.0050000000000001155,
+  "priceChangePercent": 0.4878048780487918,
+  "priceLast": 1.03,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 25193,
+  "volume": 59420,
   "xid": "662408690",
-  "marketCap": 140122839,
+  "marketCap": 135496142,
   "statusCode": "",
   "isin": "AU0000252645",
-  "priceClose": 1.06,
-  "priceDayHigh": 1.06,
+  "priceClose": 1.025,
+  "priceDayHigh": 1.07,
   "priceDayLow": 1.025,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 1,
-  "volumeAverage": 117093.288889,
+  "volumeAverage": 115897.266667,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 129.0633,
+  "enterprisevalue": 124.4366,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.025,
-  "date": "2026-12-10",
+  "value": 1.03,
+  "date": "2026-12-11",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132191358.0,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 135496142,
-  "date": "2026-12-10",
+  "value": 136157099,
+  "date": "2026-12-11",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.0,
   "high": 1.925,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "close": {
-  "value": 1.025,
-  "date": "2026-12-10",
+  "value": 1.03,
+  "date": "2026-12-11",
   "source": "ASX"
  },
  "history": [
@@ -77,10 +77,14 @@
   [
    "2026-12-10",
    1.025
+  ],
+  [
+   "2026-12-11",
+   1.03
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/VTM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for VTM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }
