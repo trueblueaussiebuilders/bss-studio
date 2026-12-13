@@ -38,13 +38,15 @@ Optional `META["cover_stat"]`: the cover shows the hook's `stat` (the headline n
 
 Optional `META["series_no"]` / `META["series"]`: every Sunday brief (`kind: "macro"`) is numbered automatically as an issue of the series (the header chip reads "SUNDAY BRIEF  NO. 04" on every scene, and the cover shows a big serif "Nº 04" top right). The number is the video's place among all macro specs in `videos/` up to its own date, so older videos keep their number on a rebuild. Nothing to add to the spec; set `series_no` (int) to force a number or `series: False` to leave it off. `tools/test_series.py` tests it.
 
+Optional `META["topic"]` / `META["glyph"]`: for Sunday briefs that aren't about one commodity (`commodity: "commodities"`), `topic` replaces "COMMODITIES" on the cover kicker and the element tile (e.g. "How it works", "How to read"; up to ~20 characters, it shrinks to fit the tile) and `glyph` replaces the tile's "$" (1 to 3 characters, e.g. "A$", "%"; the atomic number is dropped). The accent colour stays. Leave them out and nothing changes. `tools/test_topic.py` tests it.
+
 Optional `META["sfx"]`: sound design on the reveals is automatic (a soft tick as each card, bar, list item or catalyst appears, a hit as the hook `stat` or a `big` number lands, as the highlighted bar finishes growing and as a `stack` margin appears, a soft drop as the project pin lands on a map, and a riser into the `catalysts` scene). Nothing to add to the spec; set `False` to turn the cue sounds off (whooshes stay unless `music` is `False`).
 
 **Price check.** For stock videos, `tools/check.py` warns (never fails) when `META["asof"]` has no date, is more than 4 days before the video, or has no close in `data/quotes/<TICKER>.json`, and when a share price or market value on screen (stats cards, `big` parts, hook chips, A$ figures labelled "share price"/"price"/"close" or "market value"/"market cap") doesn't match that day's close or shares x close (1% / 3% tolerance for rounding). Fix the spec or rerun `quote.yml`. `tools/test_price_guard.py` tests it.
 
 **Layout check.** `--sheet` builds end with `layout: clean` or LAYOUT lines, and `tools/check.py --layout` fails on the same problems: cards or labels overlapping (e.g. two drill-hole callouts at similar depths, a map label on the locator inset), text off screen, content in the subtitle zone, or the last scene running under the disclaimer card. It also checks the header (the date line against the disclaimer strap) and the cover (nothing outside the profile grid's 3:4 crop, nothing overlapping). Fix them in the spec (fewer holes or items, a tighter map region, `side`/`dy` on pins, shorter text). The `versus` scene tightens its own spacing to clear the disclaimer card.
 
-`*word*` in any title turns that word into red italic. Every scene has `say` (narration); most have `label` (small section label) and `title`.
+`*word*` in any title turns that word into red italic. Punctuation touching the stars stays attached ("*earn nothing*." or "(*so far*)" draw with no stray space). Every scene has `say` (narration); most have `label` (small section label) and `title`.
 
 | type | data | use it for |
 |---|---|---|

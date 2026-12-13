@@ -132,31 +132,53 @@ def card(ctx, x, y, w, h, a=1.0, r=26, fill=CARD, stroke=LINE):
 
 # ---------- rich headline: *word* = italic serif in the accent colour ----------
 def _tokens(s):
-    out, ital = [], False
-    for part in s.split("*"):
-        for w_ in part.split():
-            out.append((w_, ital))
+    """Words of a rich headline as (text, italic, glued) tokens. `glued` means the token touches the one before
+    it with no space: punctuation straight after a closing star ("*earn nothing*.") or before an opening one
+    ("(*so far*)") stays attached instead of floating one space away."""
+    out, ital, prev = [], False, ""
+    for k, part in enumerate(s.split("*")):
+        words = part.split()
+        for j, w_ in enumerate(words):
+            glued = (j == 0 and k > 0 and bool(out) and not part[:1].isspace() and prev != ""
+                     and not prev[-1:].isspace())
+            out.append((w_, ital, glued))
+        if part: prev = part
         ital = not ital
     return out
 
+def _words(toks):
+    """Group tokens into unbreakable words (a glued token joins the word before it)."""
+    words = []
+    for w_, it, glued in toks:
+        if glued and words: words[-1].append((w_, it))
+        else: words.append([(w_, it)])
+    return words
+
 def rich_lines(ctx, s, size, maxw):
-    toks, lines, cur, curw = _tokens(s), [], [], 0.0
+    """Wrap a rich headline. Each line is a list of (text, italic, width, glued) pieces."""
+    lines, cur, curw = [], [], 0.0
     space = width(ctx, " ", SERIF, size)
-    for w_, it in toks:
-        ww = width(ctx, w_, SERIF_IT if it else SERIF, size)
+    for word in _words(_tokens(s)):
+        pieces = [(w_, it, width(ctx, w_, SERIF_IT if it else SERIF, size)) for w_, it in word]
+        ww = sum(p[2] for p in pieces)
         if cur and curw + space + ww > maxw:
             lines.append(cur); cur, curw = [], 0.0
-        curw += (space if cur else 0) + ww; cur.append((w_, it, ww))
+        curw += (space if cur else 0) + ww
+        cur.extend((w_, it, pw, i > 0) for i, (w_, it, pw) in enumerate(pieces))
     if cur: lines.append(cur)
     return lines
 
+def rich_line_width(line, space):
+    return sum(p[2] for p in line) + space * sum(1 for i, p in enumerate(line) if i > 0 and not p[3])
+
 def rich_draw_line(ctx, line, x, y, size, col=INK, accent=ACCENT, a=1.0, align="left"):
     space = width(ctx, " ", SERIF, size)
-    total = sum(w_ for _, _, w_ in line) + space * (len(line) - 1)
+    total = rich_line_width(line, space)
     if align == "center": x -= total / 2
-    for word, it, ww in line:
+    for i, (word, it, ww, glued) in enumerate(line):
+        if i > 0 and not glued: x += space
         text(ctx, word, x, y, SERIF_IT if it else SERIF, size, accent if it else col, a)
-        x += ww + space
+        x += ww
     return total
 
 def reveal_lines(ctx, s, x, y, size, maxw, t, start=0.0, stagger=0.12, dur=0.7, lead=1.08, col=INK,

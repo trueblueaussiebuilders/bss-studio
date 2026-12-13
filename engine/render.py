@@ -24,9 +24,20 @@ class Timeline:
         return len(self.scenes) - 1, t - self.scenes[-1][0]
 
 
+def topic_tile(m, com):
+    """Sunday briefs that cut across commodities (JORC, capital raises, rates) can name their own topic:
+    `META["topic"]` replaces the commodity name on the cover kicker and the element tile ("HOW IT WORKS" instead
+    of "COMMODITIES") and `META["glyph"]` replaces the tile's symbol ("A$" instead of "$"), dropping the atomic
+    number. The commodity's accent colour stays. Specs without them are unchanged."""
+    sym, num, name, col = com
+    if m.get("glyph"): sym, num = str(m["glyph"])[:3], ""
+    if m.get("topic"): name = str(m["topic"])
+    return sym, num, name, col
+
+
 def env_for(spec):
     m = spec.META
-    com = commodity(m.get("commodity"))
+    com = topic_tile(m, commodity(m.get("commodity")))
     return {"commodity": com, "accent": ACCENT, "meta": m,
             "disclaimer": m.get("disclaimer", DEFAULT_DISCLAIMER)}
 

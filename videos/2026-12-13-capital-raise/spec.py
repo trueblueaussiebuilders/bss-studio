@@ -6,13 +6,15 @@ META = {
     "chip": "SUNDAY BRIEF",
     "cover_word": "RAISE",
     "commodity": "commodities",
+    "topic": "How it works",
+    "glyph": "A$",
     "asof": "Sources to 12 Dec 2026",
     "cover": ["How a *capital raise*", "really works"],
 }
 
 SCENES = [
-    {"type": "hook", "kicker": "Sunday brief  ·  How to read  ·  Capital raises",
-     "title": "Most explorers *earn nothing.* So they issue new shares.",
+    {"type": "hook", "kicker": "Sunday brief  ·  How it works  ·  Capital raises",
+     "title": "Most explorers *earn nothing*. So they issue new shares.",
      "stat": {"value": 25, "suffix": "%", "dp": 0, "caption": "new shares a year a small ASX miner can place"},
      "chips": [{"label": "Fastest", "text": "Placement"},
                {"label": "Small holders", "text": "SPP"},

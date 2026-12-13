@@ -49,7 +49,9 @@ def element_tile(ctx, x, y, s, t, env, start=0.3):
     text(ctx, str(num), x + 26, y + 52, MONO, 30, MUTED, q)
     sz = s * (0.48 if len(sym) <= 2 else 0.34)
     text(ctx, sym, x + s / 2, y + s * 0.64 + (1 - q) * 20, SERIF, sz, INK, q, align="center")
-    text(ctx, name.upper(), x + s / 2, y + s - 30, MONO, 22, col, q, align="center", tracking=0.08)
+    ns = 22   # a long topic name ("HOW IT WORKS") shrinks to fit inside the tile
+    while width(ctx, name.upper(), MONO, ns, 0.08) > s - 36 and ns > 15: ns -= 1
+    text(ctx, name.upper(), x + s / 2, y + s - 30, MONO, ns, col, q, align="center", tracking=0.08)
 
 
 HOOK_STAT_SIZE = 190   # serif size of the hook's headline number (shrinks to fit the width)
