@@ -3,8 +3,19 @@ name: Post today's video
 on:
   schedule:
     # Mon, Wed, Fri, Sun at 08:30 UTC = 7:30pm Melbourne in daylight saving (6:30pm in winter), 4:30pm Perth.
-    # GitHub can run scheduled jobs a little late.
+    # GitHub can run scheduled jobs late or drop them: the 08:30 run has started 45 min to 2.5 h late every time,
+    # and on Sun 13 Dec 2026 it started 15.5 h late (Monday), so that day's video never posted.
+    # The extra entries are backups for the SAME post on the same evening, not extra posts: each run posts only
+    # today's (Melbourne) video, tools/next.py skips anything already in posted.txt, runs queue one at a time
+    # (concurrency below), and publish/instagram.py won't post a caption that's already on Instagram.
+    # Odd minutes because GitHub's queue is busiest on the hour and half hour. Keep all of them before 13:00 UTC
+    # so they stay on the same Melbourne date (tools/test_schedule.py checks this).
     - cron: "30 8 * * 0,1,3,5"
+    - cron: "47 8 * * 0,1,3,5"
+    - cron: "13 9 * * 0,1,3,5"
+    - cron: "41 9 * * 0,1,3,5"
+    - cron: "17 10 * * 0,1,3,5"
+    - cron: "53 11 * * 0,1,3,5"
   workflow_dispatch:
     inputs:
       dry_run:
