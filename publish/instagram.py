@@ -6,7 +6,7 @@
 
 Env: IG_ACCESS_TOKEN, IG_USER_ID
 """
-import argparse, json, os, sys, time, urllib.parse, urllib.request, urllib.error
+import argparse, calendar, json, os, sys, time, urllib.parse, urllib.request, urllib.error
 
 def host():
     """Instagram-login tokens (IG...) use graph.instagram.com; Facebook/unified-login tokens (EA...) use graph.facebook.com."""
@@ -102,10 +102,42 @@ def make_container(uid, video_url, caption, cover_url):
     raise ApiError(f"timed out waiting for Instagram to process container {cid}", transient=True)
 
 
+def _first_line(text):
+    return " ".join((text or "").strip().split("\n")[0].split())
+
+
+def already_posted(uid, caption, days=7):
+    """The id of a post from the last `days` days whose caption starts with the same first line, else None.
+    post.yml now has backup schedules (GitHub delays or drops scheduled runs), and posted.txt is the first guard
+    against a second post; this is the second, for a run that posted but never logged it. Any error here (e.g. a
+    token that can't list media) returns None, so the check can never stop a post on its own."""
+    want = _first_line(caption)
+    if not want: return None
+    try:
+        res = call("GET", f"{uid}/media", {"fields": "id,caption,timestamp", "limit": 12})
+        cutoff = time.time() - days * 86400
+        for m in res.get("data", []):
+            ts = m.get("timestamp", "")
+            try:
+                when = calendar.timegm(time.strptime(ts[:19], "%Y-%m-%dT%H:%M:%S"))   # Graph timestamps are UTC
+            except ValueError:
+                when = time.time()               # undated: treat as recent
+            if when >= cutoff and _first_line(m.get("caption")) == want:
+                return m.get("id")
+    except (Exception, SystemExit) as e:          # ApiError is a SystemExit
+        print(f"::warning::couldn't check recent posts for a duplicate ({str(e)[:160]}); posting anyway")
+    return None
+
+
 def post(video_url, caption, cover_url=None, video_file=None, attempts=None, backoff=None):
     """Post a Reel. A failed container is never published, so a failed fetch or processing error is retried with a
-    fresh container (after re-checking the hosted file). Only media_publish makes it live, and that runs once."""
+    fresh container (after re-checking the hosted file). Only media_publish makes it live, and that runs once.
+    If the same caption already went up in the last week, nothing is posted and that post's id is returned."""
     uid = os.environ["IG_USER_ID"].strip()
+    dup = already_posted(uid, caption)
+    if dup:
+        print(f"::warning::already on Instagram as {dup} (same caption); not posting again")
+        return dup
     attempts = attempts or ATTEMPTS; backoff = BACKOFF if backoff is None else backoff
     expect = os.path.getsize(video_file) if video_file and os.path.exists(video_file) else None
     cid, err = None, None

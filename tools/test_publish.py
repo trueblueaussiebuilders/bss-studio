@@ -5,8 +5,10 @@ Serves a real MP4 from a local web server and fakes the Graph API, checking that
   2. if every attempt fails, nothing is published and the run exits non-zero
   3. a truncated / wrong-size hosted file is caught before Instagram is asked to fetch it
   4. a non-transient API error (e.g. bad token) is not retried
+  5. a caption already posted in the last week is not posted again (its id is returned so posted.txt gets logged),
+     an older or different one is, and a failed media listing never blocks a post
 """
-import functools, http.server, os, sys, tempfile, threading
+import functools, http.server, os, sys, tempfile, threading, time
 
 sys.path.insert(0, os.path.join(os.path.dirname(__file__), "..", "publish"))
 import instagram as ig  # noqa: E402
@@ -24,15 +26,19 @@ def serve(folder):
 
 
 class FakeAPI:
-    def __init__(self, statuses, create_error=None):
+    def __init__(self, statuses, create_error=None, recent=None, list_error=None):
         self.statuses = list(statuses); self.containers = []; self.published = []; self.create_error = create_error
-        self.covers = []
+        self.covers = []; self.recent = recent or []; self.list_error = list_error; self.listed = 0
 
     def __call__(self, method, path, params, versioned=True):
         if method == "POST" and path.endswith("/media"):
             if self.create_error: raise self.create_error
             cid = f"c{len(self.containers) + 1}"; self.containers.append(cid); self.covers.append(params.get("cover_url"))
             self.current = self.statuses.pop(0); return {"id": cid}
+        if method == "GET" and path.endswith("/media"):
+            self.listed += 1
+            if self.list_error: raise self.list_error
+            return {"data": self.recent}
         if method == "POST" and path.endswith("/media_publish"):
             self.published.append(params["creation_id"]); return {"id": "m1"}
         if method == "GET" and path.startswith("c"):
@@ -80,6 +86,26 @@ def main():
         ig.post(url, "cap", cover, mp4); check("doesn't retry a non-transient error", False)
     except SystemExit:
         check("doesn't retry a non-transient error", api.published == [])
+
+    iso = lambda secs_ago: time.strftime("%Y-%m-%dT%H:%M:%S+0000", time.gmtime(time.time() - secs_ago))
+    cap = "Elevate Uranium (ASX:EL8) owns uranium projects in Namibia.\n\nWhat's interesting\n..."
+    api = FakeAPI(["FINISHED"], recent=[{"id": "m9", "caption": "Other video\nx", "timestamp": iso(3600)},
+                                        {"id": "m7", "caption": cap.replace("\n\n", "  \n"), "timestamp": iso(7200)}])
+    ig.call = api
+    mid = ig.post(url, cap, cover, mp4)
+    check("same caption posted 2h ago: no new container, returns its id", mid == "m7" and api.containers == [] and api.published == [])
+
+    api = FakeAPI(["FINISHED"], recent=[{"id": "m7", "caption": cap, "timestamp": iso(9 * 86400)}]); ig.call = api
+    mid = ig.post(url, cap, cover, mp4)
+    check("same caption 9 days ago is not a duplicate: posts", mid == "m1" and api.published == ["c1"])
+
+    api = FakeAPI(["FINISHED"], recent=[{"id": "m9", "caption": "Iltani Resources (ASX:ILT) is exploring", "timestamp": iso(60)}])
+    ig.call = api
+    check("different caption: posts", ig.post(url, cap, cover, mp4) == "m1" and api.published == ["c1"] and api.listed == 1)
+
+    api = FakeAPI(["FINISHED"], list_error=ig.ApiError("Instagram API error 400 on 123/media: (#10) no permission"))
+    ig.call = api
+    check("media listing fails: still posts once", ig.post(url, cap, cover, mp4) == "m1" and api.published == ["c1"])
 
     check("missing hosted file is caught", ig.check_hosted(f"{base}/missing.mp4", tries=2, pause=0) is False)
     sys.exit(1 if fails else 0)
