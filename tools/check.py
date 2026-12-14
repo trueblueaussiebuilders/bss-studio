@@ -119,6 +119,24 @@ def price_guard(meta, scenes, root=ROOT):
     return out
 
 
+JORC_WORDS = re.compile(r"\b(Measured|Indicated|Inferred)\b", re.I)
+
+
+def split_hints(scenes):
+    """Warnings for resource `big` scenes that name JORC categories in small print but have no `split` bar
+    (the bar shows at phone size how much of a resource is Inferred; captions and subs don't)."""
+    out = []
+    for i, sc in enumerate(scenes):
+        if sc.get("type") != "big" or sc.get("split"): continue
+        small = [sc.get("caption", ""), sc.get("sub", ""), sc.get("title", "")]
+        small += [str(p.get(k, "")) for p in sc.get("parts") or [] for k in ("label", "note", "text")]
+        hits = sorted({h.capitalize() for t in small for h in JORC_WORDS.findall(t)})
+        if hits:
+            out.append(f"scene {i} (big) mentions {'/'.join(hits)} but has no `split`: add "
+                       f"split: [{{label, value}}, ...] so the confidence bar shows it (see CONTENT.md)")
+    return out
+
+
 def main(folder):
     folder = folder.rstrip("/")
     slug = os.path.basename(folder)
@@ -140,6 +158,7 @@ def main(folder):
     for i, sc in enumerate(scenes):
         if sc.get("type") not in TYPES: err.append(f"scene {i}: unknown type {sc.get('type')}")
         if not sc.get("say"): err.append(f"scene {i}: no narration ('say')")
+    warn += split_hints(scenes)
     words = sum(len(sc.get("say", "").split()) for sc in scenes)
     if not 115 <= words <= 140: warn.append(f"narration is {words} words; aim for 120-135 (~55s)")
     blob = "\n".join(t for sc in scenes for t in texts(sc)) + "\n" + cap
