@@ -28,7 +28,8 @@
     "\\bA\\$": "",
     "\\bEPBC\\b": "E-P-B-C",
     "\\bQMines\\b": "Q Mines",
-    "\\bLei\\b": "Lay"
+    "\\bLei\\b": "Lay",
+    "\\bU3O8\\b": "uranium oxide"
   },
   "ipa": {
     "Leeuwin": "lˈuːɪn",
@@ -81,6 +82,11 @@
     "Verde": "vˈɛədeɪ",
     "Iltani": "ɪltˈɑːni",
     "Irvinebank": "ˈɜːvɪnbˌaŋk",
-    "Herberton": "hˈɜːbətən"
+    "Herberton": "hˈɜːbətən",
+    "Marenica": "mˌaɹənˈiːkə",
+    "Erongo": "ɪɹˈɒŋɡəʊ",
+    "Heinrich": "hˈaɪnɹɪk",
+    "Koppies": "kˈɒpiz",
+    "Namib": "nˈɑːmɪb"
   }
 }
