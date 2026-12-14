@@ -1,0 +1,83 @@
+{
+ "ticker": "EL8",
+ "fetched_utc": "2026-12-14 05:47",
+ "asx_raw": {
+  "dateListed": "1985-10-23",
+  "displayName": "ELEVATE URANIUM LTD",
+  "priceAsk": 0.265,
+  "priceBid": 0.26,
+  "priceChange": 0.05000000000000002,
+  "priceChangePercent": 23.25581395348838,
+  "priceLast": 0.265,
+  "sector": "Energy",
+  "industryGroup": "Energy",
+  "securityType": 1,
+  "symbol": "EL8",
+  "volume": 5902442,
+  "xid": "286441",
+  "marketCap": 102611704,
+  "statusCode": "",
+  "isin": "AU0000156416",
+  "priceClose": 0.215,
+  "priceDayHigh": 0.275,
+  "priceDayLow": 0.215,
+  "priceFiftyTwoWeekHigh": 0.485,
+  "priceFiftyTwoWeekLow": 0.165,
+  "volumeAverage": 888061.277778,
+  "cashFlow": -16.16923,
+  "earningsPerShare": -0.03508,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 87.6092,
+  "totalAssets": 37.32436,
+  "totalLiabilities": 2.03803,
+  "opCashFlowRevTTM": -1118.772,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 477263738,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.265,
+  "date": "2026-12-14",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 477263738.0,
+  "date": "2026-12-14",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 126474891,
+  "date": "2026-12-14",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.165,
+  "high": 0.485,
+  "date": "2026-12-14",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.265,
+  "date": "2026-12-14",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-11",
+   0.215
+  ],
+  [
+   "2026-12-14",
+   0.265
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EL8.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for EL8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
