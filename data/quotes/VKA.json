@@ -1,35 +1,33 @@
 {
  "ticker": "VKA",
- "fetched_utc": "2026-12-11 09:29",
+ "fetched_utc": "2026-12-15 04:02",
  "asx_raw": {
   "dateListed": "2010-05-12",
   "displayName": "VIKING MINES LIMITED",
   "priceAsk": 0.009000000000000001,
   "priceBid": 0.008,
-  "priceChange": -0.0009999999999999992,
-  "priceChangePercent": -11.111111111111104,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.008,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VKA",
-  "volume": 777472,
+  "volume": 0,
   "xid": "23718456",
-  "marketCap": 23185289,
+  "marketCap": 20609145,
   "statusCode": "",
   "isin": "AU000000VKA8",
-  "priceClose": 0.009,
-  "priceDayHigh": 0.009000000000000001,
-  "priceDayLow": 0.008,
+  "priceClose": 0.008,
   "priceFiftyTwoWeekHigh": 0.024,
-  "priceFiftyTwoWeekLow": 0.006,
-  "volumeAverage": 7705409.922222,
+  "priceFiftyTwoWeekLow": 0.0075,
+  "volumeAverage": 7454788.633333,
   "cashFlow": -3.49039,
   "earningsPerShare": -0.00254,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.96738,
+  "enterprisevalue": 20.32036,
   "totalAssets": 7.76704,
   "totalLiabilities": 0.73351,
   "opCashFlowRevTTM": -899.3069,
@@ -41,31 +39,30 @@
  },
  "asx_price": {
   "value": 0.008,
-  "date": "2026-12-11",
-  "kind": "close",
+  "date": "2026-12-15",
+  "kind": "intraday",
   "source": "ASX"
  },
  "shares": {
   "value": 2576143185.0,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
  "market_cap": {
   "value": 20609145,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.006,
+  "low": 0.0075,
   "high": 0.024,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
- "close": {
-  "value": 0.008,
-  "date": "2026-12-11",
-  "source": "ASX"
- },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/VKA.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for VKA ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ],
  "history": [
   [
    "2026-12-01",
@@ -103,9 +100,5 @@
    "2026-12-11",
    0.008
   ]
- ],
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/VKA.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
  ]
 }

@@ -1,35 +1,35 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-11 09:35",
+ "fetched_utc": "2026-12-15 04:03",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
-  "priceAsk": 0.17,
-  "priceBid": 0.165,
-  "priceChange": -0.009999999999999981,
-  "priceChangePercent": -5.714285714285704,
-  "priceLast": 0.165,
+  "priceAsk": 0.155,
+  "priceBid": 0.15,
+  "priceChange": -0.0025000000000000022,
+  "priceChangePercent": -1.612903225806453,
+  "priceLast": 0.1525,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AAR",
-  "volume": 5069754,
+  "volume": 818026,
   "xid": "36295",
-  "marketCap": 320125217,
+  "marketCap": 283539478,
   "statusCode": "",
   "isin": "AU000000AAR7",
-  "priceClose": 0.175,
-  "priceDayHigh": 0.17,
-  "priceDayLow": 0.155,
+  "priceClose": 0.155,
+  "priceDayHigh": 0.155,
+  "priceDayLow": 0.15,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 3526092.866667,
+  "volumeAverage": 3496436.355556,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 255.5755,
+  "enterprisevalue": 260.4492,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,
@@ -40,32 +40,31 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.165,
-  "date": "2026-12-11",
-  "kind": "close",
+  "value": 0.1525,
+  "date": "2026-12-15",
+  "kind": "intraday",
   "source": "ASX"
  },
  "shares": {
   "value": 1829286953.0,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 301832347,
-  "date": "2026-12-11",
+  "value": 278966260,
+  "date": "2026-12-15",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.105,
   "high": 0.295,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
- "close": {
-  "value": 0.165,
-  "date": "2026-12-11",
-  "source": "ASX"
- },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AAR.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for AAR ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ],
  "history": [
   [
    "2026-12-01",
@@ -103,9 +102,5 @@
    "2026-12-11",
    0.165
   ]
- ],
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AAR.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
  ]
 }

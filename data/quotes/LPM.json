@@ -1,68 +1,67 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-11 09:36",
+ "fetched_utc": "2026-12-15 04:03",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
-  "priceAsk": 0.1,
+  "priceAsk": 0.098,
   "priceBid": 0.088,
   "priceChange": 0,
   "priceChangePercent": 0,
-  "priceLast": 0.087,
+  "priceLast": 0.095,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LPM",
   "volume": 0,
   "xid": "715254613",
-  "marketCap": 14646015,
+  "marketCap": 16059750,
   "statusCode": "",
   "isin": "AU0000214082",
-  "priceClose": 0.087,
+  "priceClose": 0.095,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 135712.544304,
+  "volumeAverage": 134306.625,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 12.35266,
+  "enterprisevalue": 12.57563,
   "totalAssets": 22.41166,
   "totalLiabilities": 0.59134,
   "currency": "AUD",
   "foreignExempt": false,
   "shareDescription": "Ordinary Fully Paid",
-  "numOfShares": 168345000,
+  "numOfShares": 169050000,
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.087,
-  "date": "2026-12-11",
-  "kind": "close",
+  "value": 0.095,
+  "date": "2026-12-15",
+  "kind": "intraday",
   "source": "ASX"
  },
  "shares": {
-  "value": 168345000.0,
-  "date": "2026-12-11",
+  "value": 169050000.0,
+  "date": "2026-12-15",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 14646015,
-  "date": "2026-12-11",
+  "value": 16059750,
+  "date": "2026-12-15",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.085,
   "high": 0.2,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
- "close": {
-  "value": 0.087,
-  "date": "2026-12-11",
-  "source": "ASX"
- },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LPM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ],
  "history": [
   [
    "2026-12-01",
@@ -100,9 +99,5 @@
    "2026-12-11",
    0.087
   ]
- ],
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
  ]
 }

@@ -1,35 +1,33 @@
 {
  "ticker": "LM1",
- "fetched_utc": "2026-12-11 09:30",
+ "fetched_utc": "2026-12-15 04:02",
  "asx_raw": {
   "dateListed": "2023-03-29",
   "displayName": "LEEUWIN METALS LTD",
-  "priceAsk": 0.17,
-  "priceBid": 0.15,
-  "priceChange": -0.004999999999999977,
-  "priceChangePercent": -2.857142857142844,
+  "priceAsk": 0.16,
+  "priceBid": 0.155,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.17,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LM1",
-  "volume": 50368,
+  "volume": 0,
   "xid": "786879102",
-  "marketCap": 23003498,
+  "marketCap": 22346255,
   "statusCode": "",
   "isin": "AU0000268286",
-  "priceClose": 0.175,
-  "priceDayHigh": 0.17,
-  "priceDayLow": 0.17,
+  "priceClose": 0.17,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.135,
-  "volumeAverage": 199122.079545,
+  "volumeAverage": 199847.908046,
   "cashFlow": -4.67032,
   "earningsPerShare": -0.01397,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.31463,
+  "enterprisevalue": 19.66484,
   "totalAssets": 12.96907,
   "totalLiabilities": 2.5016,
   "opCashFlowRevTTM": -707.2846,
@@ -41,31 +39,30 @@
  },
  "asx_price": {
   "value": 0.17,
-  "date": "2026-12-11",
-  "kind": "close",
+  "date": "2026-12-15",
+  "kind": "intraday",
   "source": "ASX"
  },
  "shares": {
   "value": 131448558.0,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
  "market_cap": {
   "value": 22346255,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.135,
   "high": 0.295,
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "source": "ASX"
  },
- "close": {
-  "value": 0.17,
-  "date": "2026-12-11",
-  "source": "ASX"
- },
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LM1.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LM1 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ],
  "history": [
   [
    "2026-12-01",
@@ -103,9 +100,5 @@
    "2026-12-11",
    0.17
   ]
- ],
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LM1.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
  ]
 }
