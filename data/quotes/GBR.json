@@ -1,6 +1,6 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-16 05:58",
+ "fetched_utc": "2026-12-16 18:24",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
@@ -23,13 +23,13 @@
   "priceDayLow": 0.058,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 5187445.247191,
+  "volumeAverage": 5178209.775281,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 110.4556,
+  "enterprisevalue": 104.5367,
   "totalAssets": 36.63058,
   "totalLiabilities": 1.60245,
   "opCashFlowRevTTM": -608.0386,

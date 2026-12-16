@@ -1,10 +1,10 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-16 03:12",
+ "fetched_utc": "2026-12-16 18:23",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
-  "priceAsk": 0.097,
+  "priceAsk": 0.1,
   "priceBid": 0.089,
   "priceChange": 0,
   "priceChangePercent": 0,
@@ -21,13 +21,13 @@
   "priceClose": 0.095,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 135834.810127,
+  "volumeAverage": 137090.692308,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 13.69942,
+  "enterprisevalue": 13.76639,
   "totalAssets": 22.41166,
   "totalLiabilities": 0.59134,
   "currency": "AUD",
@@ -39,7 +39,7 @@
  "asx_price": {
   "value": 0.095,
   "date": "2026-12-16",
-  "kind": "intraday",
+  "kind": "close",
   "source": "ASX"
  },
  "shares": {
@@ -58,10 +58,11 @@
   "date": "2026-12-16",
   "source": "ASX"
  },
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for LPM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ],
+ "close": {
+  "value": 0.095,
+  "date": "2026-12-16",
+  "source": "ASX"
+ },
  "history": [
   [
    "2026-12-01",
@@ -98,6 +99,18 @@
   [
    "2026-12-11",
    0.087
+  ],
+  [
+   "2026-12-15",
+   0.095
+  ],
+  [
+   "2026-12-16",
+   0.095
   ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LPM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LPM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

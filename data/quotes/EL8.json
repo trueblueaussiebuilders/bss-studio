@@ -1,35 +1,35 @@
 {
  "ticker": "EL8",
- "fetched_utc": "2026-12-16 03:13",
+ "fetched_utc": "2026-12-16 18:24",
  "asx_raw": {
   "dateListed": "1985-10-23",
   "displayName": "ELEVATE URANIUM LTD",
-  "priceAsk": 0.31,
-  "priceBid": 0.305,
-  "priceChange": 0.024999999999999967,
-  "priceChangePercent": 8.928571428571415,
-  "priceLast": 0.305,
+  "priceAsk": 0.305,
+  "priceBid": 0.29,
+  "priceChange": 0.019999999999999962,
+  "priceChangePercent": 7.142857142857129,
+  "priceLast": 0.3,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "EL8",
-  "volume": 6407223,
+  "volume": 11708633,
   "xid": "286441",
   "marketCap": 133633847,
   "statusCode": "",
   "isin": "AU0000156416",
   "priceClose": 0.28,
-  "priceDayHigh": 0.315,
+  "priceDayHigh": 0.32,
   "priceDayLow": 0.2625,
   "priceFiftyTwoWeekHigh": 0.485,
   "priceFiftyTwoWeekLow": 0.165,
-  "volumeAverage": 1002218.833333,
+  "volumeAverage": 1127329.422222,
   "cashFlow": -16.16923,
   "earningsPerShare": -0.03508,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 97.79696,
+  "enterprisevalue": 104.9559,
   "totalAssets": 37.32436,
   "totalLiabilities": 2.03803,
   "opCashFlowRevTTM": -1118.772,
@@ -40,9 +40,9 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.305,
+  "value": 0.3,
   "date": "2026-12-16",
-  "kind": "intraday",
+  "kind": "close",
   "source": "ASX"
  },
  "shares": {
@@ -51,7 +51,7 @@
   "source": "ASX"
  },
  "market_cap": {
-  "value": 145565440,
+  "value": 143179121,
   "date": "2026-12-16",
   "source": "ASX shares x last price"
  },
@@ -61,10 +61,11 @@
   "date": "2026-12-16",
   "source": "ASX"
  },
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EL8.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for EL8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ],
+ "close": {
+  "value": 0.3,
+  "date": "2026-12-16",
+  "source": "ASX"
+ },
  "history": [
   [
    "2026-12-11",
@@ -73,6 +74,18 @@
   [
    "2026-12-14",
    0.265
+  ],
+  [
+   "2026-12-15",
+   0.28
+  ],
+  [
+   "2026-12-16",
+   0.3
   ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EL8.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for EL8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

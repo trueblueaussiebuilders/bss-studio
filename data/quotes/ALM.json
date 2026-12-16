@@ -1,6 +1,6 @@
 {
  "ticker": "ALM",
- "fetched_utc": "2026-12-16 03:12",
+ "fetched_utc": "2026-12-16 18:22",
  "asx_raw": {
   "dateListed": "2007-04-18",
   "displayName": "ALMA METALS LIMITED",
@@ -21,7 +21,7 @@
   "priceClose": 0.006,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.005,
-  "volumeAverage": 2106858.258824,
+  "volumeAverage": 2128716.083333,
   "cashFlow": -4.08816,
   "earningsPerShare": -0.00146,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,7 +40,7 @@
  "asx_price": {
   "value": 0.006,
   "date": "2026-12-16",
-  "kind": "intraday",
+  "kind": "close",
   "source": "ASX"
  },
  "shares": {
@@ -59,10 +59,11 @@
   "date": "2026-12-16",
   "source": "ASX"
  },
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ALM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for ALM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ],
+ "close": {
+  "value": 0.006,
+  "date": "2026-12-16",
+  "source": "ASX"
+ },
  "history": [
   [
    "2026-12-01",
@@ -99,6 +100,18 @@
   [
    "2026-12-11",
    0.006
+  ],
+  [
+   "2026-12-15",
+   0.006
+  ],
+  [
+   "2026-12-16",
+   0.006
   ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ALM.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for ALM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

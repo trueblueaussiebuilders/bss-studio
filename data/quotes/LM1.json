@@ -1,6 +1,6 @@
 {
  "ticker": "LM1",
- "fetched_utc": "2026-12-16 03:12",
+ "fetched_utc": "2026-12-16 18:22",
  "asx_raw": {
   "dateListed": "2023-03-29",
   "displayName": "LEEUWIN METALS LTD",
@@ -13,15 +13,17 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LM1",
-  "volume": 0,
+  "volume": 3000,
   "xid": "786879102",
   "marketCap": 22346255,
   "statusCode": "",
   "isin": "AU0000268286",
   "priceClose": 0.17,
+  "priceDayHigh": 0.17,
+  "priceDayLow": 0.17,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.135,
-  "volumeAverage": 198686.321839,
+  "volumeAverage": 198309.045977,
   "cashFlow": -4.67032,
   "earningsPerShare": -0.01397,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,7 +42,7 @@
  "asx_price": {
   "value": 0.17,
   "date": "2026-12-16",
-  "kind": "intraday",
+  "kind": "close",
   "source": "ASX"
  },
  "shares": {
@@ -59,10 +61,11 @@
   "date": "2026-12-16",
   "source": "ASX"
  },
- "errors": [
-  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LM1.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for LM1 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ],
+ "close": {
+  "value": 0.17,
+  "date": "2026-12-16",
+  "source": "ASX"
+ },
  "history": [
   [
    "2026-12-01",
@@ -99,6 +102,18 @@
   [
    "2026-12-11",
    0.17
+  ],
+  [
+   "2026-12-15",
+   0.17
+  ],
+  [
+   "2026-12-16",
+   0.17
   ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LM1.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for LM1 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }
