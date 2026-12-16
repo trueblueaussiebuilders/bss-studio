@@ -14,7 +14,7 @@ SCENES = [
     {"type": "hook", "kicker": "ASX:GBR  ·  Gold  ·  Murchison, WA",
      "title": "900,000 ounces mined. *Nothing* since 1997.",
      "stat": {"value": 900, "suffix": "koz+", "dp": 0, "caption": "historic gold output at Peak Hill"},
-     "chips": [{"label": "Last pit closed", "text": "1997"},
+     "chips": [{"label": "Gold resource", "text": "~1.5Moz"},
                {"label": "Market value", "value": 116.4, "prefix": "A$", "suffix": "m", "dp": 1},
                {"label": "Next", "text": "Resource, Jan"}],
      "say": "This goldfield produced over nine hundred thousand ounces. Nobody has mined it since 1997."},

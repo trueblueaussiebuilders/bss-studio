@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: insights
@@ -23,6 +24,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      - name: Missed-post alert (opens an issue for any queued video that never posted)
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/missed.py --issue
 
       - name: Fetch metrics for every posted media
         id: fetch

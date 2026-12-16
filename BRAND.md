@@ -36,7 +36,7 @@ Maps show lakes for context (from 27 Nov 2026), so inland close-ups aren't an em
 
 Close-up maps carry a scale bar (from 7 Dec 2026): a round distance ("25 KM", "100 KM") in small muted mono caps over a thin bar of four alternating ink segments (85% and 22%), like a survey plan. It sits in the first clear corner of the map (bottom-left, then top-left, top-right, bottom-right when there is no inset), grows in as the pins land, is sized to about a quarter of the map width, and is left off continent-wide views, where the projection's scale drifts too much to be honest.
 
-The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s.
+The hook lands fast: the kicker is up on the first frame, the title slides in from 0s, and the hook's headline number (`stat`) counts up in the accent red, landing by about 1.4s with a red underline sweep. The hook cuts to the next scene about a third of a second after its line, so the first cut comes at roughly 4s instead of 4.5s. The hook chips count up with it, text figures included ("129Mlb", "~1.5Moz"; from 16 Dec 2026), so every number on the opening frame moves; words, dates and years stay still.
 
 Stats cards count up every figure as they tick in, text figures included ("US$190m" counts with the A$ values beside it, from 9 Dec 2026), and each card's font size is set from its final figure so it never changes mid-count.
 

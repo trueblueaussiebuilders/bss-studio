@@ -11,6 +11,7 @@ Automated motion-graphics Reels for [@blackswanstocks](https://instagram.com/bla
 | GitHub (post.yml) | Mon, Wed, Fri, Sun 7:30pm Melbourne | Posts **today's** video only (stale videos never post), after the compliance check passes |
 | GitHub (quote.yml) | Weekdays ~6:41pm Melbourne, and on demand | `publish/quotes.py`: last ASX close (dated), shares on issue, market cap and 52-week range for recently featured tickers (or `-f tickers=LPM`) into `data/quotes/<TICKER>.json`, growing a daily `history`. The research run triggers it for the day's ticker because the sandbox can't reach quote sites. `tools/test_quotes.py` tests it offline |
 | GitHub (maintenance.yml) | Weekly | Checks the Instagram connection and refreshes the 60-day token |
+| GitHub (insights.yml, quote.yml) | With their runs | `tools/missed.py --issue` opens a GitHub issue (label `missed-post`, GitHub emails the owner) for any `queue.txt` video from the last 7 days that never reached `posted.txt`, one issue per video. Never posts, never fails the run. `tools/test_missed.py` tests it offline |
 | GitHub (insights.yml) | Daily ~7:17am Melbourne | Pulls each post's metrics (views, reach, likes, comments, shares, saves, follows, watch time) for every media ID in `posted.txt` into `insights.csv`. Needs the insights permission on the token (see below) |
 
 To stop a post: delete its line from `queue.txt` before 7:30pm. To pull one that's up: Actions → Delete Instagram posts → paste the media ID from `posted.txt`.

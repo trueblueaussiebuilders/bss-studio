@@ -64,6 +64,13 @@ def hook_stat_size(ctx, st):
     return size
 
 
+def hook_counts(st):
+    """True when the hook `stat` counts up: a `value`, or a `text` figure with a leading number ("129Mlb",
+    "~A$23m") unless it sets count: False. Words, dates, years and ranges ("Q2 2027", "5-10%") stay static."""
+    if "value" in st: return True
+    return "text" in st and big_value(st, 0.0) != st["text"]
+
+
 def hook(ctx, sc, t, D, env):
     """Opener. Everything lands fast (the first 1.5s decides the scroll): the kicker is up on frame one, the
     title slides in from t=0, and an optional `stat` (the hook's headline number) counts up in red."""
@@ -79,7 +86,7 @@ def hook(ctx, sc, t, D, env):
         base = bottom + 64 + size * 0.78
         p = prog(t, 0.2, 0.9)                       # count-up lands at ~1.4s real time
         q = ease_out(prog(t, 0.15, 0.3))
-        val = fmt(st["value"] * ease_out(p), st) if "value" in st else st.get("text", "")
+        val = big_value(st, ease_out(p)) if ("value" in st or "text" in st) else ""
         text(ctx, val, X0 - 4, base + (1 - q) * 30, SERIF, size, env["accent"], q)
         # underline sweeps across as the number lands, then the caption arrives
         u = ease_out(prog(t, 0.95, 0.45))
@@ -103,7 +110,7 @@ def hook(ctx, sc, t, D, env):
         card(ctx, cx, y, cw, ch, p, r=22)
         text(ctx, c["label"].upper(), cx + 28, y + ch / 2 - 10, MONO, 21, MUTED, p, tracking=0.06)
         cp = ease_out(prog(t, c0 + 0.15 + i * 0.15, 0.9))
-        text(ctx, value_of(c, cp), cx + 28, y + ch / 2 + 38, MONO_BOLD, 46 if tile >= 330 else 42, INK, p)
+        text(ctx, big_value(c, cp), cx + 28, y + ch / 2 + 38, MONO_BOLD, 46 if tile >= 330 else 42, INK, p)
 
 
 # ---------------------------------------------------------------- map
@@ -938,7 +945,7 @@ def cues(sc, D):
     ty, out = sc.get("type"), []
     if ty == "hook":
         st = sc.get("stat")
-        if st: out.append((settles(st, 0.2, 0.9) if "value" in st else 0.95, "hit"))   # number lands / underline
+        if st: out.append((settles(st, 0.2, 0.9, value=big_value) if hook_counts(st) else 0.95, "hit"))  # lands / underline
         c0 = 0.6 if st else 0.8
         out += [(c0 + i * 0.15, "tick") for i in range(len(sc.get("chips", [])[:3]))]
     elif ty == "map":
