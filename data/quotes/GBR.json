@@ -1,29 +1,29 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-16 18:24",
+ "fetched_utc": "2026-12-17 14:38",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
-  "priceAsk": 0.062,
-  "priceBid": 0.058,
-  "priceChange": 6.938893903907228e-18,
-  "priceChangePercent": 1.176083712526649e-14,
-  "priceLast": 0.059000000000000004,
+  "priceAsk": 0.06,
+  "priceBid": 0.059000000000000004,
+  "priceChange": 0.0010000000000000009,
+  "priceChangePercent": 1.6949152542372898,
+  "priceLast": 0.06,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "GBR",
-  "volume": 959221,
+  "volume": 993817,
   "xid": "371335125",
   "marketCap": 116404617,
   "statusCode": "",
   "isin": "AU000000GBR2",
   "priceClose": 0.059,
-  "priceDayHigh": 0.06,
-  "priceDayLow": 0.058,
+  "priceDayHigh": 0.061,
+  "priceDayLow": 0.059000000000000004,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 5178209.775281,
+  "volumeAverage": 5180873.505618,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.059000000000000004,
-  "date": "2026-12-16",
+  "value": 0.06,
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1972959604.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 116404617,
-  "date": "2026-12-16",
+  "value": 118377576,
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.047,
   "high": 0.155,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
-  "value": 0.059000000000000004,
-  "date": "2026-12-16",
+  "value": 0.06,
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -73,7 +73,11 @@
   ],
   [
    "2026-12-16",
-   0.059000000000000004
+   0.059
+  ],
+  [
+   "2026-12-17",
+   0.06
   ]
  ],
  "errors": [

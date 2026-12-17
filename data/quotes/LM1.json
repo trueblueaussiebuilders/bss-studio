@@ -1,29 +1,29 @@
 {
  "ticker": "LM1",
- "fetched_utc": "2026-12-16 18:22",
+ "fetched_utc": "2026-12-17 14:37",
  "asx_raw": {
   "dateListed": "2023-03-29",
   "displayName": "LEEUWIN METALS LTD",
-  "priceAsk": 0.17,
-  "priceBid": 0.155,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.17,
+  "priceAsk": 0.16,
+  "priceBid": 0.12,
+  "priceChange": -0.025000000000000022,
+  "priceChangePercent": -14.705882352941188,
+  "priceLast": 0.145,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LM1",
-  "volume": 3000,
+  "volume": 97268,
   "xid": "786879102",
   "marketCap": 22346255,
   "statusCode": "",
   "isin": "AU0000268286",
   "priceClose": 0.17,
   "priceDayHigh": 0.17,
-  "priceDayLow": 0.17,
+  "priceDayLow": 0.145,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.135,
-  "volumeAverage": 198309.045977,
+  "volumeAverage": 199404.597701,
   "cashFlow": -4.67032,
   "earningsPerShare": -0.01397,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.17,
-  "date": "2026-12-16",
+  "value": 0.145,
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 131448558.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 22346255,
-  "date": "2026-12-16",
+  "value": 19060041,
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.135,
   "high": 0.295,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
-  "value": 0.17,
-  "date": "2026-12-16",
+  "value": 0.145,
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -110,6 +110,10 @@
   [
    "2026-12-16",
    0.17
+  ],
+  [
+   "2026-12-17",
+   0.145
   ]
  ],
  "errors": [

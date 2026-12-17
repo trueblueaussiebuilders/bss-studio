@@ -1,35 +1,35 @@
 {
  "ticker": "ILT",
- "fetched_utc": "2026-12-16 18:23",
+ "fetched_utc": "2026-12-17 14:38",
  "asx_raw": {
   "dateListed": "2023-06-30",
   "displayName": "ILTANI RESOURCES LIMITED.",
-  "priceAsk": 0.325,
-  "priceBid": 0.32,
-  "priceChange": -0.0050000000000000044,
-  "priceChangePercent": -1.5384615384615399,
-  "priceLast": 0.32,
+  "priceAsk": 0.335,
+  "priceBid": 0.325,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 3.1250000000000027,
+  "priceLast": 0.33,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ILT",
-  "volume": 10196,
+  "volume": 34657,
   "xid": "799803007",
-  "marketCap": 29708770,
+  "marketCap": 29251712,
   "statusCode": "",
   "isin": "AU0000278095",
-  "priceClose": 0.325,
+  "priceClose": 0.32,
   "priceDayHigh": 0.33,
-  "priceDayLow": 0.32,
+  "priceDayLow": 0.325,
   "priceFiftyTwoWeekHigh": 0.73,
   "priceFiftyTwoWeekLow": 0.29,
-  "volumeAverage": 73512.588235,
+  "volumeAverage": 71730.635294,
   "cashFlow": -4.69375,
   "earningsPerShare": -0.0173,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 22.19301,
+  "enterprisevalue": 21.73595,
   "totalAssets": 16.22909,
   "totalLiabilities": 5.78672,
   "opCashFlowRevTTM": -86.04722,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.32,
-  "date": "2026-12-16",
+  "value": 0.33,
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 91411599.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 29251712,
-  "date": "2026-12-16",
+  "value": 30165828,
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.29,
   "high": 0.73,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
-  "value": 0.32,
-  "date": "2026-12-16",
+  "value": 0.33,
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -82,6 +82,10 @@
   [
    "2026-12-16",
    0.32
+  ],
+  [
+   "2026-12-17",
+   0.33
   ]
  ],
  "errors": [

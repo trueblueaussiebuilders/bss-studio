@@ -1,35 +1,35 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-16 18:23",
+ "fetched_utc": "2026-12-17 14:37",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.29,
+  "priceAsk": 1.28,
   "priceBid": 1.25,
-  "priceChange": -0.03499999999999992,
-  "priceChangePercent": -2.723735408560305,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 1.25,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 1310173,
+  "volume": 529445,
   "xid": "676610171",
-  "marketCap": 295796627,
+  "marketCap": 287739910,
   "statusCode": "",
   "isin": "AU0000343253",
-  "priceClose": 1.285,
-  "priceDayHigh": 1.285,
-  "priceDayLow": 1.225,
+  "priceClose": 1.25,
+  "priceDayHigh": 1.28,
+  "priceDayLow": 1.23,
   "priceFiftyTwoWeekHigh": 2.94,
   "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1270118.920455,
+  "volumeAverage": 1268737.068182,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 253.2328,
+  "enterprisevalue": 245.1761,
   "totalAssets": 103.752,
   "totalLiabilities": 26.25896,
   "currency": "AUD",
@@ -40,29 +40,29 @@
  },
  "asx_price": {
   "value": 1.25,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
   "value": 287739910,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.155,
   "high": 2.94,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
   "value": 1.25,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -108,6 +108,10 @@
   ],
   [
    "2026-12-16",
+   1.25
+  ],
+  [
+   "2026-12-17",
    1.25
   ]
  ],

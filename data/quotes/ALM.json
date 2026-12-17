@@ -1,27 +1,29 @@
 {
  "ticker": "ALM",
- "fetched_utc": "2026-12-16 18:22",
+ "fetched_utc": "2026-12-17 14:37",
  "asx_raw": {
   "dateListed": "2007-04-18",
   "displayName": "ALMA METALS LIMITED",
-  "priceAsk": 0.006,
+  "priceAsk": 0.007,
   "priceBid": 0.005,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.006,
+  "priceChange": -0.001,
+  "priceChangePercent": -16.666666666666668,
+  "priceLast": 0.005,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ALM",
-  "volume": 0,
+  "volume": 31,
   "xid": "6932183",
   "marketCap": 15808988,
   "statusCode": "",
   "isin": "AU0000195380",
   "priceClose": 0.006,
+  "priceDayHigh": 0.005,
+  "priceDayLow": 0.005,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.005,
-  "volumeAverage": 2128716.083333,
+  "volumeAverage": 2107871.071429,
   "cashFlow": -4.08816,
   "earningsPerShare": -0.00146,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.006,
-  "date": "2026-12-16",
+  "value": 0.005,
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2634831389.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 15808988,
-  "date": "2026-12-16",
+  "value": 13174157,
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.005,
   "high": 0.024,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
-  "value": 0.006,
-  "date": "2026-12-16",
+  "value": 0.005,
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -108,6 +110,10 @@
   [
    "2026-12-16",
    0.006
+  ],
+  [
+   "2026-12-17",
+   0.005
   ]
  ],
  "errors": [

@@ -1,10 +1,10 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-16 18:23",
+ "fetched_utc": "2026-12-17 14:37",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
-  "priceAsk": 0.034,
+  "priceAsk": 0.033,
   "priceBid": 0.032,
   "priceChange": 0,
   "priceChangePercent": 0,
@@ -13,7 +13,7 @@
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 3013554,
+  "volume": 3296760,
   "xid": "29717099",
   "marketCap": 159512038,
   "statusCode": "",
@@ -23,7 +23,7 @@
   "priceDayLow": 0.031,
   "priceFiftyTwoWeekHigh": 0.06,
   "priceFiftyTwoWeekLow": 0.022,
-  "volumeAverage": 8659691.444444,
+  "volumeAverage": 8478059.544444,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.033,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "market_cap": {
   "value": 159512038,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.022,
   "high": 0.06,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "close": {
   "value": 0.033,
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "source": "ASX"
  },
  "history": [
@@ -109,6 +109,10 @@
   ],
   [
    "2026-12-16",
+   0.033
+  ],
+  [
+   "2026-12-17",
    0.033
   ]
  ],
