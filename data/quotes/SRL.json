@@ -1,0 +1,83 @@
+{
+ "ticker": "SRL",
+ "fetched_utc": "2026-12-18 05:46",
+ "asx_raw": {
+  "dateListed": "2007-11-09",
+  "displayName": "SUNRISE ENERGY METALS LIMITED",
+  "priceAsk": 18.01,
+  "priceBid": 17.91,
+  "priceChange": 0.3000000000000007,
+  "priceChangePercent": 1.6949152542372923,
+  "priceLast": 18,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "SRL",
+  "volume": 4740038,
+  "xid": "8952553",
+  "marketCap": 3052556213,
+  "statusCode": "",
+  "isin": "AU0000143729",
+  "priceClose": 17.7,
+  "priceDayHigh": 18.41,
+  "priceDayLow": 17.580000000000002,
+  "priceFiftyTwoWeekHigh": 23.65,
+  "priceFiftyTwoWeekLow": 5.64,
+  "volumeAverage": 910742.566667,
+  "cashFlow": -10.391,
+  "earningsPerShare": -0.109,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 2971.624,
+  "totalAssets": 117.384,
+  "totalLiabilities": 4.242,
+  "opCashFlowRevTTM": -355.4423,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 172460803,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 18.0,
+  "date": "2026-12-18",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 172460803.0,
+  "date": "2026-12-18",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 3104294454,
+  "date": "2026-12-18",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 5.64,
+  "high": 23.65,
+  "date": "2026-12-18",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 18.0,
+  "date": "2026-12-18",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-17",
+   17.7
+  ],
+  [
+   "2026-12-18",
+   18.0
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SRL.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for SRL ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
