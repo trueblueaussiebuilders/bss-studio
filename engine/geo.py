@@ -106,6 +106,19 @@ def lakes_in(bbox, min_deg=0.0):
     return out
 
 
+def roads_in(bbox, major_only=False):
+    """Major and secondary highways (Natural Earth 10m roads, unnamed) whose box intersects bbox.
+    Returns dicts {m: 1 if a major highway else 0, b: [lon0, lat0, lon1, lat1], c: [[lon, lat], ...]}."""
+    lo0, la0, lo1, la1 = bbox
+    out = []
+    for rd in _load("roads.json"):
+        b = rd["b"]
+        if b[2] < lo0 or b[0] > lo1 or b[3] < la0 or b[1] > la1: continue
+        if major_only and not rd["m"]: continue
+        out.append(rd)
+    return out
+
+
 class Projection:
     """Equirectangular with cos(lat) correction, fitted (centred) into a pixel rect."""
     def __init__(self, bbox, rect, pad=0.0):

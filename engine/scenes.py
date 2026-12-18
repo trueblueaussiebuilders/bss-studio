@@ -233,6 +233,34 @@ def _scale_bar(ctx, px_per_km, rect, avoid, inset, q):
     if q > 0.5: layout_box(ctx, "card", x, y, L, 52, f"scale {km} km")
 
 
+ROADS_MAX_DEG = 12    # roads only on close-ups (regions up to this many degrees tall), like the scale bar
+
+
+def map_roads_q(sc, bbox, t, zooming):
+    """Opacity (0..1) of the highway layer at scene time t: 0 on wide views or with roads: false."""
+    if sc.get("roads", True) is False or (bbox[3] - bbox[1]) > ROADS_MAX_DEG:
+        return 0.0
+    return ease_out(prog(t, 0.1 + MAP_ZOOM * 0.75, 0.7)) if zooming else ease_out(prog(t, 0.3, 0.8))
+
+
+def _grow(b, d):
+    return [b[0] - d, b[1] - d, b[2] + d, b[3] + d]
+
+
+def _roads(ctx, roads, proj, q):
+    """Secondary highways first (fainter, thinner), major highways on top."""
+    ctx.save()
+    ctx.set_line_cap(cairo.LINE_CAP_ROUND); ctx.set_line_join(cairo.LINE_JOIN_ROUND)
+    for major, alpha, lw in ((0, 0.09, 1.4), (1, 0.17, 2.2)):
+        ctx.new_path()
+        for rd in roads:
+            if rd["m"] != major: continue
+            for i, (lo, la) in enumerate(rd["c"]):
+                x, y = proj(lo, la); (ctx.move_to if i == 0 else ctx.line_to)(x, y)
+        rgba(ctx, INK, alpha * q); ctx.set_line_width(lw); ctx.stroke()
+    ctx.restore()
+
+
 def map_scene(ctx, sc, t, D, env):
     top = heading(ctx, sc, t, env)
     zx, zy, zw, zh = zone(top)
@@ -277,6 +305,10 @@ def map_scene(ctx, sc, t, D, env):
                 rgba(ctx, INK, 0.10); ctx.fill_preserve(); rgba(ctx, INK, 0.30); ctx.set_line_width(1.2); ctx.stroke()
             else:           # fresh water reads as sea
                 rgba(ctx, BG, 1.0); ctx.fill_preserve(); rgba(ctx, INK, 0.30); ctx.set_line_width(1.2); ctx.stroke()
+    # main highways: faint unlabelled lines on close-ups, fading in as the zoom lands
+    rq = map_roads_q(sc, bbox, t, bool(src))
+    if rq > 0:
+        _roads(ctx, geo.roads_in(_grow(bbox, 0.5)), proj, rq)
     if view[0] < 154 and view[2] > 112 and view[1] < -10 and view[3] > -44 and sc.get("states", True):
         ctx.save()
         for name, ring in rings:
