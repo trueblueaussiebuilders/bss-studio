@@ -1,35 +1,35 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-17 14:38",
+ "fetched_utc": "2026-12-18 14:24",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
-  "priceAsk": 0.06,
+  "priceAsk": 0.062,
   "priceBid": 0.059000000000000004,
-  "priceChange": 0.0010000000000000009,
-  "priceChangePercent": 1.6949152542372898,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.06,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "GBR",
-  "volume": 993817,
+  "volume": 809242,
   "xid": "371335125",
-  "marketCap": 116404617,
+  "marketCap": 118377576,
   "statusCode": "",
   "isin": "AU000000GBR2",
-  "priceClose": 0.059,
-  "priceDayHigh": 0.061,
-  "priceDayLow": 0.059000000000000004,
+  "priceClose": 0.06,
+  "priceDayHigh": 0.062,
+  "priceDayLow": 0.06,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 5180873.505618,
+  "volumeAverage": 5171886.595506,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 104.5367,
+  "enterprisevalue": 106.5096,
   "totalAssets": 36.63058,
   "totalLiabilities": 1.60245,
   "opCashFlowRevTTM": -608.0386,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.06,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1972959604.0,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "market_cap": {
   "value": 118377576,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.047,
   "high": 0.155,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "close": {
   "value": 0.06,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "history": [
@@ -77,6 +77,10 @@
   ],
   [
    "2026-12-17",
+   0.06
+  ],
+  [
+   "2026-12-18",
    0.06
   ]
  ],

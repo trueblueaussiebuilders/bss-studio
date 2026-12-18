@@ -1,35 +1,35 @@
 {
  "ticker": "SRZ",
- "fetched_utc": "2026-12-17 14:37",
+ "fetched_utc": "2026-12-18 14:23",
  "asx_raw": {
   "dateListed": "2005-04-28",
   "displayName": "STELLAR RESOURCES LIMITED",
   "priceAsk": 0.27,
-  "priceBid": 0.265,
-  "priceChange": 0.0050000000000000044,
-  "priceChangePercent": 1.9230769230769247,
-  "priceLast": 0.265,
+  "priceBid": 0.26,
+  "priceChange": -0.0050000000000000044,
+  "priceChangePercent": -1.8867924528301903,
+  "priceLast": 0.26,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SRZ",
-  "volume": 61459,
+  "volume": 18117,
   "xid": "1692864",
-  "marketCap": 88406134,
+  "marketCap": 90106252,
   "statusCode": "RE",
   "isin": "AU000000SRZ6",
-  "priceClose": 0.26,
+  "priceClose": 0.265,
   "priceDayHigh": 0.27,
   "priceDayLow": 0.26,
   "priceFiftyTwoWeekHigh": 0.46,
   "priceFiftyTwoWeekLow": 0.24,
-  "volumeAverage": 241154.222222,
+  "volumeAverage": 238042.011111,
   "cashFlow": -8.66861,
   "earningsPerShare": -0.03571,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 58.30807,
+  "enterprisevalue": 60.00819,
   "totalAssets": 31.02875,
   "totalLiabilities": 1.0566,
   "opCashFlowRevTTM": -3090.432,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.265,
-  "date": "2026-12-17",
+  "value": 0.26,
+  "date": "2026-12-18",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 340023591.0,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 90106252,
-  "date": "2026-12-17",
+  "value": 88406134,
+  "date": "2026-12-18",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.24,
   "high": 0.46,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "close": {
-  "value": 0.265,
-  "date": "2026-12-17",
+  "value": 0.26,
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "history": [
@@ -114,6 +114,10 @@
   [
    "2026-12-17",
    0.265
+  ],
+  [
+   "2026-12-18",
+   0.26
   ]
  ],
  "errors": [

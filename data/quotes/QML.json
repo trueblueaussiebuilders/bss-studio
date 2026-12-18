@@ -1,35 +1,35 @@
 {
  "ticker": "QML",
- "fetched_utc": "2026-12-17 14:37",
+ "fetched_utc": "2026-12-18 14:24",
  "asx_raw": {
   "dateListed": "2021-05-06",
   "displayName": "QMINES LIMITED",
   "priceAsk": 0.049,
-  "priceBid": 0.046,
-  "priceChange": -0.0010000000000000009,
-  "priceChangePercent": -2.0833333333333353,
+  "priceBid": 0.047,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.047,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "QML",
-  "volume": 2399229,
+  "volume": 165074,
   "xid": "650670801",
-  "marketCap": 42992679,
+  "marketCap": 42096998,
   "statusCode": "",
   "isin": "AU0000141533",
-  "priceClose": 0.048,
-  "priceDayHigh": 0.049,
-  "priceDayLow": 0.045,
+  "priceClose": 0.047,
+  "priceDayHigh": 0.048,
+  "priceDayLow": 0.047,
   "priceFiftyTwoWeekHigh": 0.084,
   "priceFiftyTwoWeekLow": 0.043,
-  "volumeAverage": 1833258.795455,
+  "volumeAverage": 1833183.602273,
   "cashFlow": -10.79015,
   "earningsPerShare": -0.00758,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 38.74239,
+  "enterprisevalue": 37.84671,
   "totalAssets": 48.54943,
   "totalLiabilities": 11.10439,
   "opCashFlowRevTTM": -4165.746,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.047,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 895680812.0,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "market_cap": {
   "value": 42096998,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.043,
   "high": 0.084,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "close": {
   "value": 0.047,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "history": [
@@ -113,6 +113,10 @@
   ],
   [
    "2026-12-17",
+   0.047
+  ],
+  [
+   "2026-12-18",
    0.047
   ]
  ],

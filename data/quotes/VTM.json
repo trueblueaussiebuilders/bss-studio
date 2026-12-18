@@ -1,35 +1,35 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-17 14:38",
+ "fetched_utc": "2026-12-18 14:24",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
-  "priceAsk": 1,
-  "priceBid": 0.9450000000000001,
-  "priceChange": 0.0050000000000001155,
-  "priceChangePercent": 0.5291005291005414,
-  "priceLast": 0.9500000000000001,
+  "priceAsk": 1.1,
+  "priceBid": 0.9400000000000001,
+  "priceChange": 0.10000000000000009,
+  "priceChangePercent": 10.526315789473694,
+  "priceLast": 1.05,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 47359,
+  "volume": 163341,
   "xid": "662408690",
-  "marketCap": 124920833,
+  "marketCap": 125581790,
   "statusCode": "",
   "isin": "AU0000252645",
-  "priceClose": 0.945,
-  "priceDayHigh": 1,
-  "priceDayLow": 0.9500000000000001,
+  "priceClose": 0.95,
+  "priceDayHigh": 1.05,
+  "priceDayLow": 0.9450000000000001,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 0.935,
-  "volumeAverage": 113150.188889,
+  "volumeAverage": 114006.566667,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 113.8613,
+  "enterprisevalue": 114.5223,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.9500000000000001,
-  "date": "2026-12-17",
+  "value": 1.05,
+  "date": "2026-12-18",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132191358.0,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 125581790,
-  "date": "2026-12-17",
+  "value": 138800926,
+  "date": "2026-12-18",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.935,
   "high": 1.925,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "close": {
-  "value": 0.9500000000000001,
-  "date": "2026-12-17",
+  "value": 1.05,
+  "date": "2026-12-18",
   "source": "ASX"
  },
  "history": [
@@ -92,7 +92,11 @@
   ],
   [
    "2026-12-17",
-   0.9500000000000001
+   0.95
+  ],
+  [
+   "2026-12-18",
+   1.05
   ]
  ],
  "errors": [
