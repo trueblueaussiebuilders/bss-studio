@@ -89,6 +89,19 @@ def layout_box(ctx, kind, x, y, w, h, label=""):
     xs, ys = [q[0] for q in pts], [q[1] for q in pts]
     LAYOUT.append((kind, min(xs), min(ys), max(xs), max(ys), label))
 
+def missing_glyphs(ctx, s):
+    """Characters of s that the current font can't draw (they'd show as empty boxes), in order, no repeats.
+    Cairo's toy text API has no per-character fallback, so glyph index 0 (.notdef) means a box on screen."""
+    try:
+        glyphs = ctx.get_scaled_font().text_to_glyphs(0, 0, s, False)
+    except Exception:
+        return ""
+    if len(glyphs) != len(s): return ""
+    out = []
+    for ch, g in zip(s, glyphs):
+        if g.index == 0 and not ch.isspace() and ch not in out: out.append(ch)
+    return "".join(out)
+
 def text(ctx, s, x, y, face, size, col=INK, a=1.0, align="left", tracking=0.0):
     """Draw text with its baseline at y. tracking is extra letter spacing in ems."""
     if a <= 0 or not s: return 0
@@ -99,6 +112,8 @@ def text(ctx, s, x, y, face, size, col=INK, a=1.0, align="left", tracking=0.0):
     if LAYOUT is not None and a > 0.5 and s.strip():
         ext = ctx.text_extents(s)
         layout_box(ctx, "text", x + max(0.0, ext.x_bearing), y + ext.y_bearing, w - max(0.0, ext.x_bearing), ext.height, s)
+        miss = missing_glyphs(ctx, s)
+        if miss: layout_box(ctx, "glyph", x, y - size, max(1.0, w), size, f"{miss}|{s}")
     rgba(ctx, col, a)
     if tracking:
         cx = x

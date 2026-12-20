@@ -4,6 +4,7 @@
   - text or cards running off the edge of the screen
   - cards overlapping each other (map labels, drill-hole callouts, the locator inset)
   - text crossing a card's edge, or text sitting on top of other text
+  - characters the font can't draw (they'd show as empty boxes, e.g. '±' or '✓' in the serif)
 
 Used by `python -m engine.build ... --sheet` (prints LAYOUT lines) and `python3 tools/check.py --layout` (fails on them).
 Pure rendering, no voice: it uses the saved timings if a full build has run, else the same word-count estimate as --sheet.
@@ -51,8 +52,20 @@ def _name(b):
     return f"{b[0]} '{lab[:32]}'" if lab else b[0]
 
 
-def problems(boxes, bottom, where=""):
+def glyph_problems(boxes):
+    """Text with characters the font can't draw (they render as empty boxes, e.g. '±' in the serif)."""
     out = []
+    for b in boxes:
+        if b[0] == "glyph":
+            miss, _, s = (b[5] or "").partition("|")
+            chars = " ".join(f"'{c}' (U+{ord(c):04X})" for c in miss)
+            out.append(f"text '{s[:32]}' has characters the font can't draw: {chars}; they show as empty boxes, so reword or use another symbol")
+    return out
+
+
+def problems(boxes, bottom, where=""):
+    out = glyph_problems(boxes)
+    boxes = [b for b in boxes if b[0] != "glyph"]
     for b in boxes:
         if b[4] > bottom + 2:
             out.append(f"{_name(b)} reaches y={b[4]:.0f}, into the {where or 'subtitle zone'} (limit {bottom:.0f})")
