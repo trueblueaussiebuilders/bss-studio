@@ -1,11 +1,11 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-18 14:24",
+ "fetched_utc": "2026-12-21 17:13",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
-  "priceAsk": 0.096,
-  "priceBid": 0.088,
+  "priceAsk": 0.095,
+  "priceBid": 0.089,
   "priceChange": 0,
   "priceChangePercent": 0,
   "priceLast": 0.095,
@@ -21,7 +21,7 @@
   "priceClose": 0.095,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 124887.118421,
+  "volumeAverage": 123097.6,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -38,29 +38,29 @@
  },
  "asx_price": {
   "value": 0.095,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 169050000.0,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "market_cap": {
   "value": 16059750,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.085,
   "high": 0.2,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "close": {
   "value": 0.095,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "history": [
@@ -114,6 +114,10 @@
   ],
   [
    "2026-12-18",
+   0.095
+  ],
+  [
+   "2026-12-21",
    0.095
   ]
  ],

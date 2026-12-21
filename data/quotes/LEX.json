@@ -1,35 +1,33 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-18 14:24",
+ "fetched_utc": "2026-12-21 17:12",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
-  "priceAsk": 0.07100000000000001,
+  "priceAsk": 0.07200000000000001,
   "priceBid": 0.069,
-  "priceChange": -0.0020000000000000018,
-  "priceChangePercent": -2.77777777777778,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.07,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 169417,
+  "volume": 0,
   "xid": "278016",
-  "marketCap": 19959850,
+  "marketCap": 19405410,
   "statusCode": "",
   "isin": "VGG5520W1023",
-  "priceClose": 0.07200000000000001,
-  "priceDayHigh": 0.07100000000000001,
-  "priceDayLow": 0.07,
+  "priceClose": 0.07,
   "priceFiftyTwoWeekHigh": 0.36,
   "priceFiftyTwoWeekLow": 0.065,
-  "volumeAverage": 135829.460526,
+  "volumeAverage": 133553.773333,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.58885,
+  "enterprisevalue": 19.03441,
   "totalAssets": 30.889,
   "totalLiabilities": 4.892,
   "opCashFlowRevTTM": -3235.849,
@@ -41,29 +39,29 @@
  },
  "asx_price": {
   "value": 0.07,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "market_cap": {
   "value": 19405410,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.065,
   "high": 0.36,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "close": {
   "value": 0.07,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "history": [
@@ -117,6 +115,10 @@
   ],
   [
    "2026-12-18",
+   0.07
+  ],
+  [
+   "2026-12-21",
    0.07
   ]
  ],

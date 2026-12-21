@@ -1,35 +1,35 @@
 {
  "ticker": "HCH",
- "fetched_utc": "2026-12-18 14:24",
+ "fetched_utc": "2026-12-21 17:13",
  "asx_raw": {
   "dateListed": "2010-05-03",
   "displayName": "HOT CHILI LIMITED",
-  "priceAsk": 1.045,
-  "priceBid": 1.02,
-  "priceChange": -0.040000000000000036,
-  "priceChangePercent": -3.7735849056603805,
-  "priceLast": 1.02,
+  "priceAsk": 1.055,
+  "priceBid": 1.04,
+  "priceChange": 0.030000000000000027,
+  "priceChangePercent": 2.9411764705882377,
+  "priceLast": 1.05,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "HCH",
-  "volume": 534554,
+  "volume": 438774,
   "xid": "23349945",
-  "marketCap": 215075755,
+  "marketCap": 206959689,
   "statusCode": "",
   "isin": "AU0000HCHAX9",
-  "priceClose": 1.06,
-  "priceDayHigh": 1.085,
-  "priceDayLow": 1.02,
+  "priceClose": 1.02,
+  "priceDayHigh": 1.06,
+  "priceDayLow": 1.0150000000000001,
   "priceFiftyTwoWeekHigh": 2.19,
-  "priceFiftyTwoWeekLow": 1.02,
-  "volumeAverage": 279023.744444,
+  "priceFiftyTwoWeekLow": 1.015,
+  "volumeAverage": 281107.111111,
   "cashFlow": -31.62377,
   "earningsPerShare": -0.05531,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 213.2107,
+  "enterprisevalue": 205.0946,
   "totalAssets": 290.335,
   "totalLiabilities": 30.4212,
   "opCashFlowRevTTM": -1888.359,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.02,
-  "date": "2026-12-18",
+  "value": 1.05,
+  "date": "2026-12-21",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 202901656.0,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 206959689,
-  "date": "2026-12-18",
+  "value": 213046739,
+  "date": "2026-12-21",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 1.02,
+  "low": 1.015,
   "high": 2.19,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "close": {
-  "value": 1.02,
-  "date": "2026-12-18",
+  "value": 1.05,
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "history": [
@@ -106,6 +106,10 @@
   [
    "2026-12-18",
    1.02
+  ],
+  [
+   "2026-12-21",
+   1.05
   ]
  ],
  "errors": [

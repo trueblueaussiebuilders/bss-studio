@@ -1,35 +1,35 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-18 14:24",
+ "fetched_utc": "2026-12-21 17:13",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
   "priceAsk": 0.03,
   "priceBid": 0.029,
-  "priceChange": -0.0009999999999999974,
-  "priceChangePercent": -3.333333333333325,
-  "priceLast": 0.029,
+  "priceChange": 0.0009999999999999974,
+  "priceChangePercent": 3.4482758620689564,
+  "priceLast": 0.03,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 3352433,
+  "volume": 6940578,
   "xid": "473101127",
-  "marketCap": 86316817,
+  "marketCap": 83439589,
   "statusCode": "",
   "isin": "AU0000445603",
-  "priceClose": 0.03,
-  "priceDayHigh": 0.03,
-  "priceDayLow": 0.029,
+  "priceClose": 0.029,
+  "priceDayHigh": 0.031,
+  "priceDayLow": 0.027,
   "priceFiftyTwoWeekHigh": 0.21,
-  "priceFiftyTwoWeekLow": 0.028,
-  "volumeAverage": 10687281.305882,
+  "priceFiftyTwoWeekLow": 0.027,
+  "volumeAverage": 10420419.682353,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 66.80278,
+  "enterprisevalue": 63.92555,
   "totalAssets": 27.3207,
   "totalLiabilities": 3.32486,
   "opCashFlowRevTTM": -5176.092,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.029,
-  "date": "2026-12-18",
+  "value": 0.03,
+  "date": "2026-12-21",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 83439589,
-  "date": "2026-12-18",
+  "value": 86316817,
+  "date": "2026-12-21",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.028,
+  "low": 0.027,
   "high": 0.21,
-  "date": "2026-12-18",
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "close": {
-  "value": 0.029,
-  "date": "2026-12-18",
+  "value": 0.03,
+  "date": "2026-12-21",
   "source": "ASX"
  },
  "history": [
@@ -118,6 +118,10 @@
   [
    "2026-12-18",
    0.029
+  ],
+  [
+   "2026-12-21",
+   0.03
   ]
  ],
  "errors": [
