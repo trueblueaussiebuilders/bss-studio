@@ -1,0 +1,91 @@
+{
+ "ticker": "JLL",
+ "fetched_utc": "2026-12-21 05:47",
+ "asx_raw": {
+  "dateListed": "2002-07-11",
+  "displayName": "JINDALEE LITHIUM LIMITED",
+  "priceAsk": 0.25,
+  "priceBid": 0.24,
+  "priceChange": -0.010000000000000009,
+  "priceChangePercent": -4.0000000000000036,
+  "priceLast": 0.24,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "JLL",
+  "volume": 171012,
+  "xid": "174872",
+  "marketCap": 31559618,
+  "statusCode": "",
+  "isin": "AU0000309577",
+  "priceClose": 0.25,
+  "priceDayHigh": 0.255,
+  "priceDayLow": 0.23500000000000001,
+  "priceFiftyTwoWeekHigh": 0.89,
+  "priceFiftyTwoWeekLow": 0.235,
+  "volumeAverage": 126179.151163,
+  "dateExDate": "2010-07-09",
+  "datePayDate": "2010-07-23",
+  "dateRecordDate": "2010-07-15",
+  "dividend": 0.55,
+  "dividendCurrency": "AUD",
+  "dividendType": "I",
+  "frankingPercent": 100,
+  "foreignCurrencyAmount": 0,
+  "cashFlow": -11.4062,
+  "earningsPerShare": -0.07277,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 20.14722,
+  "totalAssets": 39.62828,
+  "totalLiabilities": 5.55113,
+  "opCashFlowRevTTM": -4202.943,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 126238473,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.24,
+  "date": "2026-12-21",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 126238473.0,
+  "date": "2026-12-21",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 30297234,
+  "date": "2026-12-21",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.235,
+  "high": 0.89,
+  "date": "2026-12-21",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.24,
+  "date": "2026-12-21",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-18",
+   0.25
+  ],
+  [
+   "2026-12-21",
+   0.24
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/JLL.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: <urlopen error timed out>"
+ ]
+}
