@@ -704,6 +704,26 @@ def line(ctx, sc, t, D, env):
 
 
 # ---------------------------------------------------------------- drill intercept
+DRILL = (0.5, 0.6, 1.6)      # first hole starts, gap between holes, time to drill one hole (animation seconds)
+DEPTH_STEPS = (5, 10, 20, 25, 50, 100, 200, 250, 500)
+
+
+def depth_step(dmax):
+    """Round spacing for the depth ruler: the smallest step that needs no more than 5 lines."""
+    return next((s for s in DEPTH_STEPS if dmax / s <= 5), 1000)
+
+
+def drill_times(h, j):
+    """When hole j's bit starts, enters the hit, passes its middle, and when the hit's length finishes counting up.
+    The count runs while the bit is in the hit, but never faster than 0.6s so a narrow hit still reads."""
+    st, dur = DRILL[0] + j * DRILL[1], DRILL[2]
+    def at(depth):                                   # inverse of the ease_in_out the bit moves with
+        y = clamp(depth / h["depth"])
+        return st + dur * ((y / 4) ** (1 / 3) if y < 0.5 else 1 - (2 * (1 - y)) ** (1 / 3) / 2)
+    t_in = at(h["from"])
+    return st, t_in, at(h["from"] + h["width"] / 2), max(at(h["from"] + h["width"]), t_in + 0.6)
+
+
 def intercept(ctx, sc, t, D, env):
     top = heading(ctx, sc, t, env)
     zx, zy, zw, zh = zone(top)
@@ -722,20 +742,29 @@ def intercept(ctx, sc, t, D, env):
         ctx.move_to(x, gy + (zh - 90) * 0.32); ctx.line_to(x + 400, gy + zh); ctx.stroke()
     ctx.restore()
     rgba(ctx, INK, 0.6 * a); ctx.set_line_width(2.5); ctx.move_to(zx, gy); ctx.line_to(zx + zw, gy); ctx.stroke()
-    text(ctx, "SURFACE", zx + zw, gy - 14, MONO, 20, MUTED, a, align="right")
+    text(ctx, "SURFACE  ·  DEPTHS DOWNHOLE", zx + zw, gy - 14, MONO, 22, MUTED, a, align="right")
     dmax = max(h["depth"] for h in holes)
     ang = math.radians(sc.get("dip", 72))
     L = (zh - 120) / math.sin(ang)
     pxm = L / dmax
+    # depth ruler: every hole is drawn at the same dip, so one line marks the same downhole depth on each
+    step = depth_step(dmax)
+    for k in range(1, int(dmax / step) + 1):
+        y = gy + math.sin(ang) * pxm * step * k
+        if y > gy + zh - 98: break
+        q = ease_out(prog(t, 0.3 + k * 0.08, 0.5))
+        rgba(ctx, INK, 0.13 * q); ctx.set_line_width(1.5); ctx.move_to(zx, y); ctx.line_to(zx + zw * q, y); ctx.stroke()
+        text(ctx, f"{step * k}m", zx + 12, y - 9, MONO, 24, MUTED, q)
     for j, h in enumerate(holes):
         x0 = zx + 120 + j * 170
-        st = 0.5 + j * 0.6
-        dp = ease_in_out(prog(t, st, 1.6))
+        st, t_in, t_mid, t_land = drill_times(h, j)
+        dp = ease_in_out(prog(t, st, DRILL[2]))
         if dp <= 0: continue
         # rig
         rgba(ctx, INK, 0.9); ctx.set_line_width(4)
         ctx.move_to(x0 - 24, gy); ctx.line_to(x0, gy - 64); ctx.line_to(x0 + 24, gy); ctx.stroke()
-        text(ctx, h.get("id", ""), x0, gy - 78, MONO, 20, MUTED, 1, align="center")
+        hid = h.get("id", "")
+        text(ctx, hid, x0, gy - 78, MONO, min(24, 24 * 156 / max(1, width(ctx, hid, MONO, 24))), MUTED, 1, align="center")
         dx, dy = math.cos(ang) * pxm, math.sin(ang) * pxm
         d = h["depth"] * dp
         rgba(ctx, INK, 0.75); ctx.set_line_width(5); ctx.move_to(x0, gy); ctx.line_to(x0 + dx * d, gy + dy * d); ctx.stroke()
@@ -746,18 +775,28 @@ def intercept(ctx, sc, t, D, env):
                 rgba(ctx, col, al); ctx.set_line_width(lw); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
                 ctx.move_to(x0 + dx * f0, gy + dy * f0); ctx.line_to(x0 + dx * e, gy + dy * e); ctx.stroke()
             ctx.set_line_cap(cairo.LINE_CAP_BUTT)
-            q = ease_out(prog(t, st + 1.6 * (f1 / h["depth"]) + 0.1, 0.6))
+            q = ease_out(prog(t, t_in, 0.35))
             mx, my = x0 + dx * (f0 + f1) / 2, gy + dy * (f0 + f1) / 2
             big = h["headline"]
             sub = h.get("sub", f"from {f0:g}m")
             lw_ = max(width(ctx, big, SERIF, 66), width(ctx, sub, MONO, 24)) + 48
             lx = X1 - lw_; ly = my - 64
-            rgba(ctx, INK, 0.55 * q); ctx.set_line_width(2); ctx.move_to(mx + 18, my); ctx.line_to(lerp(mx + 18, lx, q), my); ctx.stroke()
+            lq = ease_out(prog(t, t_mid, 0.35))
+            if lq > 0:
+                rgba(ctx, INK, 0.55 * lq); ctx.set_line_width(2); ctx.move_to(mx + 18, my); ctx.line_to(lerp(mx + 18, lx, lq), my); ctx.stroke()
             card(ctx, lx, ly, lw_, 128, q, r=18)
-            text(ctx, big, lx + 24, ly + 70, SERIF, 66, INK, q)
+            text(ctx, count_text(big, prog(t, t_in, t_land - t_in)), lx + 24, ly + 70, SERIF, 66, INK, q)   # metres count as the bit cuts them
             text(ctx, sub, lx + 24, ly + 106, MONO, 24, col, q)
+        # drill bit, with a live downhole depth until it reaches the hit
+        bx, by = x0 + dx * d, gy + dy * d
+        run = 1 - prog(t, st + DRILL[2], 0.4)
+        rgba(ctx, INK, 0.22 * run); ctx.arc(bx, by, 18, 0, 2 * math.pi); ctx.fill()
+        rgba(ctx, INK, 1); ctx.arc(bx, by, lerp(5, 9, run), 0, 2 * math.pi); ctx.fill()
+        ra = prog(by, gy + 34, 24) * (1 - prog(t, t_in, 0.2))      # once it's clear of the rig
+        if ra > 0 and f0 > 0:
+            text(ctx, f"{min(d, f0):.0f}m", bx + 28, by + 9, MONO_BOLD, 28, INK, ra)
     if sc.get("note"):
-        text(ctx, sc["note"], zx, zy + zh + 6, SANS, 22, MUTED, a)
+        text(ctx, sc["note"], zx, zy + zh + 34, SANS, min(24, int(24 * zw / max(1, width(ctx, sc["note"], SANS, 24)) * 2) / 2), MUTED, a)
 
 
 # ---------------------------------------------------------------- cost stack vs price
@@ -1020,6 +1059,10 @@ def cues(sc, D):
     elif ty == "list":
         n = len(sc["items"][:5]); spread = max(0.35, (D * 0.5) / n)
         out += [(0.45 + i * spread, "tick") for i in range(n)]
+    elif ty == "intercept":
+        for j, h in enumerate(sc["holes"][:2]):
+            _, t_in, _, t_land = drill_times(h, j)
+            out += [(t_in, "tick")] + ([(t_land, "hit")] if j == 0 else [])    # callout opens; lead hit finishes counting
     elif ty == "stack":
         n = len(sc["items"]); out += [(0.45 + i * 0.3, "tick") for i in range(n)]
         if sc.get("price"): out.append((0.75 + n * 0.3, "hit"))

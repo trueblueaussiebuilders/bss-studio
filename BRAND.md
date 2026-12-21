@@ -46,6 +46,8 @@ The `big` scene's number always counts up, including text figures like "16x" (fr
 
 A resource number can carry a confidence bar (`split`, from 11 Dec 2026): a thin 18px rounded bar under the caption, split into Measured / Indicated / Inferred in proportion to their tonnes, with 6px gaps. Every segment is the accent red, strongest for the most confident category and fading for each step down (100%, 62%, 34%), so the eye reads "how much of this is solid" without a legend. The segments grow left to right one after another, each with a soft tick, and a small mono caps label sits above ("BY JORC CATEGORY"); under each segment, its name and tonnes in mono caps and its share as a percentage (the first in red).
 
+Drill holes read against a depth ruler (from 21 Dec 2026): faint ink lines (13%, 1.5px) at round downhole depths across the ground panel, labelled at the left in muted mono (24px), with "SURFACE · DEPTHS DOWNHOLE" at the surface line. A white bit with a soft halo leads each trace down with its depth beside it in mono bold (28px). When it enters the hit, the callout opens and the metres count up as the bit cuts them, then the bit shrinks to a small dot at the end of the hole. The source note sits just under the panel.
+
 ## Cover
 
 Ticker (or the Sunday cover word) big in serif, the cover line under it with one red italic word, then the headline number in the accent red with a red underline and its caption in small mono caps (from 30 Nov 2026), then the element tile, company name and the red "THE BREAKDOWN" / "SUNDAY BRIEF" pill. The number is the hook's `stat`, so the grid shows the same figure the video opens on. Everything sits inside the middle 3:4 (y 240 to 1680), which is what the profile grid shows.
