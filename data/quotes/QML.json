@@ -1,29 +1,29 @@
 {
  "ticker": "QML",
- "fetched_utc": "2026-12-21 17:12",
+ "fetched_utc": "2026-12-22 15:18",
  "asx_raw": {
   "dateListed": "2021-05-06",
   "displayName": "QMINES LIMITED",
   "priceAsk": 0.048,
-  "priceBid": 0.047,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.047,
+  "priceBid": 0.046,
+  "priceChange": -0.0010000000000000009,
+  "priceChangePercent": -2.127659574468087,
+  "priceLast": 0.046,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "QML",
-  "volume": 305488,
+  "volume": 282188,
   "xid": "650670801",
   "marketCap": 42096998,
   "statusCode": "",
   "isin": "AU0000141533",
   "priceClose": 0.047,
-  "priceDayHigh": 0.048,
-  "priceDayLow": 0.047,
+  "priceDayHigh": 0.047,
+  "priceDayLow": 0.046,
   "priceFiftyTwoWeekHigh": 0.084,
   "priceFiftyTwoWeekLow": 0.043,
-  "volumeAverage": 1804550.011364,
+  "volumeAverage": 1769288.352273,
   "cashFlow": -10.79015,
   "earningsPerShare": -0.00758,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.047,
-  "date": "2026-12-21",
+  "value": 0.046,
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 895680812.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 42096998,
-  "date": "2026-12-21",
+  "value": 41201317,
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.043,
   "high": 0.084,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
-  "value": 0.047,
-  "date": "2026-12-21",
+  "value": 0.046,
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -122,6 +122,10 @@
   [
    "2026-12-21",
    0.047
+  ],
+  [
+   "2026-12-22",
+   0.046
   ]
  ],
  "errors": [

@@ -1,35 +1,35 @@
 {
  "ticker": "CHW",
- "fetched_utc": "2026-12-21 17:13",
+ "fetched_utc": "2026-12-22 15:19",
  "asx_raw": {
   "dateListed": "2023-07-05",
   "displayName": "CHILWA MINERALS LTD",
-  "priceAsk": 0.5,
-  "priceBid": 0.43,
-  "priceChange": -0.02999999999999997,
-  "priceChangePercent": -6.249999999999995,
-  "priceLast": 0.45,
+  "priceAsk": 0.495,
+  "priceBid": 0.46,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 2.222222222222224,
+  "priceLast": 0.46,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "CHW",
-  "volume": 11500,
+  "volume": 28714,
   "xid": "797579697",
-  "marketCap": 50362887,
+  "marketCap": 47215207,
   "statusCode": "",
   "isin": "AU0000275752",
-  "priceClose": 0.48,
+  "priceClose": 0.45,
   "priceDayHigh": 0.48,
-  "priceDayLow": 0.45,
+  "priceDayLow": 0.43,
   "priceFiftyTwoWeekHigh": 1.01,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 29179.25,
+  "volumeAverage": 29481.5,
   "cashFlow": -11.60156,
   "earningsPerShare": -0.07428,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 49.35645,
+  "enterprisevalue": 46.20877,
   "totalAssets": 28.57479,
   "totalLiabilities": 2.59175,
   "opCashFlowRevTTM": -4131.287,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.45,
-  "date": "2026-12-21",
+  "value": 0.46,
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 104922682.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 47215207,
-  "date": "2026-12-21",
+  "value": 48264434,
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 1.01,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
-  "value": 0.45,
-  "date": "2026-12-21",
+  "value": 0.46,
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -74,6 +74,10 @@
   [
    "2026-12-21",
    0.45
+  ],
+  [
+   "2026-12-22",
+   0.46
   ]
  ],
  "errors": [

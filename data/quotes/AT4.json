@@ -1,35 +1,35 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-21 17:13",
+ "fetched_utc": "2026-12-22 15:18",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
   "priceAsk": 0.03,
-  "priceBid": 0.029,
-  "priceChange": 0.0009999999999999974,
-  "priceChangePercent": 3.4482758620689564,
+  "priceBid": 0.028,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.03,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 6940578,
+  "volume": 2209313,
   "xid": "473101127",
-  "marketCap": 83439589,
+  "marketCap": 86316817,
   "statusCode": "",
   "isin": "AU0000445603",
-  "priceClose": 0.029,
-  "priceDayHigh": 0.031,
-  "priceDayLow": 0.027,
+  "priceClose": 0.03,
+  "priceDayHigh": 0.03,
+  "priceDayLow": 0.028,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.027,
-  "volumeAverage": 10420419.682353,
+  "volumeAverage": 9948078.764706,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 63.92555,
+  "enterprisevalue": 66.80278,
   "totalAssets": 27.3207,
   "totalLiabilities": 3.32486,
   "opCashFlowRevTTM": -5176.092,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.03,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
   "value": 86316817,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.027,
   "high": 0.21,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
   "value": 0.03,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -121,6 +121,10 @@
   ],
   [
    "2026-12-21",
+   0.03
+  ],
+  [
+   "2026-12-22",
    0.03
   ]
  ],

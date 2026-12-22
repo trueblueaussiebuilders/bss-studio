@@ -1,35 +1,35 @@
 {
  "ticker": "LM1",
- "fetched_utc": "2026-12-21 17:12",
+ "fetched_utc": "2026-12-22 15:17",
  "asx_raw": {
   "dateListed": "2023-03-29",
   "displayName": "LEEUWIN METALS LTD",
-  "priceAsk": 0.20500000000000002,
+  "priceAsk": 0.2,
   "priceBid": 0.155,
-  "priceChange": 0.020000000000000018,
-  "priceChangePercent": 13.333333333333346,
-  "priceLast": 0.17,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 2.9411764705882377,
+  "priceLast": 0.17500000000000002,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LM1",
-  "volume": 20000,
+  "volume": 56935,
   "xid": "786879102",
-  "marketCap": 19717284,
+  "marketCap": 22346255,
   "statusCode": "",
   "isin": "AU0000268286",
-  "priceClose": 0.15,
-  "priceDayHigh": 0.17,
-  "priceDayLow": 0.17,
+  "priceClose": 0.17,
+  "priceDayHigh": 0.17500000000000002,
+  "priceDayLow": 0.17500000000000002,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.135,
-  "volumeAverage": 200342.126437,
+  "volumeAverage": 199272.942529,
   "cashFlow": -4.67032,
   "earningsPerShare": -0.01397,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 16.02841,
+  "enterprisevalue": 18.65738,
   "totalAssets": 12.96907,
   "totalLiabilities": 2.5016,
   "opCashFlowRevTTM": -707.2846,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.17,
-  "date": "2026-12-21",
+  "value": 0.17500000000000002,
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 131448558.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 22346255,
-  "date": "2026-12-21",
+  "value": 23003498,
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.135,
   "high": 0.295,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
-  "value": 0.17,
-  "date": "2026-12-21",
+  "value": 0.17500000000000002,
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -122,6 +122,10 @@
   [
    "2026-12-21",
    0.17
+  ],
+  [
+   "2026-12-22",
+   0.17500000000000002
   ]
  ],
  "errors": [

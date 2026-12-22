@@ -1,35 +1,35 @@
 {
  "ticker": "EL8",
- "fetched_utc": "2026-12-21 17:13",
+ "fetched_utc": "2026-12-22 15:18",
  "asx_raw": {
   "dateListed": "1985-10-23",
   "displayName": "ELEVATE URANIUM LTD",
-  "priceAsk": 0.3,
-  "priceBid": 0.27,
-  "priceChange": -0.014999999999999958,
-  "priceChangePercent": -4.999999999999986,
-  "priceLast": 0.28500000000000003,
+  "priceAsk": 0.275,
+  "priceBid": 0.26,
+  "priceChange": -0.019999999999999962,
+  "priceChangePercent": -7.01754385964911,
+  "priceLast": 0.265,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "EL8",
-  "volume": 3381004,
+  "volume": 2242088,
   "xid": "286441",
-  "marketCap": 143179121,
+  "marketCap": 136020165,
   "statusCode": "",
   "isin": "AU0000156416",
-  "priceClose": 0.3,
-  "priceDayHigh": 0.305,
-  "priceDayLow": 0.275,
+  "priceClose": 0.285,
+  "priceDayHigh": 0.28,
+  "priceDayLow": 0.265,
   "priceFiftyTwoWeekHigh": 0.485,
   "priceFiftyTwoWeekLow": 0.165,
-  "volumeAverage": 1811083.655556,
+  "volumeAverage": 1821253.077778,
   "cashFlow": -16.16923,
   "earningsPerShare": -0.03508,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 114.5012,
+  "enterprisevalue": 107.3422,
   "totalAssets": 37.32436,
   "totalLiabilities": 2.03803,
   "opCashFlowRevTTM": -1118.772,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.28500000000000003,
-  "date": "2026-12-21",
+  "value": 0.265,
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 477263738.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 136020165,
-  "date": "2026-12-21",
+  "value": 126474891,
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.165,
   "high": 0.485,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
-  "value": 0.28500000000000003,
-  "date": "2026-12-21",
+  "value": 0.265,
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -93,7 +93,11 @@
   ],
   [
    "2026-12-21",
-   0.28500000000000003
+   0.285
+  ],
+  [
+   "2026-12-22",
+   0.265
   ]
  ],
  "errors": [

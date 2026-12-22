@@ -1,35 +1,35 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-21 17:12",
+ "fetched_utc": "2026-12-22 15:17",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
-  "priceAsk": 0.036000000000000004,
-  "priceBid": 0.033,
-  "priceChange": 0.0040000000000000036,
-  "priceChangePercent": 12.903225806451625,
+  "priceAsk": 0.035,
+  "priceBid": 0.034,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.035,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 19794392,
+  "volume": 6787336,
   "xid": "29717099",
-  "marketCap": 149844642,
+  "marketCap": 169179434,
   "statusCode": "",
   "isin": "AU000000AGE2",
-  "priceClose": 0.031,
-  "priceDayHigh": 0.035,
-  "priceDayLow": 0.031,
+  "priceClose": 0.035,
+  "priceDayHigh": 0.036000000000000004,
+  "priceDayLow": 0.034,
   "priceFiftyTwoWeekHigh": 0.06,
   "priceFiftyTwoWeekLow": 0.022,
-  "volumeAverage": 8538826.577778,
+  "volumeAverage": 8549009.922222,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 138.3746,
+  "enterprisevalue": 157.7094,
   "totalAssets": 75.862,
   "totalLiabilities": 6.573,
   "opCashFlowRevTTM": -361.782,
@@ -41,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.035,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "market_cap": {
   "value": 169179434,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.022,
   "high": 0.06,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "close": {
   "value": 0.035,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "source": "ASX"
  },
  "history": [
@@ -121,6 +121,10 @@
   ],
   [
    "2026-12-21",
+   0.035
+  ],
+  [
+   "2026-12-22",
    0.035
   ]
  ],
