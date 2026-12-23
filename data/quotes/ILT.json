@@ -1,35 +1,33 @@
 {
  "ticker": "ILT",
- "fetched_utc": "2026-12-22 15:18",
+ "fetched_utc": "2026-12-23 15:13",
  "asx_raw": {
   "dateListed": "2023-06-30",
   "displayName": "ILTANI RESOURCES LIMITED.",
-  "priceAsk": 0.32,
-  "priceBid": 0.315,
-  "priceChange": -0.010000000000000009,
-  "priceChangePercent": -3.030303030303033,
-  "priceLast": 0.32,
+  "priceAsk": 0.33,
+  "priceBid": 0.31,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.315,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ILT",
-  "volume": 26629,
+  "volume": 0,
   "xid": "799803007",
-  "marketCap": 30165828,
+  "marketCap": 29251712,
   "statusCode": "",
   "isin": "AU0000278095",
-  "priceClose": 0.33,
-  "priceDayHigh": 0.35000000000000003,
-  "priceDayLow": 0.31,
+  "priceClose": 0.315,
   "priceFiftyTwoWeekHigh": 0.73,
   "priceFiftyTwoWeekLow": 0.29,
-  "volumeAverage": 71480.164706,
+  "volumeAverage": 71257,
   "cashFlow": -4.69375,
   "earningsPerShare": -0.0173,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 22.65007,
+  "enterprisevalue": 21.73595,
   "totalAssets": 16.22909,
   "totalLiabilities": 5.78672,
   "opCashFlowRevTTM": -86.04722,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.32,
-  "date": "2026-12-22",
+  "value": 0.315,
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 91411599.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 29251712,
-  "date": "2026-12-22",
+  "value": 28794654,
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.29,
   "high": 0.73,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
-  "value": 0.32,
-  "date": "2026-12-22",
+  "value": 0.315,
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -97,7 +95,11 @@
   ],
   [
    "2026-12-22",
-   0.32
+   0.315
+  ],
+  [
+   "2026-12-23",
+   0.315
   ]
  ],
  "errors": [

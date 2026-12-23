@@ -1,35 +1,33 @@
 {
  "ticker": "VKA",
- "fetched_utc": "2026-12-22 15:17",
+ "fetched_utc": "2026-12-23 15:11",
  "asx_raw": {
   "dateListed": "2010-05-12",
   "displayName": "VIKING MINES LIMITED",
   "priceAsk": 0.01,
-  "priceBid": 0.009000000000000001,
-  "priceChange": 0.0010000000000000009,
-  "priceChangePercent": 12.50000000000001,
-  "priceLast": 0.009000000000000001,
+  "priceBid": 0.008,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.009,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VKA",
-  "volume": 13219528,
+  "volume": 0,
   "xid": "23718456",
-  "marketCap": 20609145,
+  "marketCap": 23185289,
   "statusCode": "",
   "isin": "AU000000VKA8",
-  "priceClose": 0.008,
-  "priceDayHigh": 0.009000000000000001,
-  "priceDayLow": 0.008,
+  "priceClose": 0.009,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.0075,
-  "volumeAverage": 7546397.393258,
+  "volumeAverage": 7521960.224719,
   "cashFlow": -3.49039,
   "earningsPerShare": -0.00254,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 17.39124,
+  "enterprisevalue": 19.96738,
   "totalAssets": 7.76704,
   "totalLiabilities": 0.73351,
   "opCashFlowRevTTM": -899.3069,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.009000000000000001,
-  "date": "2026-12-22",
+  "value": 0.009,
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2576143185.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
   "value": 23185289,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.0075,
   "high": 0.024,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
-  "value": 0.009000000000000001,
-  "date": "2026-12-22",
+  "value": 0.009,
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -125,7 +123,11 @@
   ],
   [
    "2026-12-22",
-   0.009000000000000001
+   0.009
+  ],
+  [
+   "2026-12-23",
+   0.009
   ]
  ],
  "errors": [

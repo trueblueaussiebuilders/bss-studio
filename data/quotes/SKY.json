@@ -1,35 +1,33 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-22 15:18",
+ "fetched_utc": "2026-12-23 15:12",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
-  "priceAsk": 0.14,
-  "priceBid": 0.135,
-  "priceChange": -0.0050000000000000044,
-  "priceChangePercent": -3.5714285714285743,
+  "priceAsk": 0.135,
+  "priceBid": 0.125,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.135,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SKY",
-  "volume": 308410,
+  "volume": 0,
   "xid": "228662",
-  "marketCap": 140640174,
+  "marketCap": 135617311,
   "statusCode": "",
   "isin": "AU0000049637",
-  "priceClose": 0.14,
-  "priceDayHigh": 0.14,
-  "priceDayLow": 0.13,
+  "priceClose": 0.135,
   "priceFiftyTwoWeekHigh": 0.28,
-  "priceFiftyTwoWeekLow": 0.072,
-  "volumeAverage": 1562828.666667,
+  "priceFiftyTwoWeekLow": 0.074,
+  "volumeAverage": 1476448.122222,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 123.239,
+  "enterprisevalue": 118.2161,
   "totalAssets": 43.61435,
   "totalLiabilities": 1.53258,
   "currency": "AUD",
@@ -40,29 +38,29 @@
  },
  "asx_price": {
   "value": 0.135,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1004572674.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
   "value": 135617311,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.072,
+  "low": 0.074,
   "high": 0.28,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
   "value": 0.135,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -116,6 +114,10 @@
   ],
   [
    "2026-12-22",
+   0.135
+  ],
+  [
+   "2026-12-23",
    0.135
   ]
  ],

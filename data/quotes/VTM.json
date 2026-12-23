@@ -1,35 +1,33 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-22 15:18",
+ "fetched_utc": "2026-12-23 15:13",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
   "priceAsk": 0.975,
-  "priceBid": 0.9,
-  "priceChange": 0.0050000000000000044,
-  "priceChangePercent": 0.537634408602151,
-  "priceLast": 0.935,
+  "priceBid": 0.92,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.945,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 103301,
+  "volume": 0,
   "xid": "662408690",
-  "marketCap": 123080564,
+  "marketCap": 123742287,
   "statusCode": "",
   "isin": "AU0000252645",
-  "priceClose": 0.93,
-  "priceDayHigh": 0.98,
-  "priceDayLow": 0.9,
+  "priceClose": 0.945,
   "priceFiftyTwoWeekHigh": 1.925,
-  "priceFiftyTwoWeekLow": 0.9,
-  "volumeAverage": 112233.111111,
+  "priceFiftyTwoWeekLow": 0.87,
+  "volumeAverage": 113184.711111,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 112.021,
+  "enterprisevalue": 112.6828,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -39,30 +37,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.935,
-  "date": "2026-12-22",
+  "value": 0.945,
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132344692.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 123742287,
-  "date": "2026-12-22",
+  "value": 125065734,
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.9,
+  "low": 0.87,
   "high": 1.925,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
-  "value": 0.935,
-  "date": "2026-12-22",
+  "value": 0.945,
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -104,7 +102,11 @@
   ],
   [
    "2026-12-22",
-   0.935
+   0.945
+  ],
+  [
+   "2026-12-23",
+   0.945
   ]
  ],
  "errors": [

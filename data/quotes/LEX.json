@@ -1,35 +1,33 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-22 15:17",
+ "fetched_utc": "2026-12-23 15:12",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
-  "priceAsk": 0.074,
-  "priceBid": 0.066,
-  "priceChange": 0.002999999999999989,
-  "priceChangePercent": 4.28571428571427,
+  "priceAsk": 0.073,
+  "priceBid": 0.068,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.073,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 814723,
+  "volume": 0,
   "xid": "278016",
-  "marketCap": 19405410,
+  "marketCap": 20237070,
   "statusCode": "",
   "isin": "VGG5520W1023",
-  "priceClose": 0.07,
-  "priceDayHigh": 0.073,
-  "priceDayLow": 0.067,
+  "priceClose": 0.073,
   "priceFiftyTwoWeekHigh": 0.36,
   "priceFiftyTwoWeekLow": 0.065,
-  "volumeAverage": 141144.76,
+  "volumeAverage": 142416.2,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.03441,
+  "enterprisevalue": 19.86607,
   "totalAssets": 30.889,
   "totalLiabilities": 4.892,
   "opCashFlowRevTTM": -3235.849,
@@ -41,29 +39,29 @@
  },
  "asx_price": {
   "value": 0.073,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
   "value": 20237070,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.065,
   "high": 0.36,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
   "value": 0.073,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -125,6 +123,10 @@
   ],
   [
    "2026-12-22",
+   0.073
+  ],
+  [
+   "2026-12-23",
    0.073
   ]
  ],

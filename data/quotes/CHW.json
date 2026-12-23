@@ -1,35 +1,33 @@
 {
  "ticker": "CHW",
- "fetched_utc": "2026-12-22 15:19",
+ "fetched_utc": "2026-12-23 15:13",
  "asx_raw": {
   "dateListed": "2023-07-05",
   "displayName": "CHILWA MINERALS LTD",
   "priceAsk": 0.495,
   "priceBid": 0.46,
-  "priceChange": 0.010000000000000009,
-  "priceChangePercent": 2.222222222222224,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.46,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "CHW",
-  "volume": 28714,
+  "volume": 0,
   "xid": "797579697",
-  "marketCap": 47215207,
+  "marketCap": 48264434,
   "statusCode": "",
   "isin": "AU0000275752",
-  "priceClose": 0.45,
-  "priceDayHigh": 0.48,
-  "priceDayLow": 0.43,
+  "priceClose": 0.46,
   "priceFiftyTwoWeekHigh": 1.01,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 29481.5,
+  "volumeAverage": 28658.72,
   "cashFlow": -11.60156,
   "earningsPerShare": -0.07428,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 46.20877,
+  "enterprisevalue": 47.25799,
   "totalAssets": 28.57479,
   "totalLiabilities": 2.59175,
   "opCashFlowRevTTM": -4131.287,
@@ -41,29 +39,29 @@
  },
  "asx_price": {
   "value": 0.46,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 104922682.0,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "market_cap": {
   "value": 48264434,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 1.01,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "close": {
   "value": 0.46,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "source": "ASX"
  },
  "history": [
@@ -77,6 +75,10 @@
   ],
   [
    "2026-12-22",
+   0.46
+  ],
+  [
+   "2026-12-23",
    0.46
   ]
  ],
