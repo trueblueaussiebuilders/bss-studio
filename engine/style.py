@@ -42,6 +42,7 @@ COMMODITIES = {
     "potash": ("K", 19, "Potash", "#E07B9A"), "helium": ("He", 2, "Helium", "#7FD8F0"),
     "gallium": ("Ga", 31, "Gallium", "#9FD0B0"), "germanium": ("Ge", 32, "Germanium", "#B0B6C8"),
     "scandium": ("Sc", 21, "Scandium", "#A3C9A8"), "niobium": ("Nb", 41, "Niobium", "#7FA7C9"),
+    "rubidium": ("Rb", 37, "Rubidium", "#B07FD9"),
     "platinum": ("Pt", 78, "PGMs", "#D0D4DA"), "coal": ("C", 6, "Met coal", "#8A8A8A"),
     "oil and gas": ("CH₄", "", "Oil & gas", "#E3A04F"), "hydrogen": ("H", 1, "Hydrogen", "#8FC7F2"),
     "commodities": ("$", "", "Commodities", "#E5484D"),
