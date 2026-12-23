@@ -25,9 +25,9 @@ SCENES = [
      "pins": [{"name": "Mt Edon", "sub": "~5 km SW of Paynes Find", "lat": -29.29, "lon": 117.64,
                "kind": "project", "side": "right"},
               {"name": "Geraldton", "sub": "Plant site considered", "lat": -28.776, "lon": 114.615,
-               "kind": "town", "side": "right"},
+               "kind": "town"},
               {"name": "Perth", "lat": -31.953, "lon": 115.857, "kind": "town", "side": "right"}],
-     "links": [{"from": "Mt Edon", "to": "Perth", "label": "~340 km"}],
+     "links": [{"from": "Mt Edon", "to": "Geraldton", "label": "~300 km"}],
      "say": "It's used in GPS atomic clocks. Everest Metals plans to mine it near Paynes Find, WA."},
 
     {"type": "big", "label": "The money", "title": "A small company, a *big* plan",
@@ -105,7 +105,7 @@ SOURCES = [
     "https://discoveryalert.com/asx-stock-news/mining/emc-everest-metals-corporation-2026-achievements-review-december-2026/",  # ASX 22 Dec 2026 year review: Edna May processing Jan 2027 (indicative); Revere MRE update Feb 2027; Revere scoping Q1 CY2027; Mt Edon MDCP decision Q1 2027 (indicative); pilot plant development Q3 2027 (indicative); Revere 15.0Mt @ 0.54 g/t, ~260,780oz
     "https://kalkinemedia.com/au/news/announcements/everest-metals-reports-first-260780oz-gold-resource-at-revere-and-mt-edon-resource-expands-20-to-43mt",  # June qtr 2026: Mt Edon 4.3Mt @ 0.23% Rb2O, 0.10% Li2O, 63% Indicated
     "https://www.investsmart.com.au/investment-tools/shares/asx-price-sensitive-announcements/asx-emc/2596899",  # Sep qtr 2026 activities report (29 Oct 2026): cash about A$4.1m at 30 Sep 2026; >142,000t ROM at Mt Dimer; non-dilutive Right to Mine Agreement with MEGA Resources and Bain
-    "https://businessnews.com.au/article/Everest-sniffs-world-class-rubidium-hits-at-Mt-Edon",  # Mt Edon about 5 km south-west of Paynes Find (pin approx. -29.29, 117.64); straight-line ~300 km to Geraldton
+    "https://businessnews.com.au/article/Everest-sniffs-world-class-rubidium-hits-at-Mt-Edon",  # Mt Edon about 5 km south-west of Paynes Find (pin approx. -29.29, 117.64); straight-line ~300 km to Geraldton (haversine)
     "https://pubs.usgs.gov/periodicals/mcs2026/mcs2026-rubidium.pdf",  # USGS MCS 2026: no rubidium production reported globally in 2025; uses incl. atomic clocks for GPS/telecom; refined compounds mainly China, Germany, Russia (est.)
     "https://asx.api.markitdigital.com/asx-research/1.0/companies/emc/header",  # via quote.yml run 51259319913 -> data/quotes/EMC.json: close A$0.074 on 23 Dec 2026, 270.7m shares, mkt cap A$20.0m, 52 wks A$0.06 to A$0.19
 ]

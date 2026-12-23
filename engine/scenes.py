@@ -144,6 +144,67 @@ def _pin_label_box(ctx, pn, x, y, zx, zw):
     return lx, y - lh / 2 + pn.get("dy", 0), lw, lh
 
 
+def _overlap(a, b, pad=6):
+    """Overlap area of two (x, y, w, h) boxes, each grown by pad."""
+    w_ = min(a[0] + a[2], b[0] + b[2]) - max(a[0], b[0]) + 2 * pad
+    h_ = min(a[1] + a[3], b[1] + b[3]) - max(a[1], b[1]) + 2 * pad
+    return w_ * h_ if w_ > 0 and h_ > 0 else 0
+
+
+def link_label_boxes(ctx, sc, pins, proj):
+    """(x, y, w, h) of each distance-line label at rest, matching the drawing code in map_scene."""
+    named = {p["name"]: p for p in pins}
+    out = []
+    for ln in sc.get("links", []):
+        a_, b_ = named.get(ln["from"]), named.get(ln["to"])
+        if not a_ or not b_: continue
+        x0, y0 = proj(a_["lon"], a_["lat"]); x1_, y1_ = proj(b_["lon"], b_["lat"])
+        lab = ln.get("label") or f"~{geo.km_between((a_['lon'], a_['lat']), (b_['lon'], b_['lat'])):,.0f} km"
+        w_ = width(ctx, lab, MONO_BOLD, 24) + 28
+        out.append(((x0 + x1_) / 2 - w_ / 2, (y0 + y1_) / 2 - 22, w_, 44))
+    return out
+
+
+def place_pins(ctx, pins, proj, zone_, obstacles=()):
+    """Pin declutter: give each pin a label side and dy so its name card clears the other cards, the other pins'
+    dots, link labels and the map's edges. The project pin is placed first. A pin that sets `side` or `dy` in
+    the spec keeps exactly what it set, and a card that is already clear stays where it always was (right of
+    the pin, or left on the right-hand side of the map), so existing maps don't move. Returns new pin dicts."""
+    zx, zy, zw, zh = zone_
+    order = sorted(range(len(pins)), key=lambda i: pins[i].get("kind", "project") != "project")
+    dots = [(proj(p["lon"], p["lat"])) for p in pins]
+    placed = [dict(p) for p in pins]
+    taken = list(obstacles)
+    for i in order:
+        pn = pins[i]
+        x, y = dots[i]
+        others = [(dx - 20, dy_ - 20, 40, 40) for j, (dx, dy_) in enumerate(dots) if j != i]
+        if "side" in pn or "dy" in pn:
+            box = _pin_label_box(ctx, pn, x, y, zx, zw)
+        else:
+            base = "right" if x < zx + zw * 0.62 else "left"
+            other = "left" if base == "right" else "right"
+            lh = 78 if pn.get("sub") else 54
+            cands = [(base, 0), (other, 0)]
+            for k in (0.75, 1.5, 2.25):
+                cands += [(base, -lh * k), (base, lh * k), (other, -lh * k), (other, lh * k)]
+            best = None
+            for side, dy in cands:
+                trial = {**pn, "side": side, "dy": dy}
+                b_ = _pin_label_box(ctx, trial, x, y, zx, zw)
+                out_ = max(0, zx - b_[0]) + max(0, b_[0] + b_[2] - (zx + zw)) + max(0, zy + 10 - b_[1]) \
+                    + max(0, b_[1] + b_[3] - (zy + zh - 10))
+                cost = sum(_overlap(b_, a) for a in taken + others) + out_ * 400
+                if best is None or cost < best[0]:
+                    best = (cost, side, dy, b_)
+                if cost == 0: break
+            _, side, dy, box = best
+            if (side, dy) != (base, 0):
+                placed[i]["side"], placed[i]["dy"] = side, dy
+        taken.append(box)
+    return placed
+
+
 def _lake_labels(ctx, lakes, proj, bbox, zone_, pins, inset_box, q):
     """Name the big lakes in faint serif italic, where the name fits inside the map and clears pins, cards and the inset."""
     if q <= 0: return []
@@ -279,6 +340,8 @@ def map_scene(ctx, sc, t, D, env):
     tt = t - off
     view = geo.view_bbox(proj, rect) if e < 1 else bbox
     pins = sc.get("pins", [])
+    if sc.get("declutter", True) and len(pins) > 1:
+        pins = place_pins(ctx, pins, final, rect, link_label_boxes(ctx, sc, pins, final) + [b for b in [_inset_box(sc, zy, zh)] if b])
     focus = next((p for p in pins if p.get("kind", "project") == "project"), pins[0] if pins else None)
     fx, fy = final(focus["lon"], focus["lat"]) if focus else (zx + zw / 2, zy + zh / 2)
     # slow push-in around the project (after the zoom)
