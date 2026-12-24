@@ -1,6 +1,6 @@
 {
  "ticker": "SRZ",
- "fetched_utc": "2026-12-23 15:12",
+ "fetched_utc": "2026-12-24 15:07",
  "asx_raw": {
   "dateListed": "2005-04-28",
   "displayName": "STELLAR RESOURCES LIMITED",
@@ -13,15 +13,17 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SRZ",
-  "volume": 0,
+  "volume": 5524,
   "xid": "1692864",
   "marketCap": 90106252,
   "statusCode": "RE",
   "isin": "AU000000SRZ6",
   "priceClose": 0.265,
+  "priceDayHigh": 0.265,
+  "priceDayLow": 0.265,
   "priceFiftyTwoWeekHigh": 0.46,
   "priceFiftyTwoWeekLow": 0.2525,
-  "volumeAverage": 222197.922222,
+  "volumeAverage": 217910.455556,
   "cashFlow": -8.66861,
   "earningsPerShare": -0.03571,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -39,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.265,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 340023591.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
   "value": 90106252,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.2525,
   "high": 0.46,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
   "value": 0.265,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -127,6 +129,10 @@
   ],
   [
    "2026-12-23",
+   0.265
+  ],
+  [
+   "2026-12-24",
    0.265
   ]
  ],

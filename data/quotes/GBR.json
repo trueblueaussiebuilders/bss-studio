@@ -1,11 +1,11 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-23 15:13",
+ "fetched_utc": "2026-12-24 15:08",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
   "priceAsk": 0.061,
-  "priceBid": 0.059000000000000004,
+  "priceBid": 0.058,
   "priceChange": 0,
   "priceChangePercent": 0,
   "priceLast": 0.061,
@@ -13,21 +13,23 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "GBR",
-  "volume": 0,
+  "volume": 535141,
   "xid": "371335125",
-  "marketCap": 122323495,
+  "marketCap": 120350536,
   "statusCode": "",
   "isin": "AU000000GBR2",
   "priceClose": 0.061,
+  "priceDayHigh": 0.061500000000000006,
+  "priceDayLow": 0.059000000000000004,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 5061564.606742,
+  "volumeAverage": 4928462.089888,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 110.4556,
+  "enterprisevalue": 108.4826,
   "totalAssets": 36.63058,
   "totalLiabilities": 1.60245,
   "opCashFlowRevTTM": -608.0386,
@@ -39,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.061,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1972959604.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
   "value": 120350536,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.047,
   "high": 0.155,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
   "value": 0.061,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -91,6 +93,10 @@
   ],
   [
    "2026-12-23",
+   0.061
+  ],
+  [
+   "2026-12-24",
    0.061
   ]
  ],

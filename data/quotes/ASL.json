@@ -1,33 +1,35 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-23 15:12",
+ "fetched_utc": "2026-12-24 15:07",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.2,
-  "priceBid": 1.19,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 1.2,
+  "priceAsk": 1.22,
+  "priceBid": 1.205,
+  "priceChange": 0.020000000000000018,
+  "priceChangePercent": 1.6666666666666683,
+  "priceLast": 1.22,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 0,
+  "volume": 882571,
   "xid": "676610171",
-  "marketCap": 273928394,
+  "marketCap": 276230314,
   "statusCode": "",
   "isin": "AU0000343253",
   "priceClose": 1.2,
+  "priceDayHigh": 1.245,
+  "priceDayLow": 1.19,
   "priceFiftyTwoWeekHigh": 2.94,
   "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1327245.647727,
+  "volumeAverage": 1313058.977273,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 231.3646,
+  "enterprisevalue": 233.6665,
   "totalAssets": 103.752,
   "totalLiabilities": 26.25896,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.2,
-  "date": "2026-12-23",
+  "value": 1.22,
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 276230314,
-  "date": "2026-12-23",
+  "value": 280834152,
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 1.155,
   "high": 2.94,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
-  "value": 1.2,
-  "date": "2026-12-23",
+  "value": 1.22,
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -127,6 +129,10 @@
   [
    "2026-12-23",
    1.2
+  ],
+  [
+   "2026-12-24",
+   1.22
   ]
  ],
  "errors": [

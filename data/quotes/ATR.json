@@ -1,33 +1,35 @@
 {
  "ticker": "ATR",
- "fetched_utc": "2026-12-23 15:13",
+ "fetched_utc": "2026-12-24 15:08",
  "asx_raw": {
   "dateListed": "1983-11-11",
   "displayName": "ASTRON LIMITED",
   "priceAsk": 0.5700000000000001,
   "priceBid": 0.5,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.565,
+  "priceChange": -0.004999999999999893,
+  "priceChangePercent": -0.8849557522123705,
+  "priceLast": 0.56,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ATR",
-  "volume": 0,
+  "volume": 5040,
   "xid": "54004",
-  "marketCap": 232171053,
+  "marketCap": 242919713,
   "statusCode": "",
   "isin": "AU000000ATR7",
   "priceClose": 0.565,
+  "priceDayHigh": 0.5700000000000001,
+  "priceDayLow": 0.56,
   "priceFiftyTwoWeekHigh": 0.86,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 50868.352273,
+  "volumeAverage": 50915.897727,
   "cashFlow": -7.17223,
   "earningsPerShare": 0.03655,
-  "freeCashFlowYield": 0.07521947161329971,
-  "priceEarningsRatio": 14.77428,
-  "priceToCash": 13.29443,
-  "enterprisevalue": 223.5198,
+  "freeCashFlowYield": 0.07189113956083142,
+  "priceEarningsRatio": 15.45828,
+  "priceToCash": 13.90992,
+  "enterprisevalue": 234.2685,
   "totalAssets": 154.8335,
   "totalLiabilities": 11.22028,
   "opCashFlowRevTTM": -43.47345,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.565,
-  "date": "2026-12-23",
+  "value": 0.56,
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 429946395.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 242919713,
-  "date": "2026-12-23",
+  "value": 240769981,
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 0.86,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
-  "value": 0.565,
-  "date": "2026-12-23",
+  "value": 0.56,
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -84,6 +86,10 @@
   [
    "2026-12-23",
    0.565
+  ],
+  [
+   "2026-12-24",
+   0.56
   ]
  ],
  "errors": [

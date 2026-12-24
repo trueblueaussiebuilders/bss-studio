@@ -1,33 +1,35 @@
 {
  "ticker": "EL8",
- "fetched_utc": "2026-12-23 15:13",
+ "fetched_utc": "2026-12-24 15:08",
  "asx_raw": {
   "dateListed": "1985-10-23",
   "displayName": "ELEVATE URANIUM LTD",
   "priceAsk": 0.27,
-  "priceBid": 0.26,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.26,
+  "priceBid": 0.265,
+  "priceChange": 0.0050000000000000044,
+  "priceChangePercent": 1.9230769230769247,
+  "priceLast": 0.265,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "EL8",
-  "volume": 0,
+  "volume": 273383,
   "xid": "286441",
-  "marketCap": 126474891,
+  "marketCap": 124088572,
   "statusCode": "",
   "isin": "AU0000156416",
   "priceClose": 0.26,
+  "priceDayHigh": 0.27,
+  "priceDayLow": 0.26,
   "priceFiftyTwoWeekHigh": 0.485,
   "priceFiftyTwoWeekLow": 0.165,
-  "volumeAverage": 1835442.1,
+  "volumeAverage": 1832753.522222,
   "cashFlow": -16.16923,
   "earningsPerShare": -0.03508,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 97.79696,
+  "enterprisevalue": 95.41064,
   "totalAssets": 37.32436,
   "totalLiabilities": 2.03803,
   "opCashFlowRevTTM": -1118.772,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.26,
-  "date": "2026-12-23",
+  "value": 0.265,
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 477263738.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 124088572,
-  "date": "2026-12-23",
+  "value": 126474891,
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.165,
   "high": 0.485,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
-  "value": 0.26,
-  "date": "2026-12-23",
+  "value": 0.265,
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -100,6 +102,10 @@
   [
    "2026-12-23",
    0.26
+  ],
+  [
+   "2026-12-24",
+   0.265
   ]
  ],
  "errors": [

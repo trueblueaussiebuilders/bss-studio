@@ -1,33 +1,35 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-23 15:13",
+ "fetched_utc": "2026-12-24 15:07",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
-  "priceAsk": 0.975,
+  "priceAsk": 1,
   "priceBid": 0.92,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.945,
+  "priceChange": 0.030000000000000027,
+  "priceChangePercent": 3.1746031746031775,
+  "priceLast": 0.975,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 0,
+  "volume": 70644,
   "xid": "662408690",
-  "marketCap": 123742287,
+  "marketCap": 125065734,
   "statusCode": "",
   "isin": "AU0000252645",
   "priceClose": 0.945,
+  "priceDayHigh": 1.02,
+  "priceDayLow": 0.9400000000000001,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 0.87,
-  "volumeAverage": 113184.711111,
+  "volumeAverage": 112952.744444,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 112.6828,
+  "enterprisevalue": 114.0062,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.945,
-  "date": "2026-12-23",
+  "value": 0.975,
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132344692.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 125065734,
-  "date": "2026-12-23",
+  "value": 129036075,
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.87,
   "high": 1.925,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
-  "value": 0.945,
-  "date": "2026-12-23",
+  "value": 0.975,
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -107,6 +109,10 @@
   [
    "2026-12-23",
    0.945
+  ],
+  [
+   "2026-12-24",
+   0.975
   ]
  ],
  "errors": [

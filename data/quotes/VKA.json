@@ -1,27 +1,29 @@
 {
  "ticker": "VKA",
- "fetched_utc": "2026-12-23 15:11",
+ "fetched_utc": "2026-12-24 15:06",
  "asx_raw": {
   "dateListed": "2010-05-12",
   "displayName": "VIKING MINES LIMITED",
   "priceAsk": 0.01,
   "priceBid": 0.008,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.009,
+  "priceChange": 0.0010000000000000009,
+  "priceChangePercent": 11.111111111111121,
+  "priceLast": 0.01,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VKA",
-  "volume": 0,
+  "volume": 712825,
   "xid": "23718456",
   "marketCap": 23185289,
   "statusCode": "",
   "isin": "AU000000VKA8",
   "priceClose": 0.009,
+  "priceDayHigh": 0.01,
+  "priceDayLow": 0.0095,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.0075,
-  "volumeAverage": 7521960.224719,
+  "volumeAverage": 7433998.258427,
   "cashFlow": -3.49039,
   "earningsPerShare": -0.00254,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.009,
-  "date": "2026-12-23",
+  "value": 0.01,
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2576143185.0,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 23185289,
-  "date": "2026-12-23",
+  "value": 25761432,
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.0075,
   "high": 0.024,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
-  "value": 0.009,
-  "date": "2026-12-23",
+  "value": 0.01,
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
@@ -128,6 +130,10 @@
   [
    "2026-12-23",
    0.009
+  ],
+  [
+   "2026-12-24",
+   0.01
   ]
  ],
  "errors": [
