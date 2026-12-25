@@ -27,6 +27,14 @@ US_SPELLING = [r"\bmeters?\b", r"\bkilometers?\b", r"\bcenters?\b", r"\bdefense\
 NEEDED_CAPTION = ["not financial advice", "do your own research", "#blackswanstocks"]
 
 
+def mask_company(blob, meta):
+    """The company's own full name (META["company"], exact case) isn't hype ("Moonlight Resources" would trip
+    the moon pattern), so blank it out for the banned-word scan only. Anything else still counts: "Moonlight"
+    on its own, or "to the moon", in the same video still fails."""
+    name = (meta.get("company") or "").strip()
+    return blob.replace(name, "the company") if len(name.split()) >= 2 else blob
+
+
 def load(folder):
     s = importlib.util.spec_from_file_location("spec", os.path.join(folder, "spec.py"))
     m = importlib.util.module_from_spec(s); s.loader.exec_module(m); return m
@@ -163,7 +171,7 @@ def main(folder):
     if not 115 <= words <= 140: warn.append(f"narration is {words} words; aim for 120-135 (~55s)")
     blob = "\n".join(t for sc in scenes for t in texts(sc)) + "\n" + cap
     for pat in BANNED:
-        for hit in re.finditer(pat, blob, flags=re.I):
+        for hit in re.finditer(pat, mask_company(blob, meta), flags=re.I):
             ctx_ = blob[max(0, hit.start() - 30): hit.end() + 30].replace("\n", " ")
             err.append(f"compliance: '{hit.group(0)}' in ...{ctx_}...")
     for pat in (IMPERIAL if (meta.get("commodity") or "").lower() != "uranium" else IMPERIAL[3:]):
