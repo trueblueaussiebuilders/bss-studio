@@ -1,6 +1,6 @@
 {
  "ticker": "ML8",
- "fetched_utc": "2026-12-25 05:46",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "2025-12-11",
   "displayName": "MOONLIGHT RESOURCES LTD",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": -0.2694,
+  "enterprisevalue": 0.0239,
   "totalAssets": 13.77352,
   "totalLiabilities": 1.56912,
   "opCashFlowRevTTM": -3460.135,
@@ -79,6 +79,5 @@
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ML8.AX: HTTP Error 429: Too Many Requests",
   "stooq: stooq: unexpected reply for ML8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ],
- "note": "Re-dated 25 Dec 2026: fetched on Christmas Day, so the last price is the 24 Dec close and priceClose the 23 Dec close (holiday dating fixed in publish/quotes.py)."
+ ]
 }

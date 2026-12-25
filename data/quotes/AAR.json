@@ -1,6 +1,6 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-24 15:07",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 200.6969,
+  "enterprisevalue": 209.8433,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,

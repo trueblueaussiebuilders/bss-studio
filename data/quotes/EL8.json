@@ -1,6 +1,6 @@
 {
  "ticker": "EL8",
- "fetched_utc": "2026-12-24 15:08",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "1985-10-23",
   "displayName": "ELEVATE URANIUM LTD",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 95.41064,
+  "enterprisevalue": 97.79696,
   "totalAssets": 37.32436,
   "totalLiabilities": 2.03803,
   "opCashFlowRevTTM": -1118.772,

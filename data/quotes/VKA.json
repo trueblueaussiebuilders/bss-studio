@@ -1,6 +1,6 @@
 {
  "ticker": "VKA",
- "fetched_utc": "2026-12-24 15:06",
+ "fetched_utc": "2026-12-25 15:11",
  "asx_raw": {
   "dateListed": "2010-05-12",
   "displayName": "VIKING MINES LIMITED",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 19.96738,
+  "enterprisevalue": 22.54352,
   "totalAssets": 7.76704,
   "totalLiabilities": 0.73351,
   "opCashFlowRevTTM": -899.3069,

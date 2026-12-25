@@ -1,6 +1,6 @@
 {
  "ticker": "EMC",
- "fetched_utc": "2026-12-24 15:08",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "2006-10-18",
   "displayName": "EVEREST METALS CORPORATION LTD",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 15.86813,
+  "enterprisevalue": 15.59742,
   "totalAssets": 20.06208,
   "totalLiabilities": 4.06787,
   "opCashFlowRevTTM": 717.8241,

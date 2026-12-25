@@ -1,6 +1,6 @@
 {
  "ticker": "ATR",
- "fetched_utc": "2026-12-24 15:08",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "1983-11-11",
   "displayName": "ASTRON LIMITED",
@@ -26,10 +26,10 @@
   "volumeAverage": 50915.897727,
   "cashFlow": -7.17223,
   "earningsPerShare": 0.03655,
-  "freeCashFlowYield": 0.07189113956083142,
-  "priceEarningsRatio": 15.45828,
-  "priceToCash": 13.90992,
-  "enterprisevalue": 234.2685,
+  "freeCashFlowYield": 0.07253304242747784,
+  "priceEarningsRatio": 15.32148,
+  "priceToCash": 13.78682,
+  "enterprisevalue": 232.1187,
   "totalAssets": 154.8335,
   "totalLiabilities": 11.22028,
   "opCashFlowRevTTM": -43.47345,

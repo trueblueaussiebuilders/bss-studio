@@ -1,6 +1,6 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-24 15:07",
+ "fetched_utc": "2026-12-25 15:12",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
@@ -29,7 +29,7 @@
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 114.0062,
+  "enterprisevalue": 117.9765,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
