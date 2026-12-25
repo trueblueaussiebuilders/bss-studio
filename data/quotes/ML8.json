@@ -1,0 +1,83 @@
+{
+ "ticker": "ML8",
+ "fetched_utc": "2026-12-25 05:46",
+ "asx_raw": {
+  "dateListed": "2025-12-11",
+  "displayName": "MOONLIGHT RESOURCES LTD",
+  "priceAsk": 0.105,
+  "priceBid": 0.1,
+  "priceChange": 0.0049999999999999906,
+  "priceChangePercent": 4.99999999999999,
+  "priceLast": 0.105,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "ML8",
+  "volume": 20,
+  "xid": "1026453680",
+  "marketCap": 9693384,
+  "statusCode": "",
+  "isin": "AU0000430498",
+  "priceClose": 0.1,
+  "priceDayHigh": 0.105,
+  "priceDayLow": 0.105,
+  "priceFiftyTwoWeekHigh": 0.22,
+  "priceFiftyTwoWeekLow": 0.09,
+  "volumeAverage": 26493.030303,
+  "cashFlow": -3.41606,
+  "earningsPerShare": -0.04101,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": -0.2694,
+  "totalAssets": 13.77352,
+  "totalLiabilities": 1.56912,
+  "opCashFlowRevTTM": -3460.135,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 96933835,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.105,
+  "date": "2026-12-25",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 96933835.0,
+  "date": "2026-12-25",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 10178053,
+  "date": "2026-12-25",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.09,
+  "high": 0.22,
+  "date": "2026-12-25",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.105,
+  "date": "2026-12-25",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-24",
+   0.1
+  ],
+  [
+   "2026-12-25",
+   0.105
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ML8.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for ML8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
