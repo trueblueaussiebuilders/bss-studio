@@ -130,6 +130,27 @@ def price_guard(meta, scenes, root=ROOT):
 JORC_WORDS = re.compile(r"\b(Measured|Indicated|Inferred)\b", re.I)
 
 
+def known_commodities():
+    """The commodity names engine/style.py has an element tile for, read without importing the render deps."""
+    import ast
+    tree = ast.parse(open(os.path.join(ROOT, "engine", "style.py")).read())
+    for node in tree.body:
+        if isinstance(node, ast.Assign) and any(getattr(t, "id", "") == "COMMODITIES" for t in node.targets):
+            return {k.value for k in node.value.keys if isinstance(k, ast.Constant)}
+    return set()
+
+
+def commodity_hint(meta):
+    """Warn when META["commodity"] has no element tile: the hook and cover would show a blank dot (rubidium,
+    23 Dec, until it was added to style.COMMODITIES)."""
+    name = (meta.get("commodity") or "").strip().lower()
+    known = known_commodities()
+    if not name or not known or name in known:
+        return []
+    return [f"commodity '{meta.get('commodity')}' has no element tile (the hook and cover show a blank dot): "
+            f"use one of {', '.join(sorted(known))} or add it to COMMODITIES in engine/style.py"]
+
+
 def split_hints(scenes):
     """Warnings for resource `big` scenes that name JORC categories in small print but have no `split` bar
     (the bar shows at phone size how much of a resource is Inferred; captions and subs don't)."""
@@ -167,6 +188,7 @@ def main(folder):
         if sc.get("type") not in TYPES: err.append(f"scene {i}: unknown type {sc.get('type')}")
         if not sc.get("say"): err.append(f"scene {i}: no narration ('say')")
     warn += split_hints(scenes)
+    warn += commodity_hint(meta)
     words = sum(len(sc.get("say", "").split()) for sc in scenes)
     if not 115 <= words <= 140: warn.append(f"narration is {words} words; aim for 120-135 (~55s)")
     blob = "\n".join(t for sc in scenes for t in texts(sc)) + "\n" + cap

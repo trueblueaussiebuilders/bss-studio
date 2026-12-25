@@ -65,9 +65,11 @@ check("side" not in near["pins"][1], "the spec's pin dicts aren't modified")
 lone = scenes.place_pins(ctx, [dict(near["pins"][0]), {"name": "Far", "lat": -45.7, "lon": -73.2, "kind": "town"}], proj, rect)
 check(all("side" not in p and "dy" not in p for p in lone), "clear cards stay at the default spot")
 
-# 5. no published map moves: every map scene in videos/ places exactly as it did before
+# 5. no published map moves: every map scene made before declutter shipped (23 Dec 2026) places exactly as it
+#    did before. Later videos are written with declutter on and may rely on it (2026-12-25-ml8 does).
 moved = []
 for d in sorted(glob.glob("videos/*/")):
+    if os.path.basename(d.rstrip("/")) >= "2026-12-24": continue
     spec = build.load_spec(d.rstrip("/"))
     for i, sc in enumerate(spec.SCENES):
         if sc["type"] != "map" or len(sc.get("pins", [])) < 2: continue

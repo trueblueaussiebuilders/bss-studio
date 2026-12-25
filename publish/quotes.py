@@ -91,26 +91,76 @@ def stooq(ticker, days=370):
             "close": {"value": hist[-1][1], "date": hist[-1][0], "source": "Stooq"}}
 
 
+def _easter(y):
+    """Easter Sunday (anonymous Gregorian algorithm)."""
+    a, b, c = y % 19, y // 100, y % 100
+    d, e = b // 4, b % 4
+    g = (8 * b + 13) // 25
+    h = (19 * a + b - d - g + 15) % 30
+    i, k = c // 4, c % 4
+    l = (32 + 2 * e + 2 * i - h - k) % 7
+    m = (a + 11 * h + 22 * l) // 451
+    month, day = divmod(h + l - 7 * m + 114, 31)
+    return datetime.date(y, month, day + 1)
+
+
+def asx_holidays(y):
+    """ASX national trading holidays for year y: New Year's Day and Australia Day (moved to Monday when they fall
+    on a weekend), Good Friday, Easter Monday, Anzac Day (no substitute day), the King's Birthday (second Monday
+    of June), Christmas Day and Boxing Day (moved to the next weekdays when they fall on a weekend)."""
+    D = datetime.date
+    def monday_if_weekend(d):
+        return d + datetime.timedelta(days=(7 - d.weekday()) % 7) if d.weekday() >= 5 else d
+    e = _easter(y)
+    june1 = D(y, 6, 1)
+    out = {monday_if_weekend(D(y, 1, 1)), monday_if_weekend(D(y, 1, 26)), e - datetime.timedelta(days=2),
+           e + datetime.timedelta(days=1), D(y, 4, 25), june1 + datetime.timedelta(days=(7 - june1.weekday()) % 7 + 7)}
+    xmas, boxing = D(y, 12, 25), D(y, 12, 26)
+    if xmas.weekday() == 5:          # Sat: Christmas -> Mon 27, Boxing Day (Sun) -> Tue 28
+        out |= {D(y, 12, 27), D(y, 12, 28)}
+    elif xmas.weekday() == 6:        # Sun: Boxing Day Mon 26, Christmas -> Tue 27
+        out |= {D(y, 12, 26), D(y, 12, 27)}
+    elif xmas.weekday() == 4:        # Fri: Boxing Day (Sat) -> Mon 28
+        out |= {xmas, D(y, 12, 28)}
+    else:
+        out |= {xmas, boxing}
+    return out
+
+
+def trading_day(d):
+    return d.weekday() < 5 and d not in asx_holidays(d.year)
+
+
+def prev_trading_day(d):
+    d -= datetime.timedelta(days=1)
+    while not trading_day(d):
+        d -= datetime.timedelta(days=1)
+    return d
+
+
+def close_time(d):
+    """When the day's closing auction is done (Sydney time): 4:15pm, or 2:25pm on the early-close days
+    (24 and 31 December, when the market shuts at about 2:10pm)."""
+    return (14, 25) if (d.month, d.day) in ((12, 24), (12, 31)) else (16, 15)
+
+
 def asx_day(now=None):
     """Which trading day an ASX 'last price' fetched now belongs to, and whether it's a close.
 
-    After 4:15pm Sydney on a weekday (the closing auction is done) it's that day's close; before 10am, or on a
-    weekend, it's the previous weekday's close; in between it's intraday. ASX public holidays aren't known, so
-    a fetch on one is dated that day (the price is still the last close)."""
+    After the closing auction on a trading day (4:15pm Sydney, 2:25pm on 24 and 31 Dec) it's that day's close;
+    before 10am, on a weekend or on an ASX holiday (asx_holidays) it's the previous trading day's close; in
+    between it's intraday."""
     try:
         from zoneinfo import ZoneInfo
         now = (now or datetime.datetime.now(datetime.timezone.utc)).astimezone(ZoneInfo("Australia/Sydney"))
     except Exception:
         now = (now or datetime.datetime.now(datetime.timezone.utc)) + datetime.timedelta(hours=11)
     d, hm = now.date(), (now.hour, now.minute)
-    if d.weekday() < 5 and hm >= (16, 15):
+    if trading_day(d) and hm >= close_time(d):
         return d.isoformat(), "close"
-    if d.weekday() < 5 and hm >= (10, 0):
+    if trading_day(d) and hm >= (10, 0):
         return d.isoformat(), "intraday"
-    d -= datetime.timedelta(days=1)
-    while d.weekday() >= 5:
-        d -= datetime.timedelta(days=1)
-    return d.isoformat(), "close"
+    return prev_trading_day(d).isoformat(), "close"
 
 
 def _num(v):
@@ -156,10 +206,7 @@ def asx(ticker):
         out["market_cap"] = {"value": mcap, "date": None, "source": "ASX (previous close)"}
     prev = _num(data.get("priceClose"))
     if prev is not None and kind == "close":
-        d = datetime.date.fromisoformat(when) - datetime.timedelta(days=1)
-        while d.weekday() >= 5:
-            d -= datetime.timedelta(days=1)
-        out["asx_prev_close"] = [d.isoformat(), prev]
+        out["asx_prev_close"] = [prev_trading_day(datetime.date.fromisoformat(when)).isoformat(), prev]
     hi, lo = _num(data.get("priceFiftyTwoWeekHigh")), _num(data.get("priceFiftyTwoWeekLow"))
     if hi is not None and lo is not None:
         out["range_52w"] = {"low": lo, "high": hi, "date": when, "source": "ASX"}

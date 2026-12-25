@@ -41,43 +41,44 @@
  },
  "asx_price": {
   "value": 0.105,
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 96933835.0,
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "market_cap": {
   "value": 10178053,
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.09,
   "high": 0.22,
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "close": {
   "value": 0.105,
-  "date": "2026-12-25",
+  "date": "2026-12-24",
   "source": "ASX"
  },
  "history": [
   [
-   "2026-12-24",
+   "2026-12-23",
    0.1
   ],
   [
-   "2026-12-25",
+   "2026-12-24",
    0.105
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ML8.AX: HTTP Error 429: Too Many Requests",
   "stooq: stooq: unexpected reply for ML8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
- ]
+ ],
+ "note": "Re-dated 25 Dec 2026: fetched on Christmas Day, so the last price is the 24 Dec close and priceClose the 23 Dec close (holiday dating fixed in publish/quotes.py)."
 }
