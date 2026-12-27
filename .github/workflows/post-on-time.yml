@@ -1,0 +1,68 @@
+name: Post on time
+
+# GitHub's scheduler has started post.yml 5 to 21 hours late since 13 Dec 2026 (after Melbourne midnight, so the
+# day's video was skipped as stale). Pushes and dispatches start at once, so the push that queues the day's video
+# arms this job: it waits until post.yml's own cron time (read from post.yml) and then dispatches post.yml for
+# today. The posting days and time don't change. It does nothing on a non-post day, when nothing is queued for
+# today, when today's video is already posted, or more than 20 minutes after the cron time (tools/ontime.py).
+# If the scheduled run also turns up, post.yml's concurrency group and posted.txt stop a second post.
+# To turn it off: Actions -> Post on time -> ... -> Disable workflow.
+
+on:
+  push:
+    branches: [main]
+    paths: [queue.txt]
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dispatch post.yml as a dry run (build and host, don't post)"
+        type: boolean
+        default: true
+      at:
+        description: "Testing, dry runs only: fire at this UTC time (HH:MM) instead of post.yml's cron time"
+        type: string
+        default: ""
+
+permissions:
+  contents: read
+  actions: write
+
+concurrency:
+  group: post-on-time
+  cancel-in-progress: true   # a later queue push re-arms; only one waiter at a time
+
+jobs:
+  arm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && format('{0}', inputs.dry_run) || 'false' }}
+      ONTIME_AT: ${{ github.event_name == 'workflow_dispatch' && inputs.at || '' }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - id: plan
+        name: Plan
+        run: python3 tools/ontime.py plan --github-output
+
+      - name: Wait for post.yml's cron time
+        if: steps.plan.outputs.wait != ''
+        run: sleep ${{ steps.plan.outputs.wait }}
+
+      - id: fire
+        name: Re-check against the latest main
+        if: steps.plan.outputs.wait != ''
+        run: |
+          git fetch -q origin main && git checkout -q FETCH_HEAD
+          python3 tools/ontime.py fire --github-output
+
+      - name: Dispatch post.yml
+        if: steps.fire.outputs.wait != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh workflow run post.yml -R "${{ github.repository }}" --ref main \
+            -f dry_run="$DRY_RUN" -f date="${{ steps.fire.outputs.date }}"
+          echo "Dispatched post.yml for ${{ steps.fire.outputs.slug }} (dry run: $DRY_RUN)" >> "$GITHUB_STEP_SUMMARY"
