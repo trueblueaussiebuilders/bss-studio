@@ -29,7 +29,9 @@
     "\\bEPBC\\b": "E-P-B-C",
     "\\bQMines\\b": "Q Mines",
     "\\bLei\\b": "Lay",
-    "\\bU3O8\\b": "uranium oxide"
+    "\\bU3O8\\b": "uranium oxide",
+    "\\bEPA\\b": "E-P-A",
+    "\\bmid-2030s\\b": "mid twenty-thirties"
   },
   "ipa": {
     "Leeuwin": "lˈuːɪn",
