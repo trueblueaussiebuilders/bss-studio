@@ -58,6 +58,28 @@ c = scenes.cues(two, D)
 check([k for _, k in c].count("tick") == 2 and [k for _, k in c].count("hit") == 1, "two ticks and one hit")
 check(any(k == "hit" and abs(t_ - b) < 1e-6 for t_, k in c), "the hit lands with the count")
 
+
+# headline cards: never above the surface line (a hit from surface used to sit on "SURFACE" and the rig), never
+# overlapping each other, never past the bottom, and a card with room stays centred on its hit as before
+gy, bot = 600, 1500
+ys = scenes.card_ys([gy + 3, gy + 700], gy, bot)
+check(ys[0] >= gy + 18 and ys[1] == gy + 700 - 64, f"surface card drops below the line, deep card unchanged ({ys})")
+ys = scenes.card_ys([gy + 300, gy + 330], gy, bot)
+check(ys[0] == gy + 236 and abs(ys[1] - ys[0]) >= scenes.CARD_H + scenes.CARD_GAP, f"close hits don't stack ({ys})")
+ys = scenes.card_ys([gy + 2, gy + 6], gy, bot)
+check(ys[1] - ys[0] >= scenes.CARD_H + scenes.CARD_GAP and min(ys) >= gy + 18, f"two surface hits stack downward ({ys})")
+ys = scenes.card_ys([gy + 700, gy + 120], gy, bot)
+check(ys[0] == gy + 636 and ys[1] == gy + 56, f"listed deep first: each card stays by its own hit ({ys})")
+ys = scenes.card_ys([bot - 10, bot - 5], gy, bot)
+check(all(y + scenes.CARD_H <= bot for y in ys) and abs(ys[1] - ys[0]) >= scenes.CARD_H + scenes.CARD_GAP,
+      f"cards near the bottom stay on screen and apart ({ys})")
+surf = dict(sc, holes=[{"id": "S1", "from": 0, "width": 4, "depth": 40, "headline": "4m @ 5.2% Sb", "sub": "from surface"},
+                       {"id": "S2", "from": 76, "width": 24, "depth": 100, "headline": "24m @ 2.9 g/t", "sub": "to end"}])
+boxes, _ = draw(surf, D)
+lab = [b_ for b_ in boxes if b_[0] == "text" and b_[5].startswith("SURFACE")][0]
+heads = [b_ for b_ in boxes if b_[0] == "text" and b_[5] in ("4m @ 5.2% Sb", "24m @ 2.9 g/t")]
+check(len(heads) == 2 and all(h[2] > lab[4] for h in heads), "a hit from surface: both headlines sit below the SURFACE label")
+
 # every published drill scene: exact headlines at rest, count finished in good time, note inside the panel's width
 # and clear of the subtitles
 for d in sorted(glob.glob("videos/*")):

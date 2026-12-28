@@ -22,7 +22,6 @@ SCENES = [
 
     {"type": "map", "label": "The project", "title": "Treasure Creek, *Alaska*",
      "region": [-153.5, 60.3, -144.0, 66.3],
-     "zoom_from": [-172.0, 52.0, -130.0, 72.0],
      "pins": [{"name": "NW Array", "sub": "Treasure Creek, north of Fairbanks", "lat": 65.002, "lon": -147.810,
                "kind": "project"},
               {"name": "Anchorage", "lat": 61.218, "lon": -149.900, "kind": "town"}],
@@ -39,12 +38,13 @@ SCENES = [
      "note": "Mine production, 2025 estimates, tonnes of antimony. US output withheld. USGS, Jan 2026.",
      "say": "It's used in flame retardants and ammunition. China and Russia mine most of it."},
 
-    {"type": "big", "label": "The drilling", "title": "Antimony from *surface*",
-     "text": "5.22%", "caption": "antimony over 3.93m from surface, hole 26TCDD005",
-     "parts": [{"label": "Antimony hit", "text": "3.93m", "note": "from surface", "highlight": True},
-               {"label": "Gold nearby", "text": "24.38m", "note": "at 2.87 g/t, to end of hole"},
-               {"label": "2026 holes", "text": "80", "note": "assays still coming"}],
-     "sub": "ASX, 2 Dec 2026. True widths unknown.",
+    {"type": "intercept", "label": "The drilling", "title": "Antimony from *surface*",
+     "holes": [{"id": "26TCDD005", "from": 0, "width": 3.93, "depth": 40,
+                "headline": "3.93m @ 5.22% Sb", "sub": "antimony from surface"},
+               {"id": "26TCRC035", "from": 76.2, "width": 24.38, "depth": 100.6,
+                "headline": "24.38m @ 2.87 g/t", "sub": "gold to end of hole"}],
+     "dip": 60,
+     "note": "26TCDD005 hole length illustrative. True widths unknown. ASX, 2 Dec 2026.",
      "say": "This month, drilling hit nearly four metres at five point two percent antimony, right from surface."},
 
     {"type": "stats", "label": "The numbers", "title": "A *forty-seven million dollar* explorer",

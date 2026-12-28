@@ -15,6 +15,8 @@ REGIONS = {
     "SA_NT": (128.5, -38.5, 141.5, -10.5),
     "WORLD": (-170.0, -58.0, 190.0, 80.0),
     "CANADA": (-142.0, 41.0, -52.0, 72.0),
+    "ALASKA": (-170.0, 51.0, -129.0, 72.0),
+    "NORTH_AMERICA": (-170.0, 14.0, -52.0, 72.0),
     "USA": (-126.0, 24.0, -66.0, 50.0),
     "USA_WEST": (-125.5, 30.5, -103.0, 49.5),
     "NEVADA": (-121.0, 34.5, -113.0, 42.5),
@@ -158,7 +160,9 @@ def view_bbox(proj, rect):
     return (lo0, la0, lo1, la1)
 
 
-ZOOM_PARENTS = ["USA", "CANADA", "AFRICA", "SOUTH_AMERICA", "EUROPE"]
+# NORTH_AMERICA catches what USA and CANADA miss (Alaska, Mexico), so those maps zoom from and locate against
+# the continent instead of a 3x box or the whole world. The smallest parent wins, so USA/CANADA maps are unchanged.
+ZOOM_PARENTS = ["USA", "CANADA", "NORTH_AMERICA", "AFRICA", "SOUTH_AMERICA", "EUROPE"]
 
 
 def zoom_context(bbox, override=None):

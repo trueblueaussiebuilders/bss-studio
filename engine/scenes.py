@@ -478,11 +478,13 @@ def map_scene(ctx, sc, t, D, env):
         card(ctx, ix, iy, iw, ih, q, r=18)
         ireg = geo.inset_region(bbox)
         ip = geo.Projection(ireg, (ix, iy, iw, ih), pad=16)
+        ctx.save(); rrect(ctx, ix, iy, iw, ih, 18); ctx.clip()   # land that runs past the region (Greenland) stays inside
         for name, ring in geo.rings_in(ireg):
             if ireg == geo.REGIONS["AU"] and name != "Australia": continue
             _ring_path(ctx, ring, ip); rgba(ctx, INK, 0.25 * q); ctx.fill()
         bx0, by0 = ip(bbox[0], bbox[3]); bx1, by1 = ip(bbox[2], bbox[1])
         ctx.rectangle(bx0, by0, bx1 - bx0, by1 - by0); rgba(ctx, env["accent"], q); ctx.set_line_width(2.5); ctx.stroke()
+        ctx.restore()
 
 
 # ---------------------------------------------------------------- stats grid
@@ -787,6 +789,26 @@ def drill_times(h, j):
     return st, t_in, at(h["from"] + h["width"] / 2), max(at(h["from"] + h["width"]), t_in + 0.6)
 
 
+CARD_H, CARD_GAP = 128, 14    # intercept headline card height and the gap kept between two cards
+
+
+def card_ys(mids, gy, bottom):
+    """Top edge of each hole's headline card. A card sits centred on its hit's middle when it can, but never
+    above the surface line (a hit from surface used to put its card over the "SURFACE" label and the rig) and never
+    past `bottom`. Cards are placed shallowest hit first, so a deeper hit's card is pushed below a shallower one
+    (both are right-aligned, so they share x), whatever order the holes are listed in."""
+    order = sorted(range(len(mids)), key=lambda i: mids[i])
+    ys, prev = [0.0] * len(mids), None
+    for i in order:
+        ly = max(mids[i] - 64, gy + 18)
+        if prev is not None: ly = max(ly, prev + CARD_H + CARD_GAP)
+        ys[i] = prev = ly
+    lim = bottom - CARD_H                    # then back up from the bottom so a clamped card never lands on another
+    for i in reversed(order):
+        ys[i] = min(ys[i], lim); lim = ys[i] - CARD_H - CARD_GAP
+    return ys
+
+
 def intercept(ctx, sc, t, D, env):
     top = heading(ctx, sc, t, env)
     zx, zy, zw, zh = zone(top)
@@ -812,6 +834,8 @@ def intercept(ctx, sc, t, D, env):
     pxm = L / dmax
     # depth ruler: every hole is drawn at the same dip, so one line marks the same downhole depth on each
     step = depth_step(dmax)
+    sdy = math.sin(ang) * pxm
+    lys = card_ys([gy + sdy * (h["from"] + h["width"] / 2) for h in holes], gy, gy + zh - 98)
     for k in range(1, int(dmax / step) + 1):
         y = gy + math.sin(ang) * pxm * step * k
         if y > gy + zh - 98: break
@@ -843,11 +867,13 @@ def intercept(ctx, sc, t, D, env):
             big = h["headline"]
             sub = h.get("sub", f"from {f0:g}m")
             lw_ = max(width(ctx, big, SERIF, 66), width(ctx, sub, MONO, 24)) + 48
-            lx = X1 - lw_; ly = my - 64
+            lx = X1 - lw_; ly = lys[j]
+            ty = clamp(my, ly + 24, ly + CARD_H - 24)          # leader ends on the card, even when it moved
             lq = ease_out(prog(t, t_mid, 0.35))
             if lq > 0:
-                rgba(ctx, INK, 0.55 * lq); ctx.set_line_width(2); ctx.move_to(mx + 18, my); ctx.line_to(lerp(mx + 18, lx, lq), my); ctx.stroke()
-            card(ctx, lx, ly, lw_, 128, q, r=18)
+                rgba(ctx, INK, 0.55 * lq); ctx.set_line_width(2); ctx.move_to(mx + 18, my)
+                ctx.line_to(lerp(mx + 18, lx, lq), lerp(my, ty, lq)); ctx.stroke()
+            card(ctx, lx, ly, lw_, CARD_H, q, r=18)
             text(ctx, count_text(big, prog(t, t_in, t_land - t_in)), lx + 24, ly + 70, SERIF, 66, INK, q)   # metres count as the bit cuts them
             text(ctx, sub, lx + 24, ly + 106, MONO, 24, col, q)
         # drill bit, with a live downhole depth until it reaches the hit

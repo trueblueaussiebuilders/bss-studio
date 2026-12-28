@@ -35,11 +35,14 @@ def expect(name, got, needle):
 def main():
     ok = True
     say = "Some narration that runs for a few seconds so the scene settles."
-    # 1. two drill holes whose intercepts sit at similar depths: the callout cards stack on each other
-    ok &= expect("intercept callouts overlap", issues(
-        {"type": "intercept", "title": "Holes", "say": say,
-         "holes": [{"id": "A", "from": 191, "width": 12, "depth": 260, "headline": "12m @ 2.83% Cu"},
-                   {"id": "B", "from": 170, "width": 20, "depth": 260, "headline": "20m @ 0.45% Cu"}]}), "cards overlap")
+    # 1. two drill holes whose intercepts sit at similar depths used to stack their callout cards; since 28 Dec the
+    #    engine pushes the deeper card below (scenes.card_ys), so the guard must find nothing. Card overlaps are
+    #    still caught: case 2 below (a pin card on the locator inset) proves it.
+    got = issues({"type": "intercept", "title": "Holes", "say": say,
+                  "holes": [{"id": "A", "from": 191, "width": 12, "depth": 260, "headline": "12m @ 2.83% Cu"},
+                            {"id": "B", "from": 170, "width": 20, "depth": 260, "headline": "20m @ 0.45% Cu"}]})
+    print(("ok   " if not got else "FAIL ") + "intercept callouts at similar depths no longer overlap" + (f"  (got {got})" if got else ""))
+    ok &= not got
     # 2. a pin label that lands on the locator inset
     ok &= expect("map label under the inset", issues(
         {"type": "map", "title": "Map", "say": say, "region": [149.95, -24.0, 151.55, -22.75], "inset": True,

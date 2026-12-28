@@ -45,6 +45,17 @@ check("view box contains the region", vb[0] <= R["GOLDFIELDS"][0] + 1e-6 and vb[
 check("no antimeridian slivers drawn", not any(max(p[0] for p in r) - min(p[0] for p in r) > 300
                                                for _, r in geo.rings_in(R["AU"])))
 
+
+# Alaska and Mexico (outside USA and CANADA) zoom from and locate against North America, not a 3x box or the world;
+# USA, Nevada and Canada maps keep their smaller parents
+from engine import geo as _g
+ak = (-153.5, 60.3, -144.0, 66.3)
+check("Alaska zooms from North America", _g.zoom_context(ak) == _g.REGIONS["NORTH_AMERICA"])
+check("Alaska inset is North America", _g.inset_region(ak) == _g.REGIONS["NORTH_AMERICA"])
+check("Southern Mexico inset is North America", _g.inset_region((-101.0, 17.0, -97.0, 20.0)) == _g.REGIONS["NORTH_AMERICA"])
+check("Nevada inset is still the USA", _g.inset_region(_g.REGIONS["NEVADA"]) == _g.REGIONS["USA"])
+check("Northern Quebec inset is still Canada", _g.inset_region((-78.0, 52.0, -74.0, 55.0)) == _g.REGIONS["CANADA"])
+
 # every map scene in the repo renders mid-zoom and at rest; zoom: False renders identically to the rest frame
 n = 0
 for spec_path in sorted(glob.glob(os.path.join(os.path.dirname(__file__), "..", "videos", "*", "spec.py"))):
