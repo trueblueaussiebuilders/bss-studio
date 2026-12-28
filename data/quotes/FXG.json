@@ -1,0 +1,82 @@
+{
+ "ticker": "FXG",
+ "fetched_utc": "2026-12-28 05:46",
+ "asx_raw": {
+  "dateListed": "2022-01-31",
+  "displayName": "FELIX GOLD LIMITED",
+  "priceAsk": 0.082,
+  "priceBid": 0.079,
+  "priceChange": 0.0020000000000000018,
+  "priceChangePercent": 2.5316455696202556,
+  "priceLast": 0.081,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "FXG",
+  "volume": 70883,
+  "xid": "693812293",
+  "marketCap": 45598068,
+  "statusCode": "",
+  "isin": "AU0000194433",
+  "priceClose": 0.079,
+  "priceDayHigh": 0.081,
+  "priceDayLow": 0.078,
+  "priceFiftyTwoWeekHigh": 0.44,
+  "priceFiftyTwoWeekLow": 0.073,
+  "volumeAverage": 1202975.568182,
+  "cashFlow": -26.602,
+  "earningsPerShare": -0.02036,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 37.11145,
+  "totalAssets": 54.533,
+  "totalLiabilities": 4.53,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 577190740,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.081,
+  "date": "2026-12-24",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 577190740.0,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 46752450,
+  "date": "2026-12-24",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.073,
+  "high": 0.44,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.081,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-23",
+   0.079
+  ],
+  [
+   "2026-12-24",
+   0.081
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/FXG.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for FXG ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}

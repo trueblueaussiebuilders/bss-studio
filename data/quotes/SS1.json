@@ -1,0 +1,83 @@
+{
+ "ticker": "SS1",
+ "fetched_utc": "2026-12-28 05:46",
+ "asx_raw": {
+  "dateListed": "2024-05-15",
+  "displayName": "SUN SILVER LIMITED",
+  "priceAsk": 0.715,
+  "priceBid": 0.705,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 1.42857142857143,
+  "priceLast": 0.71,
+  "sector": "Materials",
+  "industryGroup": "Materials",
+  "securityType": 1,
+  "symbol": "SS1",
+  "volume": 132110,
+  "xid": "880340725",
+  "marketCap": 129858345,
+  "statusCode": "",
+  "isin": "AU0000330474",
+  "priceClose": 0.7,
+  "priceDayHigh": 0.72,
+  "priceDayLow": 0.705,
+  "priceFiftyTwoWeekHigh": 2.73,
+  "priceFiftyTwoWeekLow": 0.65,
+  "volumeAverage": 922639.8,
+  "cashFlow": -2.28197,
+  "earningsPerShare": -0.04033,
+  "freeCashFlowYield": -1.00000010000001e-05,
+  "priceEarningsRatio": -99999.99,
+  "priceToCash": -99999.99,
+  "enterprisevalue": 108.8058,
+  "totalAssets": 49.89746,
+  "totalLiabilities": 0.85009,
+  "opCashFlowRevTTM": -180.4316,
+  "currency": "AUD",
+  "foreignExempt": false,
+  "shareDescription": "Ordinary Fully Paid",
+  "numOfShares": 185511922,
+  "yieldAnnual": 0
+ },
+ "asx_price": {
+  "value": 0.71,
+  "date": "2026-12-24",
+  "kind": "close",
+  "source": "ASX"
+ },
+ "shares": {
+  "value": 185511922.0,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "market_cap": {
+  "value": 131713465,
+  "date": "2026-12-24",
+  "source": "ASX shares x last price"
+ },
+ "range_52w": {
+  "low": 0.65,
+  "high": 2.73,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "close": {
+  "value": 0.71,
+  "date": "2026-12-24",
+  "source": "ASX"
+ },
+ "history": [
+  [
+   "2026-12-23",
+   0.7
+  ],
+  [
+   "2026-12-24",
+   0.71
+  ]
+ ],
+ "errors": [
+  "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SS1.AX: HTTP Error 429: Too Many Requests",
+  "stooq: stooq: unexpected reply for SS1 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+ ]
+}
