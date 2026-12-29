@@ -1,29 +1,29 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-28 18:11",
+ "fetched_utc": "2026-12-29 16:03",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
-  "priceAsk": 0.031,
+  "priceAsk": 0.032,
   "priceBid": 0.03,
-  "priceChange": 0.002999999999999999,
-  "priceChangePercent": 10.714285714285712,
-  "priceLast": 0.031,
+  "priceChange": -0.0010000000000000009,
+  "priceChangePercent": -3.225806451612906,
+  "priceLast": 0.03,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 4320485,
+  "volume": 5703059,
   "xid": "473101127",
-  "marketCap": 80562362,
+  "marketCap": 89194044,
   "statusCode": "",
   "isin": "AU0000445603",
-  "priceClose": 0.028,
-  "priceDayHigh": 0.031,
-  "priceDayLow": 0.029,
+  "priceClose": 0.031,
+  "priceDayHigh": 0.034,
+  "priceDayLow": 0.03,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.027,
-  "volumeAverage": 8876637.647059,
+  "volumeAverage": 7999387.682353,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.031,
-  "date": "2026-12-24",
+  "value": 0.03,
+  "date": "2026-12-29",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 89194044,
-  "date": "2026-12-24",
+  "value": 86316817,
+  "date": "2026-12-29",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.027,
   "high": 0.21,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "close": {
-  "value": 0.031,
-  "date": "2026-12-24",
+  "value": 0.03,
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "history": [
@@ -134,10 +134,14 @@
   [
    "2026-12-24",
    0.031
+  ],
+  [
+   "2026-12-29",
+   0.03
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AT4.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for AT4 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

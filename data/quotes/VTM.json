@@ -1,29 +1,29 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-28 18:11",
+ "fetched_utc": "2026-12-29 16:06",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
   "priceAsk": 1,
-  "priceBid": 0.92,
-  "priceChange": 0.030000000000000027,
-  "priceChangePercent": 3.1746031746031775,
-  "priceLast": 0.975,
+  "priceBid": 0.96,
+  "priceChange": 0.015000000000000013,
+  "priceChangePercent": 1.5384615384615399,
+  "priceLast": 0.99,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 70644,
+  "volume": 23481,
   "xid": "662408690",
-  "marketCap": 125065734,
+  "marketCap": 129036075,
   "statusCode": "",
   "isin": "AU0000252645",
-  "priceClose": 0.945,
-  "priceDayHigh": 1.02,
-  "priceDayLow": 0.9400000000000001,
+  "priceClose": 0.975,
+  "priceDayHigh": 1.045,
+  "priceDayLow": 0.98,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 0.87,
-  "volumeAverage": 112952.744444,
+  "volumeAverage": 112354.144444,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -39,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.975,
-  "date": "2026-12-24",
+  "value": 0.99,
+  "date": "2026-12-29",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132344692.0,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 129036075,
-  "date": "2026-12-24",
+  "value": 131021245,
+  "date": "2026-12-29",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.87,
   "high": 1.925,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "close": {
-  "value": 0.975,
-  "date": "2026-12-24",
+  "value": 0.99,
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "history": [
@@ -113,10 +113,14 @@
   [
    "2026-12-24",
    0.975
+  ],
+  [
+   "2026-12-29",
+   0.99
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/VTM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for VTM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

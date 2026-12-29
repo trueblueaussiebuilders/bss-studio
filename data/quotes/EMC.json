@@ -1,29 +1,29 @@
 {
  "ticker": "EMC",
- "fetched_utc": "2026-12-28 18:12",
+ "fetched_utc": "2026-12-29 16:11",
  "asx_raw": {
   "dateListed": "2006-10-18",
   "displayName": "EVEREST METALS CORPORATION LTD",
   "priceAsk": 0.075,
   "priceBid": 0.07,
-  "priceChange": -0.0010000000000000009,
-  "priceChangePercent": -1.3513513513513526,
-  "priceLast": 0.073,
+  "priceChange": -0.000999999999999987,
+  "priceChangePercent": -1.3698630136986125,
+  "priceLast": 0.07200000000000001,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "EMC",
-  "volume": 240309,
+  "volume": 10000,
   "xid": "5593093",
-  "marketCap": 20032319,
+  "marketCap": 19761612,
   "statusCode": "",
   "isin": "AU0000258170",
-  "priceClose": 0.074,
-  "priceDayHigh": 0.073,
-  "priceDayLow": 0.073,
+  "priceClose": 0.073,
+  "priceDayHigh": 0.07200000000000001,
+  "priceDayLow": 0.07200000000000001,
   "priceFiftyTwoWeekHigh": 0.19,
   "priceFiftyTwoWeekLow": 0.06,
-  "volumeAverage": 225911.104651,
+  "volumeAverage": 225621.72093,
   "cashFlow": -1.67498,
   "earningsPerShare": -0.00769,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.073,
-  "date": "2026-12-24",
+  "value": 0.07200000000000001,
+  "date": "2026-12-29",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 270707017.0,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 19761612,
-  "date": "2026-12-24",
+  "value": 19490905,
+  "date": "2026-12-29",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.06,
   "high": 0.19,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "close": {
-  "value": 0.073,
-  "date": "2026-12-24",
+  "value": 0.07200000000000001,
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "history": [
@@ -78,10 +78,14 @@
   [
    "2026-12-24",
    0.073
+  ],
+  [
+   "2026-12-29",
+   0.07200000000000001
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EMC.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for EMC ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

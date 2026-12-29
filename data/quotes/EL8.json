@@ -1,29 +1,29 @@
 {
  "ticker": "EL8",
- "fetched_utc": "2026-12-28 18:11",
+ "fetched_utc": "2026-12-29 16:08",
  "asx_raw": {
   "dateListed": "1985-10-23",
   "displayName": "ELEVATE URANIUM LTD",
-  "priceAsk": 0.27,
-  "priceBid": 0.265,
-  "priceChange": 0.0050000000000000044,
-  "priceChangePercent": 1.9230769230769247,
-  "priceLast": 0.265,
+  "priceAsk": 0.28,
+  "priceBid": 0.27,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 3.7735849056603805,
+  "priceLast": 0.275,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "EL8",
-  "volume": 273383,
+  "volume": 661831,
   "xid": "286441",
-  "marketCap": 124088572,
+  "marketCap": 126474891,
   "statusCode": "",
   "isin": "AU0000156416",
-  "priceClose": 0.26,
-  "priceDayHigh": 0.27,
+  "priceClose": 0.265,
+  "priceDayHigh": 0.28,
   "priceDayLow": 0.26,
   "priceFiftyTwoWeekHigh": 0.485,
   "priceFiftyTwoWeekLow": 0.165,
-  "volumeAverage": 1832753.522222,
+  "volumeAverage": 1833629.466667,
   "cashFlow": -16.16923,
   "earningsPerShare": -0.03508,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.265,
-  "date": "2026-12-24",
+  "value": 0.275,
+  "date": "2026-12-29",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 477263738.0,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 126474891,
-  "date": "2026-12-24",
+  "value": 131247528,
+  "date": "2026-12-29",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.165,
   "high": 0.485,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "close": {
-  "value": 0.265,
-  "date": "2026-12-24",
+  "value": 0.275,
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "history": [
@@ -106,10 +106,14 @@
   [
    "2026-12-24",
    0.265
+  ],
+  [
+   "2026-12-29",
+   0.275
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EL8.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for EL8 ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }

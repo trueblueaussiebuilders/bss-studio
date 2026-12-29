@@ -1,29 +1,29 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-28 18:11",
+ "fetched_utc": "2026-12-29 16:00",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
-  "priceAsk": 0.036000000000000004,
+  "priceAsk": 0.035,
   "priceBid": 0.034,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.035,
+  "priceChange": -0.0010000000000000009,
+  "priceChangePercent": -2.8571428571428594,
+  "priceLast": 0.034,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 1920289,
+  "volume": 580378,
   "xid": "29717099",
   "marketCap": 169179434,
   "statusCode": "",
   "isin": "AU000000AGE2",
   "priceClose": 0.035,
-  "priceDayHigh": 0.036000000000000004,
-  "priceDayLow": 0.035,
+  "priceDayHigh": 0.035,
+  "priceDayLow": 0.034,
   "priceFiftyTwoWeekHigh": 0.06,
-  "priceFiftyTwoWeekLow": 0.023,
-  "volumeAverage": 8367591.2,
+  "priceFiftyTwoWeekLow": 0.024,
+  "volumeAverage": 8285736.088889,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.035,
-  "date": "2026-12-24",
+  "value": 0.034,
+  "date": "2026-12-29",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 169179434,
-  "date": "2026-12-24",
+  "value": 164345736,
+  "date": "2026-12-29",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.023,
+  "low": 0.024,
   "high": 0.06,
-  "date": "2026-12-24",
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "close": {
-  "value": 0.035,
-  "date": "2026-12-24",
+  "value": 0.034,
+  "date": "2026-12-29",
   "source": "ASX"
  },
  "history": [
@@ -134,10 +134,14 @@
   [
    "2026-12-24",
    0.035
+  ],
+  [
+   "2026-12-29",
+   0.034
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AGE.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: unexpected reply for AGE ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
+  "stooq: stooq: <urlopen error timed out>"
  ]
 }
