@@ -1,35 +1,33 @@
 {
  "ticker": "CHW",
- "fetched_utc": "2026-12-29 16:10",
+ "fetched_utc": "2026-12-30 15:35",
  "asx_raw": {
   "dateListed": "2023-07-05",
   "displayName": "CHILWA MINERALS LTD",
-  "priceAsk": 0.495,
-  "priceBid": 0.46,
-  "priceChange": 0.034999999999999976,
-  "priceChangePercent": 7.608695652173907,
-  "priceLast": 0.495,
+  "priceAsk": 0.55,
+  "priceBid": 0.5,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.55,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "CHW",
-  "volume": 4055,
+  "volume": 0,
   "xid": "797579697",
-  "marketCap": 48264434,
+  "marketCap": 51936728,
   "statusCode": "",
   "isin": "AU0000275752",
-  "priceClose": 0.46,
-  "priceDayHigh": 0.495,
-  "priceDayLow": 0.48250000000000004,
+  "priceClose": 0.55,
   "priceFiftyTwoWeekHigh": 1.01,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 28993.364865,
+  "volumeAverage": 29379.959459,
   "cashFlow": -11.60156,
   "earningsPerShare": -0.07428,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 47.25799,
+  "enterprisevalue": 50.93029,
   "totalAssets": 28.57479,
   "totalLiabilities": 2.59175,
   "opCashFlowRevTTM": -4131.287,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.495,
-  "date": "2026-12-29",
+  "value": 0.55,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 104922682.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 51936728,
-  "date": "2026-12-29",
+  "value": 57707475,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 1.01,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.495,
-  "date": "2026-12-29",
+  "value": 0.55,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -89,11 +87,15 @@
   ],
   [
    "2026-12-29",
-   0.495
+   0.55
+  ],
+  [
+   "2026-12-30",
+   0.55
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/CHW.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for CHW ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

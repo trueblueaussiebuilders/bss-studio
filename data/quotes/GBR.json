@@ -1,35 +1,33 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-29 16:09",
+ "fetched_utc": "2026-12-30 15:35",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
   "priceAsk": 0.064,
-  "priceBid": 0.06,
-  "priceChange": 0.0030000000000000027,
-  "priceChangePercent": 4.9180327868852505,
-  "priceLast": 0.064,
+  "priceBid": 0.059000000000000004,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.059,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "GBR",
-  "volume": 855299,
+  "volume": 0,
   "xid": "371335125",
-  "marketCap": 120350536,
+  "marketCap": 126269415,
   "statusCode": "",
   "isin": "AU000000GBR2",
-  "priceClose": 0.061,
-  "priceDayHigh": 0.064,
-  "priceDayLow": 0.061,
+  "priceClose": 0.059,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 4878084.865169,
+  "volumeAverage": 4774954.47191,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 108.4826,
+  "enterprisevalue": 114.4015,
   "totalAssets": 36.63058,
   "totalLiabilities": 1.60245,
   "opCashFlowRevTTM": -608.0386,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.064,
-  "date": "2026-12-29",
+  "value": 0.059,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1972959604.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 126269415,
-  "date": "2026-12-29",
+  "value": 116404617,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.047,
   "high": 0.155,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.064,
-  "date": "2026-12-29",
+  "value": 0.059,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -101,11 +99,15 @@
   ],
   [
    "2026-12-29",
-   0.064
+   0.059
+  ],
+  [
+   "2026-12-30",
+   0.059
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/GBR.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for GBR ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

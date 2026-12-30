@@ -1,29 +1,27 @@
 {
  "ticker": "SRZ",
- "fetched_utc": "2026-12-29 15:59",
+ "fetched_utc": "2026-12-30 15:34",
  "asx_raw": {
   "dateListed": "2005-04-28",
   "displayName": "STELLAR RESOURCES LIMITED",
-  "priceAsk": 0.27,
-  "priceBid": 0.265,
+  "priceAsk": 0.265,
+  "priceBid": 0.26,
   "priceChange": 0,
   "priceChangePercent": 0,
-  "priceLast": 0.265,
+  "priceLast": 0.26,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SRZ",
-  "volume": 56095,
+  "volume": 0,
   "xid": "1692864",
   "marketCap": 90106252,
   "statusCode": "RE",
   "isin": "AU000000SRZ6",
-  "priceClose": 0.265,
-  "priceDayHigh": 0.265,
-  "priceDayLow": 0.265,
+  "priceClose": 0.26,
   "priceFiftyTwoWeekHigh": 0.46,
   "priceFiftyTwoWeekLow": 0.2525,
-  "volumeAverage": 213983.811111,
+  "volumeAverage": 211341.5,
   "cashFlow": -8.66861,
   "earningsPerShare": -0.03571,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.265,
-  "date": "2026-12-29",
+  "value": 0.26,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 340023591.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 90106252,
-  "date": "2026-12-29",
+  "value": 88406134,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.2525,
   "high": 0.46,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.265,
-  "date": "2026-12-29",
+  "value": 0.26,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -137,11 +135,15 @@
   ],
   [
    "2026-12-29",
-   0.265
+   0.26
+  ],
+  [
+   "2026-12-30",
+   0.26
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SRZ.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for SRZ ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

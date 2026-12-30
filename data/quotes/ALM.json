@@ -1,35 +1,33 @@
 {
  "ticker": "ALM",
- "fetched_utc": "2026-12-29 15:58",
+ "fetched_utc": "2026-12-30 15:34",
  "asx_raw": {
   "dateListed": "2007-04-18",
   "displayName": "ALMA METALS LIMITED",
   "priceAsk": 0.006,
   "priceBid": 0.005,
-  "priceChange": -0.001,
-  "priceChangePercent": -16.666666666666668,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.005,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ALM",
-  "volume": 528605,
+  "volume": 0,
   "xid": "6932183",
-  "marketCap": 15868889,
+  "marketCap": 13224075,
   "statusCode": "",
   "isin": "AU0000195380",
-  "priceClose": 0.006,
-  "priceDayHigh": 0.006,
-  "priceDayLow": 0.005,
+  "priceClose": 0.005,
   "priceFiftyTwoWeekHigh": 0.024,
   "priceFiftyTwoWeekLow": 0.005,
-  "volumeAverage": 2235539.858824,
+  "volumeAverage": 2212374.576471,
   "cashFlow": -4.08816,
   "earningsPerShare": -0.00146,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 12.30458,
+  "enterprisevalue": 9.65976,
   "totalAssets": 8.05755,
   "totalLiabilities": 0.60679,
   "opCashFlowRevTTM": -277.5296,
@@ -41,29 +39,29 @@
  },
  "asx_price": {
   "value": 0.005,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2644814906.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
   "value": 13224075,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.005,
   "high": 0.024,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
   "value": 0.005,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -138,10 +136,14 @@
   [
    "2026-12-29",
    0.005
+  ],
+  [
+   "2026-12-30",
+   0.005
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ALM.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for ALM ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

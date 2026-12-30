@@ -1,29 +1,27 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-29 16:00",
+ "fetched_utc": "2026-12-30 15:34",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
-  "priceAsk": 0.073,
-  "priceBid": 0.068,
+  "priceAsk": 0.077,
+  "priceBid": 0.074,
   "priceChange": 0,
   "priceChangePercent": 0,
-  "priceLast": 0.068,
+  "priceLast": 0.073,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 17522,
+  "volume": 0,
   "xid": "278016",
   "marketCap": 18850969,
   "statusCode": "",
   "isin": "VGG5520W1023",
-  "priceClose": 0.068,
-  "priceDayHigh": 0.068,
-  "priceDayLow": 0.068,
+  "priceClose": 0.073,
   "priceFiftyTwoWeekHigh": 0.36,
   "priceFiftyTwoWeekLow": 0.065,
-  "volumeAverage": 139045.36,
+  "volumeAverage": 124770.28,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.068,
-  "date": "2026-12-29",
+  "value": 0.073,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 18850969,
-  "date": "2026-12-29",
+  "value": 20237070,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.065,
   "high": 0.36,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.068,
-  "date": "2026-12-29",
+  "value": 0.073,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -137,11 +135,15 @@
   ],
   [
    "2026-12-29",
-   0.068
+   0.073
+  ],
+  [
+   "2026-12-30",
+   0.073
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/LEX.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for LEX ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

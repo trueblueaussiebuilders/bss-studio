@@ -1,35 +1,33 @@
 {
  "ticker": "FXG",
- "fetched_utc": "2026-12-29 16:12",
+ "fetched_utc": "2026-12-30 15:35",
  "asx_raw": {
   "dateListed": "2022-01-31",
   "displayName": "FELIX GOLD LIMITED",
-  "priceAsk": 0.08600000000000001,
-  "priceBid": 0.078,
-  "priceChange": -0.0020000000000000018,
-  "priceChangePercent": -2.469135802469138,
-  "priceLast": 0.079,
+  "priceAsk": 0.08700000000000001,
+  "priceBid": 0.081,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.081,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "FXG",
-  "volume": 243836,
+  "volume": 0,
   "xid": "693812293",
-  "marketCap": 46752450,
+  "marketCap": 45598068,
   "statusCode": "",
   "isin": "AU0000194433",
   "priceClose": 0.081,
-  "priceDayHigh": 0.083,
-  "priceDayLow": 0.079,
   "priceFiftyTwoWeekHigh": 0.44,
   "priceFiftyTwoWeekLow": 0.073,
-  "volumeAverage": 1191676.545455,
+  "volumeAverage": 1199557.397727,
   "cashFlow": -26.602,
   "earningsPerShare": -0.02036,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 37.11145,
+  "enterprisevalue": 35.95707,
   "totalAssets": 54.533,
   "totalLiabilities": 4.53,
   "currency": "AUD",
@@ -39,30 +37,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.079,
-  "date": "2026-12-29",
+  "value": 0.081,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 577190740.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 45598068,
-  "date": "2026-12-29",
+  "value": 46752450,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.073,
   "high": 0.44,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.079,
-  "date": "2026-12-29",
+  "value": 0.081,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -76,11 +74,15 @@
   ],
   [
    "2026-12-29",
-   0.079
+   0.081
+  ],
+  [
+   "2026-12-30",
+   0.081
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/FXG.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for FXG ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

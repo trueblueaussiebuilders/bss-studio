@@ -1,35 +1,33 @@
 {
  "ticker": "EMC",
- "fetched_utc": "2026-12-29 16:11",
+ "fetched_utc": "2026-12-30 15:35",
  "asx_raw": {
   "dateListed": "2006-10-18",
   "displayName": "EVEREST METALS CORPORATION LTD",
-  "priceAsk": 0.075,
+  "priceAsk": 0.07200000000000001,
   "priceBid": 0.07,
-  "priceChange": -0.000999999999999987,
-  "priceChangePercent": -1.3698630136986125,
-  "priceLast": 0.07200000000000001,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.07,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "EMC",
-  "volume": 10000,
+  "volume": 0,
   "xid": "5593093",
-  "marketCap": 19761612,
+  "marketCap": 19490905,
   "statusCode": "",
   "isin": "AU0000258170",
-  "priceClose": 0.073,
-  "priceDayHigh": 0.07200000000000001,
-  "priceDayLow": 0.07200000000000001,
+  "priceClose": 0.07,
   "priceFiftyTwoWeekHigh": 0.19,
   "priceFiftyTwoWeekLow": 0.06,
-  "volumeAverage": 225621.72093,
+  "volumeAverage": 224719.906977,
   "cashFlow": -1.67498,
   "earningsPerShare": -0.00769,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 15.59742,
+  "enterprisevalue": 15.32672,
   "totalAssets": 20.06208,
   "totalLiabilities": 4.06787,
   "opCashFlowRevTTM": 717.8241,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.07200000000000001,
-  "date": "2026-12-29",
+  "value": 0.07,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 270707017.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 19490905,
-  "date": "2026-12-29",
+  "value": 18949491,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.06,
   "high": 0.19,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.07200000000000001,
-  "date": "2026-12-29",
+  "value": 0.07,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -81,11 +79,15 @@
   ],
   [
    "2026-12-29",
-   0.07200000000000001
+   0.07
+  ],
+  [
+   "2026-12-30",
+   0.07
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/EMC.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for EMC ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

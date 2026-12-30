@@ -1,29 +1,27 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-29 16:05",
+ "fetched_utc": "2026-12-30 15:34",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
-  "priceAsk": 0.135,
-  "priceBid": 0.13,
+  "priceAsk": 0.125,
+  "priceBid": 0.115,
   "priceChange": 0,
   "priceChangePercent": 0,
-  "priceLast": 0.135,
+  "priceLast": 0.12,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SKY",
-  "volume": 300228,
+  "volume": 0,
   "xid": "228662",
   "marketCap": 135617311,
   "statusCode": "",
   "isin": "AU0000049637",
-  "priceClose": 0.135,
-  "priceDayHigh": 0.135,
-  "priceDayLow": 0.13,
+  "priceClose": 0.12,
   "priceFiftyTwoWeekHigh": 0.28,
-  "priceFiftyTwoWeekLow": 0.076,
-  "volumeAverage": 1445215.866667,
+  "priceFiftyTwoWeekLow": 0.079,
+  "volumeAverage": 1434107.644444,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,
@@ -39,30 +37,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.135,
-  "date": "2026-12-29",
+  "value": 0.12,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1004572674.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 135617311,
-  "date": "2026-12-29",
+  "value": 120548721,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 0.076,
+  "low": 0.079,
   "high": 0.28,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.135,
-  "date": "2026-12-29",
+  "value": 0.12,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -128,11 +126,15 @@
   ],
   [
    "2026-12-29",
-   0.135
+   0.12
+  ],
+  [
+   "2026-12-30",
+   0.12
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/SKY.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for SKY ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

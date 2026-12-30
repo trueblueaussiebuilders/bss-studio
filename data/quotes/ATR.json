@@ -1,35 +1,33 @@
 {
  "ticker": "ATR",
- "fetched_utc": "2026-12-29 16:09",
+ "fetched_utc": "2026-12-30 15:35",
  "asx_raw": {
   "dateListed": "1983-11-11",
   "displayName": "ASTRON LIMITED",
-  "priceAsk": 0.56,
-  "priceBid": 0.545,
-  "priceChange": -0.007500000000000062,
-  "priceChangePercent": -1.3392857142857253,
-  "priceLast": 0.5525,
+  "priceAsk": 0.5700000000000001,
+  "priceBid": 0.5,
+  "priceChange": 0,
+  "priceChangePercent": 0,
+  "priceLast": 0.57,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ATR",
-  "volume": 11537,
+  "volume": 0,
   "xid": "54004",
-  "marketCap": 240769981,
+  "marketCap": 237545383,
   "statusCode": "",
   "isin": "AU000000ATR7",
-  "priceClose": 0.56,
-  "priceDayHigh": 0.56,
-  "priceDayLow": 0.55,
+  "priceClose": 0.57,
   "priceFiftyTwoWeekHigh": 0.86,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 50972.727273,
+  "volumeAverage": 51495.568182,
   "cashFlow": -7.17223,
   "earningsPerShare": 0.03655,
-  "freeCashFlowYield": 0.07253304242747784,
-  "priceEarningsRatio": 15.32148,
-  "priceToCash": 13.78682,
-  "enterprisevalue": 232.1187,
+  "freeCashFlowYield": 0.07351768136995789,
+  "priceEarningsRatio": 15.11628,
+  "priceToCash": 13.60217,
+  "enterprisevalue": 228.8941,
   "totalAssets": 154.8335,
   "totalLiabilities": 11.22028,
   "opCashFlowRevTTM": -43.47345,
@@ -40,30 +38,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.5525,
-  "date": "2026-12-29",
+  "value": 0.57,
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 429946395.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 237545383,
-  "date": "2026-12-29",
+  "value": 245069445,
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 0.86,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
-  "value": 0.5525,
-  "date": "2026-12-29",
+  "value": 0.57,
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -93,11 +91,15 @@
   ],
   [
    "2026-12-29",
-   0.5525
+   0.57
+  ],
+  [
+   "2026-12-30",
+   0.57
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/ATR.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for ATR ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }

@@ -1,35 +1,33 @@
 {
  "ticker": "AGE",
- "fetched_utc": "2026-12-29 16:00",
+ "fetched_utc": "2026-12-30 15:34",
  "asx_raw": {
   "dateListed": "2011-02-03",
   "displayName": "ALLIGATOR ENERGY LIMITED",
-  "priceAsk": 0.035,
-  "priceBid": 0.034,
-  "priceChange": -0.0010000000000000009,
-  "priceChangePercent": -2.8571428571428594,
+  "priceAsk": 0.034,
+  "priceBid": 0.033,
+  "priceChange": 0,
+  "priceChangePercent": 0,
   "priceLast": 0.034,
   "sector": "Energy",
   "industryGroup": "Energy",
   "securityType": 1,
   "symbol": "AGE",
-  "volume": 580378,
+  "volume": 0,
   "xid": "29717099",
-  "marketCap": 169179434,
+  "marketCap": 164345736,
   "statusCode": "",
   "isin": "AU000000AGE2",
-  "priceClose": 0.035,
-  "priceDayHigh": 0.035,
-  "priceDayLow": 0.034,
+  "priceClose": 0.034,
   "priceFiftyTwoWeekHigh": 0.06,
   "priceFiftyTwoWeekLow": 0.024,
-  "volumeAverage": 8285736.088889,
+  "volumeAverage": 8113225.388889,
   "cashFlow": -20.681,
   "earningsPerShare": -0.00102,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 157.7094,
+  "enterprisevalue": 152.8757,
   "totalAssets": 75.862,
   "totalLiabilities": 6.573,
   "opCashFlowRevTTM": -361.782,
@@ -41,29 +39,29 @@
  },
  "asx_price": {
   "value": 0.034,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 4833698116.0,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "market_cap": {
   "value": 164345736,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.024,
   "high": 0.06,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "close": {
   "value": 0.034,
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "source": "ASX"
  },
  "history": [
@@ -138,10 +136,14 @@
   [
    "2026-12-29",
    0.034
+  ],
+  [
+   "2026-12-30",
+   0.034
   ]
  ],
  "errors": [
   "yahoo: https://query2.finance.yahoo.com/v8/finance/chart/AGE.AX: HTTP Error 429: Too Many Requests",
-  "stooq: stooq: <urlopen error timed out>"
+  "stooq: stooq: unexpected reply for AGE ('<!DOCTYPE html><html><head><meta charset=\"utf-8\"><meta name=')"
  ]
 }
