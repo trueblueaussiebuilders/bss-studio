@@ -1,33 +1,35 @@
 {
  "ticker": "SKY",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "2004-03-11",
   "displayName": "SKY METALS LIMITED",
-  "priceAsk": 0.125,
-  "priceBid": 0.115,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.12,
+  "priceAsk": 0.135,
+  "priceBid": 0.125,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 8.333333333333341,
+  "priceLast": 0.13,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "SKY",
-  "volume": 0,
+  "volume": 527068,
   "xid": "228662",
-  "marketCap": 135617311,
+  "marketCap": 120548721,
   "statusCode": "",
   "isin": "AU0000049637",
   "priceClose": 0.12,
+  "priceDayHigh": 0.13,
+  "priceDayLow": 0.11750000000000001,
   "priceFiftyTwoWeekHigh": 0.28,
   "priceFiftyTwoWeekLow": 0.079,
-  "volumeAverage": 1434107.644444,
+  "volumeAverage": 1432437.355556,
   "cashFlow": -10.80072,
   "earningsPerShare": -0.00599,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 118.2161,
+  "enterprisevalue": 103.1476,
   "totalAssets": 43.61435,
   "totalLiabilities": 1.53258,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.12,
-  "date": "2026-12-30",
+  "value": 0.13,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1004572674.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 120548721,
-  "date": "2026-12-30",
+  "value": 130594448,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.079,
   "high": 0.28,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.12,
-  "date": "2026-12-30",
+  "value": 0.13,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -131,6 +133,10 @@
   [
    "2026-12-30",
    0.12
+  ],
+  [
+   "2026-12-31",
+   0.13
   ]
  ],
  "errors": [

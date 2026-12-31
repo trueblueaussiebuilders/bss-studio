@@ -1,33 +1,35 @@
 {
  "ticker": "LEX",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "1991-09-05",
   "displayName": "LEFROY EXPLORATION LIMITED",
-  "priceAsk": 0.077,
-  "priceBid": 0.074,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.073,
+  "priceAsk": 0.12,
+  "priceBid": 0.083,
+  "priceChange": 0.01200000000000001,
+  "priceChangePercent": 16.438356164383578,
+  "priceLast": 0.085,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LEX",
-  "volume": 0,
+  "volume": 108565,
   "xid": "278016",
-  "marketCap": 18850969,
+  "marketCap": 20237070,
   "statusCode": "",
   "isin": "VGG5520W1023",
   "priceClose": 0.073,
+  "priceDayHigh": 0.085,
+  "priceDayLow": 0.076,
   "priceFiftyTwoWeekHigh": 0.36,
   "priceFiftyTwoWeekLow": 0.065,
-  "volumeAverage": 124770.28,
+  "volumeAverage": 124048.973333,
   "cashFlow": -4.146,
   "earningsPerShare": -0.00883,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 18.47997,
+  "enterprisevalue": 19.86607,
   "totalAssets": 30.889,
   "totalLiabilities": 4.892,
   "opCashFlowRevTTM": -3235.849,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.073,
-  "date": "2026-12-30",
+  "value": 0.085,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 277220138.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 20237070,
-  "date": "2026-12-30",
+  "value": 23563712,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.065,
   "high": 0.36,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.073,
-  "date": "2026-12-30",
+  "value": 0.085,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -140,6 +142,10 @@
   [
    "2026-12-30",
    0.073
+  ],
+  [
+   "2026-12-31",
+   0.085
   ]
  ],
  "errors": [

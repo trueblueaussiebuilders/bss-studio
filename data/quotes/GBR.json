@@ -1,33 +1,35 @@
 {
  "ticker": "GBR",
- "fetched_utc": "2026-12-30 15:35",
+ "fetched_utc": "2026-12-31 15:45",
  "asx_raw": {
   "dateListed": "2016-11-18",
   "displayName": "GREAT BOULDER RESOURCES LIMITED",
   "priceAsk": 0.064,
-  "priceBid": 0.059000000000000004,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.059,
+  "priceBid": 0.06,
+  "priceChange": 0.0010000000000000009,
+  "priceChangePercent": 1.6949152542372898,
+  "priceLast": 0.06,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "GBR",
-  "volume": 0,
+  "volume": 34367,
   "xid": "371335125",
-  "marketCap": 126269415,
+  "marketCap": 116404617,
   "statusCode": "",
   "isin": "AU000000GBR2",
   "priceClose": 0.059,
+  "priceDayHigh": 0.062,
+  "priceDayLow": 0.059000000000000004,
   "priceFiftyTwoWeekHigh": 0.155,
   "priceFiftyTwoWeekLow": 0.047,
-  "volumeAverage": 4774954.47191,
+  "volumeAverage": 4647703.426966,
   "cashFlow": -9.91618,
   "earningsPerShare": -0.00558,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 114.4015,
+  "enterprisevalue": 104.5367,
   "totalAssets": 36.63058,
   "totalLiabilities": 1.60245,
   "opCashFlowRevTTM": -608.0386,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.059,
-  "date": "2026-12-30",
+  "value": 0.06,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1972959604.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 116404617,
-  "date": "2026-12-30",
+  "value": 118377576,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.047,
   "high": 0.155,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.059,
-  "date": "2026-12-30",
+  "value": 0.06,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -104,6 +106,10 @@
   [
    "2026-12-30",
    0.059
+  ],
+  [
+   "2026-12-31",
+   0.06
   ]
  ],
  "errors": [

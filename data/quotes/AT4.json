@@ -1,33 +1,35 @@
 {
  "ticker": "AT4",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "2019-10-03",
   "displayName": "AMERICAN TUNGSTEN & ANTIMONY LTD",
-  "priceAsk": 0.03,
+  "priceAsk": 0.031,
   "priceBid": 0.029,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.029,
+  "priceChange": 0.0019999999999999983,
+  "priceChangePercent": 6.896551724137925,
+  "priceLast": 0.031,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AT4",
-  "volume": 0,
+  "volume": 4956394,
   "xid": "473101127",
-  "marketCap": 86316817,
+  "marketCap": 83439589,
   "statusCode": "",
   "isin": "AU0000445603",
   "priceClose": 0.029,
+  "priceDayHigh": 0.031,
+  "priceDayLow": 0.028,
   "priceFiftyTwoWeekHigh": 0.21,
   "priceFiftyTwoWeekLow": 0.027,
-  "volumeAverage": 7805555.4,
+  "volumeAverage": 7662248.964706,
   "cashFlow": -21.25931,
   "earningsPerShare": -0.0275,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 66.80278,
+  "enterprisevalue": 63.92555,
   "totalAssets": 27.3207,
   "totalLiabilities": 3.32486,
   "opCashFlowRevTTM": -5176.092,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.029,
-  "date": "2026-12-30",
+  "value": 0.031,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 2877227221.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 83439589,
-  "date": "2026-12-30",
+  "value": 89194044,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.027,
   "high": 0.21,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.029,
-  "date": "2026-12-30",
+  "value": 0.031,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -140,6 +142,10 @@
   [
    "2026-12-30",
    0.029
+  ],
+  [
+   "2026-12-31",
+   0.031
   ]
  ],
  "errors": [

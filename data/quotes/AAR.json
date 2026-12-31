@@ -1,6 +1,6 @@
 {
  "ticker": "AAR",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "1986-11-13",
   "displayName": "ASTRAL RESOURCES NL",
@@ -13,21 +13,23 @@
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "AAR",
-  "volume": 0,
+  "volume": 518379,
   "xid": "36295",
-  "marketCap": 265246608,
+  "marketCap": 256100173,
   "statusCode": "",
   "isin": "AU000000AAR7",
   "priceClose": 0.14,
+  "priceDayHigh": 0.14,
+  "priceDayLow": 0.135,
   "priceFiftyTwoWeekHigh": 0.295,
   "priceFiftyTwoWeekLow": 0.105,
-  "volumeAverage": 2967688.322222,
+  "volumeAverage": 2853338.755556,
   "cashFlow": -19.76724,
   "earningsPerShare": -0.00162,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 200.6969,
+  "enterprisevalue": 191.5504,
   "totalAssets": 158.3099,
   "totalLiabilities": 3.86601,
   "opCashFlowRevTTM": -187.1516,
@@ -39,29 +41,29 @@
  },
  "asx_price": {
   "value": 0.14,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 1829286953.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
   "value": 256100173,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.105,
   "high": 0.295,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
   "value": 0.14,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -139,6 +141,10 @@
   ],
   [
    "2026-12-30",
+   0.14
+  ],
+  [
+   "2026-12-31",
    0.14
   ]
  ],

@@ -1,33 +1,35 @@
 {
  "ticker": "VTM",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "2021-07-22",
   "displayName": "VICTORY METALS LIMITED",
   "priceAsk": 1.08,
-  "priceBid": 0.96,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 1.08,
+  "priceBid": 0.965,
+  "priceChange": -0.1100000000000001,
+  "priceChangePercent": -10.185185185185194,
+  "priceLast": 0.97,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "VTM",
-  "volume": 0,
+  "volume": 109764,
   "xid": "662408690",
-  "marketCap": 131021245,
+  "marketCap": 142932267,
   "statusCode": "",
   "isin": "AU0000252645",
   "priceClose": 1.08,
+  "priceDayHigh": 1.02,
+  "priceDayLow": 0.965,
   "priceFiftyTwoWeekHigh": 1.925,
   "priceFiftyTwoWeekLow": 0.87,
-  "volumeAverage": 115170.011111,
+  "volumeAverage": 114668.211111,
   "cashFlow": -6.39491,
   "earningsPerShare": -0.03956,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 119.9617,
+  "enterprisevalue": 131.8727,
   "totalAssets": 26.20835,
   "totalLiabilities": 1.37784,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.08,
-  "date": "2026-12-30",
+  "value": 0.97,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 132344692.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 142932267,
-  "date": "2026-12-30",
+  "value": 128374351,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.87,
   "high": 1.925,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 1.08,
-  "date": "2026-12-30",
+  "value": 0.97,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -119,6 +121,10 @@
   [
    "2026-12-30",
    1.08
+  ],
+  [
+   "2026-12-31",
+   0.97
   ]
  ],
  "errors": [

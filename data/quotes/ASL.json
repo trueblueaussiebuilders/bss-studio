@@ -1,33 +1,35 @@
 {
  "ticker": "ASL",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "2021-09-30",
   "displayName": "ANDEAN SILVER LIMITED",
-  "priceAsk": 1.19,
-  "priceBid": 1.18,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 1.19,
+  "priceAsk": 1.23,
+  "priceBid": 1.1500000000000001,
+  "priceChange": 0.010000000000000009,
+  "priceChangePercent": 0.8403361344537823,
+  "priceLast": 1.2,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ASL",
-  "volume": 0,
+  "volume": 1323298,
   "xid": "676610171",
-  "marketCap": 283136071,
+  "marketCap": 273928394,
   "statusCode": "",
   "isin": "AU0000343253",
   "priceClose": 1.19,
+  "priceDayHigh": 1.215,
+  "priceDayLow": 1.1400000000000001,
   "priceFiftyTwoWeekHigh": 2.94,
-  "priceFiftyTwoWeekLow": 1.155,
-  "volumeAverage": 1287350.238636,
+  "priceFiftyTwoWeekLow": 1.14,
+  "volumeAverage": 1293031.636364,
   "cashFlow": -99999.99,
   "earningsPerShare": -99999.99,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 240.5722,
+  "enterprisevalue": 231.3646,
   "totalAssets": 103.752,
   "totalLiabilities": 26.25896,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 1.19,
-  "date": "2026-12-30",
+  "value": 1.2,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 230191928.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 273928394,
-  "date": "2026-12-30",
+  "value": 276230314,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
-  "low": 1.155,
+  "low": 1.14,
   "high": 2.94,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 1.19,
-  "date": "2026-12-30",
+  "value": 1.2,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -139,6 +141,10 @@
   [
    "2026-12-30",
    1.19
+  ],
+  [
+   "2026-12-31",
+   1.2
   ]
  ],
  "errors": [

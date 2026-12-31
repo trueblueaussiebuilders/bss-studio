@@ -1,33 +1,35 @@
 {
  "ticker": "LPM",
- "fetched_utc": "2026-12-30 15:34",
+ "fetched_utc": "2026-12-31 15:44",
  "asx_raw": {
   "dateListed": "2022-04-26",
   "displayName": "LITHIUM PLUS MINERALS LTD.",
-  "priceAsk": 0.093,
+  "priceAsk": 0.096,
   "priceBid": 0.091,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.091,
+  "priceChange": 0.0040000000000000036,
+  "priceChangePercent": 4.3956043956043995,
+  "priceLast": 0.095,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "LPM",
-  "volume": 0,
+  "volume": 63730,
   "xid": "715254613",
-  "marketCap": 15890700,
+  "marketCap": 15383550,
   "statusCode": "",
   "isin": "AU0000214082",
   "priceClose": 0.091,
+  "priceDayHigh": 0.096,
+  "priceDayLow": 0.091,
   "priceFiftyTwoWeekHigh": 0.2,
   "priceFiftyTwoWeekLow": 0.085,
-  "volumeAverage": 119731.236842,
+  "volumeAverage": 110606.210526,
   "cashFlow": -2.55013,
   "earningsPerShare": -0.00269,
   "freeCashFlowYield": -1.00000010000001e-05,
   "priceEarningsRatio": -99999.99,
   "priceToCash": -99999.99,
-  "enterprisevalue": 13.60459,
+  "enterprisevalue": 13.09019,
   "totalAssets": 22.41166,
   "totalLiabilities": 0.59134,
   "currency": "AUD",
@@ -37,30 +39,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.091,
-  "date": "2026-12-30",
+  "value": 0.095,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 169050000.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 15383550,
-  "date": "2026-12-30",
+  "value": 16059750,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.085,
   "high": 0.2,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.091,
-  "date": "2026-12-30",
+  "value": 0.095,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -139,6 +141,10 @@
   [
    "2026-12-30",
    0.091
+  ],
+  [
+   "2026-12-31",
+   0.095
   ]
  ],
  "errors": [

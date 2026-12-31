@@ -1,33 +1,35 @@
 {
  "ticker": "ATR",
- "fetched_utc": "2026-12-30 15:35",
+ "fetched_utc": "2026-12-31 15:45",
  "asx_raw": {
   "dateListed": "1983-11-11",
   "displayName": "ASTRON LIMITED",
-  "priceAsk": 0.5700000000000001,
-  "priceBid": 0.5,
-  "priceChange": 0,
-  "priceChangePercent": 0,
-  "priceLast": 0.57,
+  "priceAsk": 0.535,
+  "priceBid": 0.505,
+  "priceChange": -0.06499999999999995,
+  "priceChangePercent": -11.403508771929816,
+  "priceLast": 0.505,
   "sector": "Materials",
   "industryGroup": "Materials",
   "securityType": 1,
   "symbol": "ATR",
-  "volume": 0,
+  "volume": 50257,
   "xid": "54004",
-  "marketCap": 237545383,
+  "marketCap": 245069445,
   "statusCode": "",
   "isin": "AU000000ATR7",
   "priceClose": 0.57,
+  "priceDayHigh": 0.54,
+  "priceDayLow": 0.505,
   "priceFiftyTwoWeekHigh": 0.86,
   "priceFiftyTwoWeekLow": 0.38,
-  "volumeAverage": 51495.568182,
+  "volumeAverage": 52011.488636,
   "cashFlow": -7.17223,
   "earningsPerShare": 0.03655,
-  "freeCashFlowYield": 0.07351768136995789,
-  "priceEarningsRatio": 15.11628,
-  "priceToCash": 13.60217,
-  "enterprisevalue": 228.8941,
+  "freeCashFlowYield": 0.07126054923355717,
+  "priceEarningsRatio": 15.59508,
+  "priceToCash": 14.03301,
+  "enterprisevalue": 236.4182,
   "totalAssets": 154.8335,
   "totalLiabilities": 11.22028,
   "opCashFlowRevTTM": -43.47345,
@@ -38,30 +40,30 @@
   "yieldAnnual": 0
  },
  "asx_price": {
-  "value": 0.57,
-  "date": "2026-12-30",
+  "value": 0.505,
+  "date": "2026-12-31",
   "kind": "close",
   "source": "ASX"
  },
  "shares": {
   "value": 429946395.0,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "market_cap": {
-  "value": 245069445,
-  "date": "2026-12-30",
+  "value": 217122929,
+  "date": "2026-12-31",
   "source": "ASX shares x last price"
  },
  "range_52w": {
   "low": 0.38,
   "high": 0.86,
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "close": {
-  "value": 0.57,
-  "date": "2026-12-30",
+  "value": 0.505,
+  "date": "2026-12-31",
   "source": "ASX"
  },
  "history": [
@@ -96,6 +98,10 @@
   [
    "2026-12-30",
    0.57
+  ],
+  [
+   "2026-12-31",
+   0.505
   ]
  ],
  "errors": [
